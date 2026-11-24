@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Disclaimer & Employment Liability Waiver - Lyzavo</title>
+  <meta name="description" content="Official AI Disclaimer, ATS Simulation Policy, and Employment Liability Waiver for Lyzavo AI Resume Builder." />
+  <meta name="policy-slug" content="ai-disclaimer" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <style>
+    :root {
+      --primary: #5b00ef;
+      --primary-dark: #4300b3;
+      --primary-light: #f4f0ff;
+      --primary-gradient: linear-gradient(135deg, #5b00ef 0%, #7c3aed 100%);
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --text-body: #334155;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+      --danger-bg: #fef2f2;
+      --danger-border: #ef4444;
+      --warning-bg: #fffbeb;
+      --warning-border: #f59e0b;
+      --info-bg: #eff6ff;
+      --info-border: #3b82f6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.75;
+    }
+    header {
+      background: var(--primary-gradient);
+      color: #ffffff;
+      padding: 56px 24px 44px;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(91, 0, 239, 0.15);
+    }
+    .header-content { max-width: 860px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(8px);
+      padding: 6px 18px;
+      border-radius: 9999px;
+      font-size: 0.825rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    header h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      letter-spacing: -0.6px;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.05rem;
+      opacity: 0.95;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+    .container {
+      max-width: 900px;
+      margin: -24px auto 60px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--card-bg);
+      border-radius: 20px;
+      padding: 44px 40px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border);
+    }
+    @media (max-width: 640px) {
+      .card { padding: 28px 20px; }
+      header h1 { font-size: 1.8rem; }
+    }
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta-chip {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.825rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      padding: 6px 14px;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .meta-chip strong { color: var(--text-main); margin-left: 4px; }
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin: 36px 0 14px 0;
+      color: var(--text-main);
+      letter-spacing: -0.3px;
+    }
+    p, li {
+      color: var(--text-body);
+      font-size: 0.975rem;
+      margin-bottom: 14px;
+    }
+    ul, ol {
+      padding-left: 24px;
+      margin-bottom: 18px;
+    }
+    li { margin-bottom: 8px; }
+    .alert-box {
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin: 22px 0;
+      border-left: 5px solid;
+    }
+    .alert-box.danger {
+      background-color: var(--danger-bg);
+      border-color: var(--danger-border);
+    }
+    .alert-box.danger p { color: #991b1b; font-weight: 500; margin-bottom: 0; }
+    .alert-box.warning {
+      background-color: var(--warning-bg);
+      border-color: var(--warning-border);
+    }
+    .alert-box.warning p { color: #92400e; font-weight: 500; margin-bottom: 0; }
+    .legal-nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 36px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+    .legal-nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .legal-nav-btn:hover {
+      background-color: var(--primary-light);
+      border-color: var(--primary);
+    }
+    footer {
+      text-align: center;
+      padding: 32px 20px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      background-color: #ffffff;
+    }
+    footer a { color: var(--primary); text-decoration: none; font-weight: 600; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <div class="badge">LEGAL COMPLIANCE &bull; AI DISCLOSURES</div>
+      <h1>AI Disclaimer &amp; Liability Waiver</h1>
+      <p>Comprehensive legal disclosures regarding artificial intelligence, ATS algorithmic scoring, and employment outcomes.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+
+      <div class="meta-bar">
+        <div class="meta-chip">App: <strong>Lyzavo Career Suite</strong></div>
+        <div class="meta-chip">Domain: <strong>lyzavo.xyz</strong></div>
+        <div class="meta-chip">Effective Date: <strong>November 21, 2026</strong></div>
+        <div class="meta-chip">Jurisdiction: <strong>Maharashtra, India</strong></div>
+      </div>
+
+      <div class="alert-box danger">
+        <p><strong>IMPORTANT NOTICE:</strong> THIS DOCUMENT RELEASES LYZAVO AND J COMPANY FROM ALL LIABILITY REGARDING ARTIFICIAL INTELLIGENCE OUTPUTS, RESUME REJECTIONS, EMPLOYMENT CONTRACT TERMINATIONS, AND JOB APPLICATION RESULTS. PLEASE REVIEW CAREFULLY.</p>
+      </div>
+
+      <h2>1. Nature of Generative Artificial Intelligence</h2>
+      <p>Lyzavo provides users with machine-assisted career drafting tools powered by third-party large language models (LLMs) accessed via Groq Cloud APIs (including LLaMA and Qwen model architectures). You understand and agree that:</p>
+      <ul>
+        <li>Generative AI models operate on complex statistical probabilities. They do not possess consciousness, human editorial judgment, or real-time verification of your actual career history.</li>
+        <li>AI outputs may contain inaccuracies, hallucinations, omissions, grammatical inconsistencies, or fabricated metrics.</li>
+        <li>Lyzavo does not manually review, supervise, or edit the content generated by AI for your account.</li>
+      </ul>
+
+      <h2>2. No Career, Legal, or Financial Advice</h2>
+      <p>Lyzavo is an automated document formatting and text-generation software platform. <strong>We are NOT a career advisory firm, licensed employment counselor, legal consultancy, or staffing agency.</strong></p>
+      <p>Nothing within the application, including Lyzavo Assistant chatbot conversations, AI bullet suggestions, executive summaries, or interview practice questions, shall be deemed to constitute professional career counseling, legal advice, employment guidance, or financial consulting.</p>
+
+      <h2>3. Absolute Disclaimer of Employment Outcomes</h2>
+      <div class="alert-box warning">
+        <p><strong>ZERO EMPLOYMENT GUARANTEES:</strong> LYZAVO MAKES NO PROMISES, WARRANTIES, OR REPRESENTATIONS THAT USING OUR RESUMES, COVER LETTERS, ATS SCANS, OR INTERVIEW TOOLS WILL LEAD TO A JOB INTERVIEW, SELECTION, HIRING OFFER, SALARY NEGOTIATION SUCCESS, OR CAREER PROMOTION.</p>
+      </div>
+      <p>Hiring decisions are governed solely by independent employers, recruiters, and corporate hiring managers. Rejections, lack of interview callbacks, or application failures are inherent to the competitive labor market. You agree that Lyzavo shall have ZERO liability for any direct or indirect consequences regarding your employment search.</p>
+
+      <h2>4. User Duty to Review and Edit Content</h2>
+      <p>You bear the sole, complete, and non-transferable responsibility for the final contents of any resume, curriculum vitae, cover letter, resignation letter, or document exported from the Platform. Before transmitting any document to a recruiter, employer, or third party, you represent and warrant that you will:</p>
+      <ul>
+        <li>Thoroughly read and cross-verify every bullet point, date, metric, company name, skill, and credential.</li>
+        <li>Remove or correct any exaggerated, inaccurate, misleading, or hallucinated statements generated by the AI.</li>
+        <li>Ensure all claims conform fully to your real professional experience and applicable truth-in-hiring laws.</li>
+      </ul>
+
+      <h2>5. ATS (Applicant Tracking System) Heuristics Disclaimer</h2>
+      <p>Lyzavo's <strong>ATS Resume Scanner &amp; JD Matcher</strong> provides an automated match score (0% to 100%) and keyword gap analysis. You expressly acknowledge that:</p>
+      <ul>
+        <li>The ATS score is an educational simulation based on internal pattern-matching algorithms. It is NOT an official certification or endorsement.</li>
+        <li>Employers use disparate, proprietary commercial ATS software (e.g., Workday, Taleo, Greenhouse, Lever, iCIMS, Ashby, BambooHR) that employ unique, private parsing algorithms.</li>
+        <li>A high score on Lyzavo does NOT guarantee that any third-party ATS will successfully parse, score, or shortlist your resume.</li>
+      </ul>
+
+      <h2>6. Resignation Letter Legal Waiver</h2>
+      <div class="alert-box danger">
+        <p><strong>EMPLOYMENT CONTRACT NOTICE:</strong> Tendering an AI-generated resignation letter is a formal legal act terminating your employment. Lyzavo DISCLAIMS all liability for loss of salary, notice period penalties, severance disputes, or legal action between you and your employer.</p>
+      </div>
+      <p>You acknowledge that employment agreements often enforce mandatory notice periods, non-compete agreements, and handover responsibilities. Generating a letter using Lyzavo does NOT satisfy or replace your legal obligations under your employment contract. Consult a legal or labor professional before submitting any formal resignation.</p>
+
+      <h2>7. Third-Party Model Providers &amp; Privacy Disclosures</h2>
+      <p>AI generation requests are processed through secure inference APIs provided by <strong>Groq Inc.</strong>:</p>
+      <ul>
+        <li><strong>In-Flight Processing:</strong> Prompts and resume text are processed in volatile memory in-flight to return your generated text.</li>
+        <li><strong>Zero Model Training:</strong> Your resume data is strictly NOT stored, retained, or utilized by Groq or Lyzavo to train public foundational AI models.</li>
+      </ul>
+
+      <h2>8. Governing Law &amp; Jurisdiction</h2>
+      <p>This AI Disclaimer and Liability Waiver is governed by the laws of the <strong>Republic of India</strong>. Any dispute arising under or in connection with this document shall fall under the exclusive jurisdiction of the competent courts in <strong>Maharashtra, India</strong>.</p>
+
+      <div class="legal-nav-bar">
+        <a href="/terms" class="legal-nav-btn">&larr; Terms of Service</a>
+        <a href="/privacy-policy" class="legal-nav-btn">Privacy Policy</a>
+        <a href="/data-privacy" class="legal-nav-btn">Data &amp; Privacy</a>
+        <a href="/refund-policy" class="legal-nav-btn">Refund Policy</a>
+        <a href="/contact" class="legal-nav-btn">Contact Us &rarr;</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Lyzavo &bull; J Company. All rights reserved.</p>
+    <p style="margin-top: 8px;">
+      <a href="/privacy-policy">Privacy Policy</a> &bull; 
+      <a href="/terms">Terms &amp; Conditions</a> &bull; 
+      <a href="/data-privacy">Data &amp; Privacy</a> &bull; 
+      <a href="/refund-policy">Refund Policy</a> &bull; 
+      <a href="/ai-disclaimer">AI Disclaimer</a> &bull; 
+      <a href="/contact">Contact</a>
+    </p>
+  </footer>
+
+  <script src="/assets/legal-sync.js" defer></script>
+</body>
+</html>

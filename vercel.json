@@ -1,7 +1,101 @@
 {
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/terms", "destination": "/terms.html" },
-    { "source": "/terms/", "destination": "/terms.html" }
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy-policy.html"
+    },
+    {
+      "source": "/privacy-policy/",
+      "destination": "/privacy-policy.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy-policy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/terms/",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/terms-conditions",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/terms-conditions/",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/refund",
+      "destination": "/refund-policy.html"
+    },
+    {
+      "source": "/refund/",
+      "destination": "/refund-policy.html"
+    },
+    {
+      "source": "/refund-policy",
+      "destination": "/refund-policy.html"
+    },
+    {
+      "source": "/refund-policy/",
+      "destination": "/refund-policy.html"
+    },
+    {
+      "source": "/cancellation-refund",
+      "destination": "/refund-policy.html"
+    },
+    {
+      "source": "/ai-disclaimer",
+      "destination": "/ai-disclaimer.html"
+    },
+    {
+      "source": "/ai-disclaimer/",
+      "destination": "/ai-disclaimer.html"
+    },
+    {
+      "source": "/disclaimer",
+      "destination": "/ai-disclaimer.html"
+    },
+    {
+      "source": "/data-privacy",
+      "destination": "/data-privacy.html"
+    },
+    {
+      "source": "/data-privacy/",
+      "destination": "/data-privacy.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/contact/",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/pricing",
+      "destination": "/pricing.html"
+    },
+    {
+      "source": "/pricing/",
+      "destination": "/pricing.html"
+    },
+    {
+      "source": "/plans",
+      "destination": "/pricing.html"
+    },
+    {
+      "source": "/premium",
+      "destination": "/pricing.html"
+    }
   ]
 }

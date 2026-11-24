@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Grievance Redressal - Lyzavo</title>
+  <meta name="description" content="Contact Lyzavo Customer Support and Grievance Redressal Office for billing, technical help, privacy, or legal inquiries." />
+  <meta name="policy-slug" content="contact" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <style>
+    :root {
+      --primary: #5b00ef;
+      --primary-dark: #4300b3;
+      --primary-light: #f4f0ff;
+      --primary-gradient: linear-gradient(135deg, #5b00ef 0%, #7c3aed 100%);
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --text-body: #334155;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+      --info-bg: #eff6ff;
+      --info-border: #3b82f6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.75;
+    }
+    header {
+      background: var(--primary-gradient);
+      color: #ffffff;
+      padding: 56px 24px 44px;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(91, 0, 239, 0.15);
+    }
+    .header-content { max-width: 860px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(8px);
+      padding: 6px 18px;
+      border-radius: 9999px;
+      font-size: 0.825rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    header h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      letter-spacing: -0.6px;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.05rem;
+      opacity: 0.95;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+    .container {
+      max-width: 900px;
+      margin: -24px auto 60px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--card-bg);
+      border-radius: 20px;
+      padding: 44px 40px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border);
+    }
+    @media (max-width: 640px) {
+      .card { padding: 28px 20px; }
+      header h1 { font-size: 1.8rem; }
+    }
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta-chip {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.825rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      padding: 6px 14px;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .meta-chip strong { color: var(--text-main); margin-left: 4px; }
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin: 36px 0 14px 0;
+      color: var(--text-main);
+      letter-spacing: -0.3px;
+    }
+    p, li {
+      color: var(--text-body);
+      font-size: 0.975rem;
+      margin-bottom: 14px;
+    }
+    ul { padding-left: 24px; margin-bottom: 18px; }
+    li { margin-bottom: 8px; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin: 20px 0 30px 0;
+    }
+    .contact-item {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .contact-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 6px;
+    }
+    .contact-value {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      word-break: break-all;
+    }
+    .legal-nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 36px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+    .legal-nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .legal-nav-btn:hover {
+      background-color: var(--primary-light);
+      border-color: var(--primary);
+    }
+    footer {
+      text-align: center;
+      padding: 32px 20px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      background-color: #ffffff;
+    }
+    footer a { color: var(--primary); text-decoration: none; font-weight: 600; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <div class="badge">HELP &bull; GRIEVANCE &bull; LEGAL OFFICE</div>
+      <h1>Official Contact &amp; Support</h1>
+      <p>Direct communication channels for customer assistance, billing verification, privacy requests, and legal grievances.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+
+      <div class="meta-bar">
+        <div class="meta-chip">App: <strong>Lyzavo Career Suite</strong></div>
+        <div class="meta-chip">Entity: <strong>J Company</strong></div>
+        <div class="meta-chip">Response Target: <strong>Within 24 Hours</strong></div>
+        <div class="meta-chip">Jurisdiction: <strong>Maharashtra, India</strong></div>
+      </div>
+
+      <h2>Official Communication Desks</h2>
+      <p>Have questions about your resume, premium pass activation, Razorpay billing, data deletion, or legal compliance? Our dedicated support team handles all inquiries promptly via email:</p>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-label">Customer Support Email</div>
+          <div class="contact-value"><a href="mailto:lyzavo.xyz@gmail.com">lyzavo.xyz@gmail.com</a></div>
+          <p style="font-size: 12px; color: var(--text-muted); margin-top: 6px;">Direct User &amp; Technical Support</p>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-label">Official Legal &amp; Billing Email</div>
+          <div class="contact-value"><a href="mailto:support@lyzavo.xyz">support@lyzavo.xyz</a></div>
+          <p style="font-size: 12px; color: var(--text-muted); margin-top: 6px;">Billing, Pass Activations &amp; Legal Desk</p>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-label">Operational Hours</div>
+          <div class="contact-value">Mon – Sat: 9 AM – 6 PM IST</div>
+          <p style="font-size: 12px; color: var(--text-muted); margin-top: 6px;">Standard Indian Standard Time</p>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-label">Registered Region</div>
+          <div class="contact-value">Maharashtra, India</div>
+          <p style="font-size: 12px; color: var(--text-muted); margin-top: 6px;">Lyzavo AI Career Suite</p>
+        </div>
+      </div>
+
+      <h2>Grievance Redressal Officer (IT Rules, 2021)</h2>
+      <p>In accordance with the <strong>Information Technology Act, 2000</strong> and the <em>Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021</em>, the name and contact details of our designated Grievance Officer are provided below:</p>
+      <ul>
+        <li><strong>Grievance Officer:</strong> Jai Jadhav</li>
+        <li><strong>Organization:</strong> J Company (Lyzavo)</li>
+        <li><strong>Email for Grievances:</strong> <a href="mailto:support@lyzavo.xyz">support@lyzavo.xyz</a> (with Subject: <code>Attn: Grievance Officer</code>)</li>
+        <li><strong>Postal Jurisdiction:</strong> Maharashtra, India</li>
+        <li><strong>Acknowledgment Timeline:</strong> Within 24 hours of receipt.</li>
+        <li><strong>Resolution Timeline:</strong> Within fifteen (15) days of receipt as prescribed by law.</li>
+      </ul>
+
+      <h2>Payment Gateway &amp; Billing Assistance</h2>
+      <p>For assistance regarding online transactions processed via Razorpay:</p>
+      <ul>
+        <li>Include your <strong>Razorpay Payment ID</strong> (e.g., <code>pay_ABC123xyz</code>) in your email.</li>
+        <li>State your registered account email address.</li>
+        <li>Attach a screenshot of the transaction confirmation or error prompt.</li>
+      </ul>
+
+      <div class="legal-nav-bar">
+        <a href="/terms" class="legal-nav-btn">&larr; Terms of Service</a>
+        <a href="/privacy-policy" class="legal-nav-btn">Privacy Policy</a>
+        <a href="/data-privacy" class="legal-nav-btn">Data &amp; Privacy</a>
+        <a href="/refund-policy" class="legal-nav-btn">Refund Policy</a>
+        <a href="/ai-disclaimer" class="legal-nav-btn">AI Disclaimer &rarr;</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Lyzavo &bull; J Company. All rights reserved.</p>
+    <p style="margin-top: 8px;">
+      <a href="/privacy-policy">Privacy Policy</a> &bull; 
+      <a href="/terms">Terms &amp; Conditions</a> &bull; 
+      <a href="/data-privacy">Data &amp; Privacy</a> &bull; 
+      <a href="/refund-policy">Refund Policy</a> &bull; 
+      <a href="/ai-disclaimer">AI Disclaimer</a> &bull; 
+      <a href="/contact">Contact</a>
+    </p>
+  </footer>
+
+  <script src="/assets/legal-sync.js" defer></script>
+</body>
+</html>
