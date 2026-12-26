@@ -1,0 +1,166 @@
+<!--meta {"title":"Data & Privacy Disclosures | Lyzavo","description":"Technical transparency on what data Lyzavo collects, how it is stored and encrypted, how AI features handle it, and your rights under DPDP, GDPR and CCPA.","nav":"legal","priority":0.4}-->
+    <section class="page-hero legal-hero">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>Legal</span>
+        <h1 class="reveal" style="--d:.06s">Data &amp; <span class="hl">Privacy Disclosures</span></h1>
+        <p class="lead reveal" style="--d:.12s">How Lyzavo stores and secures your data, what we collect and never collect, and your statutory rights under Indian and international law.</p>
+        <div class="legal-meta reveal" style="--d:.18s"><span>{{icon:clock}} Last updated: November 21, 2026 (last audit)</span><span>{{icon:shield}} Applies to the Lyzavo app and website</span></div>
+      </div>
+    </section>
+
+    <section class="section tight legal-section">
+      <div class="container legal-layout">
+        <aside class="legal-toc" aria-label="On this page">
+          <p>On this page</p>
+          <nav>
+            <a href="#compliance">1. Regulatory Compliance Framework</a>
+            <a href="#data-collected">2. What Data Lyzavo Collects &amp; Why</a>
+            <a href="#never-collected">3. What Lyzavo Never Collects or Accesses</a>
+            <a href="#cloud-storage">4. Enterprise Cloud Architecture &amp; Data Storage</a>
+            <a href="#ai-data">5. AI Data Handling: Zero Public Model Training</a>
+            <a href="#app-security">6. Application Security &amp; Native Hardening</a>
+            <a href="#rights">7. Your Statutory Rights &amp; Permanent Account Deletion</a>
+            <a href="#retention">8. Data Retention Policy</a>
+            <a href="#dpo">9. Contact Data Protection Officer</a>
+          </nav>
+        </aside>
+        <article class="legal-doc">
+          <div class="callout"><strong>Zero compromise data commitment</strong><p>Lyzavo was engineered from day one on a local-first, privacy-respecting architecture. We do not sell your resume information to data brokers, we do not use your data for advertising tracking, and your career data is never used to train public generative AI models.</p></div>
+
+          <dl class="legal-facts">
+            <div><dt>App</dt><dd>Lyzavo Career Suite</dd></div>
+            <div><dt>Region</dt><dd>Asia-South1 (Mumbai)</dd></div>
+            <div><dt>Standard</dt><dd>TLS 1.3, AES-256</dd></div>
+            <div><dt>Last audit</dt><dd>November 21, 2026</dd></div>
+          </dl>
+
+          <section id="compliance" class="legal-block reveal">
+            <h2><span class="n">1</span>Regulatory Compliance Framework</h2>
+            <p>This technical Data &amp; Privacy statement demonstrates our compliance with:</p>
+            <ul>
+              <li><strong>Digital Personal Data Protection Act, 2023 (DPDP Act - India):</strong> Enforcing purpose limitation, reasonable security safeguards, and data principal rights.</li>
+              <li><strong>Information Technology Act, 2000 &amp; SPDI Rules, 2011 (India):</strong> Governing sensitive personal data or information.</li>
+              <li><strong>General Data Protection Regulation (GDPR - EU 2016/679):</strong> Enforcing lawful basis of processing, data minimization, and cross-border protection.</li>
+              <li><strong>California Consumer Privacy Act (CCPA / CPRA - USA):</strong> Affirming zero sale or sharing of personal career information.</li>
+            </ul>
+          </section>
+
+          <section id="data-collected" class="legal-block reveal">
+            <h2><span class="n">2</span>What Data Lyzavo Collects &amp; Why</h2>
+            <p>We operate on the principle of data minimization, collecting solely the data required to render your documents:</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Data Category</th>
+                    <th>Specific Data Points</th>
+                    <th>Lawful Processing Purpose</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Authentication Credentials</strong></td>
+                    <td>Email address, Google OAuth profile ID, display name, optional phone number</td>
+                    <td>Account creation, password recovery, cross-device profile restore</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Resume Content &amp; Work History</strong></td>
+                    <td>Full name, contact links, employment history, education, skills, projects, certifications</td>
+                    <td>Compiling resume layouts, ATS formatting, PDF document export</td>
+                  </tr>
+                  <tr>
+                    <td><strong>ATS Scanner Data</strong></td>
+                    <td>Target job titles, pasted job descriptions, extracted keyword gap lists</td>
+                    <td>Calculating heuristic match scores and providing keyword recommendations</td>
+                  </tr>
+                  <tr>
+                    <td><strong>AI Prompts &amp; Messages</strong></td>
+                    <td>Bullet points submitted for tuning, chatbot inquiries</td>
+                    <td>Executing real-time inference via Groq AI (ephemeral, in-flight processing)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Device Preferences</strong></td>
+                    <td>Selected theme mode (Dark / Light / System), template selection</td>
+                    <td>Persisted locally via @react-native-async-storage/async-storage</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Referral Identifiers</strong></td>
+                    <td>Alphanumeric referral code, points balance, payout status</td>
+                    <td>Administering the referral program and preventing emulator fraud</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="never-collected" class="legal-block reveal">
+            <h2><span class="n">3</span>What Lyzavo Never Collects or Accesses</h2>
+            <p>Lyzavo adheres to strict device permission boundaries. We never access or collect:</p>
+            <ul>
+              <li>Precise or background GPS geographic location.</li>
+              <li>Your device contacts, address book, or call history.</li>
+              <li>Audio recordings: the microphone is used only when you tap it to answer an AI Interview or Daily Question by voice, and only the text is used; audio is never recorded, uploaded or stored. No camera access (photos are chosen with the system photo picker).</li>
+              <li>Browsing history outside the Lyzavo app.</li>
+              <li>Biometric authentication records (handled locally and securely by your device OS).</li>
+            </ul>
+          </section>
+
+          <section id="cloud-storage" class="legal-block reveal">
+            <h2><span class="n">4</span>Enterprise Cloud Architecture &amp; Data Storage</h2>
+            <p>For users who create an account and utilize cloud sync, data is hosted in high-security cloud environments:</p>
+            <ul>
+              <li><strong>Google Firebase Firestore:</strong> Multi-region cloud database situated in the <strong>Mumbai, India (Asia-South1)</strong> datacenter. Firestore is ISO/IEC 27001, 27017, 27018 certified and SOC 1, 2, 3 compliant.</li>
+              <li><strong>Encryption at Rest:</strong> All database records and cloud storage buckets are encrypted using industry-standard <strong>AES-256</strong> cryptographic algorithms.</li>
+              <li><strong>Encryption in Transit:</strong> All communication between your device and our servers is strictly enforced over <strong>TLS 1.3 / HTTPS</strong> channels.</li>
+              <li><strong>Firestore Security Rules:</strong> Granular database authorization rules enforce strict owner-only access. No user can read, query, or edit another user's resume data.</li>
+            </ul>
+          </section>
+
+          <section id="ai-data" class="legal-block reveal">
+            <h2><span class="n">5</span>AI Data Handling: Zero Public Model Training</h2>
+            <p>When you invoke generative AI features (AI Bullet Rewrite, Cover Letter Creator, Resignation Letter Generator, or Lyzavo Assistant):</p>
+            <ul>
+              <li>Your prompt text is sent securely to <strong>Groq Cloud API</strong> inference servers.</li>
+              <li>Text is processed entirely in volatile GPU/CPU memory to return the generated response.</li>
+              <li><strong>Zero Training Policy:</strong> Your resume data, work history, and prompts are never stored, indexed, or used to fine-tune or train public foundational AI models.</li>
+            </ul>
+          </section>
+
+          <section id="app-security" class="legal-block reveal">
+            <h2><span class="n">6</span>Application Security &amp; Native Hardening</h2>
+            <p>The native Android release is protected against tampering and reverse engineering:</p>
+            <ul>
+              <li><strong>Hermes Bytecode Compilation:</strong> JavaScript source code is compiled into ahead-of-time (AOT) Hermes bytecode before packaging, preventing decompilation into raw source scripts.</li>
+              <li><strong>ProGuard Obfuscation:</strong> Native Java and Kotlin binaries are shrunk, obfuscated, and protected using advanced ProGuard rules.</li>
+              <li><strong>Client-Side PDF Compilation:</strong> Document generation occurs locally on your device via expo-print, eliminating the risk of server-side document leaks during export.</li>
+            </ul>
+          </section>
+
+          <section id="rights" class="legal-block reveal">
+            <h2><span class="n">7</span>Your Statutory Rights &amp; Permanent Account Deletion</h2>
+            <p>Under the DPDP Act 2023, GDPR, and CCPA, you hold full legal dominion over your data:</p>
+            <ul>
+              <li><strong>Right to Access &amp; Portability:</strong> View all saved data at any time and export your complete resume as a standard PDF.</li>
+              <li><strong>Right to Rectification:</strong> Edit or correct any field in your resume drafts immediately.</li>
+              <li><strong>Right to Permanent Erasure:</strong> You can permanently wipe your account at any moment directly inside the app: Profile &rarr; Danger Zone &rarr; Delete Account. This deletes your Firebase Authentication account and all data linked to it on our servers (resumes, drafts, letters, job applications, interview, ATS and chat history, referral and payout details, notification tokens and diagnostics). You can also request deletion without the app on our <a class="ink" href="/delete-account">Delete Account</a> page.</li>
+            </ul>
+          </section>
+
+          <section id="retention" class="legal-block reveal">
+            <h2><span class="n">8</span>Data Retention Policy</h2>
+            <p>We retain your resume data only as long as your account remains active. If you delete your account or submit a deletion request to <a class="ink" href="mailto:lyzavo.xyz@gmail.com">lyzavo.xyz@gmail.com</a>, all records are permanently expunged within statutory time limits.</p>
+          </section>
+
+          <section id="dpo" class="legal-block reveal">
+            <h2><span class="n">9</span>Contact Data Protection Officer</h2>
+            <p>For inquiries, data audit requests, or to exercise your privacy rights:</p>
+            <dl class="legal-facts">
+              <div><dt>Data Protection Officer</dt><dd>Jai Jadhav, Lyzavo</dd></div>
+              <div><dt>Official Email</dt><dd><a class="ink" href="mailto:lyzavo.xyz@gmail.com">lyzavo.xyz@gmail.com</a></dd></div>
+              <div><dt>Jurisdiction</dt><dd>Yavatmal, Maharashtra, India</dd></div>
+            </dl>
+            <p>Related documents: <a class="ink" href="/privacy-policy">Privacy Policy</a>, <a class="ink" href="/terms">Terms &amp; Conditions</a>, <a class="ink" href="/refund-policy">Refund Policy</a>, <a class="ink" href="/ai-disclaimer">AI Disclaimer</a>, <a class="ink" href="/contact">Contact</a>.</p>
+          </section>
+        </article>
+      </div>
+    </section>

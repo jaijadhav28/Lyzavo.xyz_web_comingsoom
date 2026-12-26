@@ -1,0 +1,305 @@
+<!--meta {"title":"Features | Lyzavo AI Resume Builder & Career Suite","description":"Every Lyzavo feature: AI resume builder with 20 templates, tailor your resume to a job, LinkedIn and PDF import, ATS checker, AI mock interviews by voice, a daily interview question, cover and resignation letters, job tracker reminders, resume feedback links, Hindi and Marathi, PDF, Word and QR sharing.","nav":"features","priority":0.9}-->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>Features</span>
+        <h1 class="reveal" style="--d:.06s">Everything you need<br><span class="hl">to get hired.</span></h1>
+        <p class="lead reveal" style="--d:.12s">Lyzavo is a complete career suite: write the resume, test it against the job, apply with a tailored cover letter and walk into the interview prepared.</p>
+        <div class="hero-ctas reveal" style="--d:.18s">
+          <a class="btn btn-primary btn-lg" href="{{SIGNUP}}">Start free {{icon:arrow}}</a>
+          <a class="btn btn-outline btn-lg" href="{{SIGNIN}}" data-auth="signin">Sign in</a>
+        </div>
+        <nav class="feature-jump reveal" style="--d:.24s" aria-label="Jump to a feature">
+          <a href="#builder">{{icon:file}} Resume builder</a>
+          <a href="#tailor" data-feature="tailorResume">{{icon:target}} Tailor to a job</a>
+          <a href="#ai">{{icon:sparkles}} AI writing</a>
+          <a href="#ats" data-feature="atsChecker">{{icon:scan}} ATS checker</a>
+          <a href="#interview" data-feature="aiInterview">{{icon:mic}} AI Interview</a>
+          <a href="#daily" data-feature="dailyQuestion">{{icon:flame}} Daily question</a>
+          <a href="#letters">{{icon:mail}} Letters</a>
+          <a href="#career">{{icon:briefcase}} Career tools</a>
+          <a href="#feedback" data-feature="resumeFeedback">{{icon:message}} Feedback links</a>
+          <a href="#export">{{icon:download}} Export &amp; share</a>
+          <a href="#account">{{icon:shield}} Account</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section tight tour" id="tour" data-feature="appGuideVideo">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">1-minute tour</span>
+          <h2>Watch Lyzavo in action</h2>
+          <p>Create, preview, check and download a resume, then meet the rest of the suite. Turn the sound on.</p>
+        </div>
+        <div class="tour-video reveal" style="--d:.06s">
+          {{video_app}}
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="container">
+        <div class="split" id="builder">
+          <div class="reveal">
+            <span class="kicker">AI resume builder</span>
+            <h2>A resume that writes itself, with you in charge</h2>
+            <p class="lead">Start from scratch, from AI, from a saved draft or from the resume you already have. Guided sections and a live preview do the rest.</p>
+            <ul class="check-list">
+              <li><span><strong>4 ways to start:</strong> Create New Resume, Create with AI, Select from Drafts or Upload Resume.</span></li>
+              <li data-feature="linkedinImport"><span><strong>Import in one tap:</strong> from your LinkedIn profile (saved as a PDF) or any old resume PDF.</span></li>
+              <li><span><strong>Every section covered:</strong> personal info with photo, links &amp; profiles, summary, education, work experience, skills &amp; projects, certificates, achievements, languages, hobbies and references.</span></li>
+              <li><span><strong>20 templates</strong> from strict one-page LaTeX and ATS layouts to modern and creative designs, with a live preview and page-break markers.</span></li>
+              <li><span><strong>Template &amp; Style:</strong> 5 fonts (LaTeX, Inter, Roboto, Merriweather, Garamond), accent colours, section order and an optional QR code.</span></li>
+              <li><span><strong>My Resume Versions:</strong> keep several drafts tailored to different roles, with one marked primary.</span></li>
+            </ul>
+            <div class="actions"><a class="btn btn-primary" href="/resume-builder">Explore the builder {{icon:arrow}}</a></div>
+          </div>
+          <div class="showcase reveal" style="--d:.1s" aria-hidden="true"><div class="paper"><img src="/assets/img/templates/ats_latex_modern.webp" alt="" width="476" height="674" loading="lazy" decoding="async"></div></div>
+        </div>
+
+        <div class="split flip" id="tailor" data-feature="tailorResume">
+          <div class="reveal">
+            <span class="kicker">Tailor to a job</span>
+            <h2>One resume, matched to every job</h2>
+            <p class="lead">Paste the job description. AI reads the keywords the job asks for and adjusts your resume to match, without adding anything you haven’t done.</p>
+            <ul class="check-list">
+              <li><span><strong>Summary rewritten</strong> for this role, in your own voice.</span></li>
+              <li><span><strong>Skills reordered and reworded</strong> so the ones the job wants come first.</span></li>
+              <li><span><strong>Bullet points rephrased</strong> with the job’s keywords. Your real experience stays as it is. Nothing is invented.</span></li>
+              <li><span><strong>Before and after</strong> for every change, and one tap to undo.</span></li>
+              <li><span><strong>Where to find it:</strong> in the resume editor and on the Download tab.</span></li>
+            </ul>
+          </div>
+          <div class="showcase reveal" style="--d:.1s" aria-hidden="true">
+            <div class="card tailor-demo">
+              <div class="card-top"><span class="badge">{{icon:target}} Matched to: Data Analyst, Brightpath</span></div>
+              <div class="rewrite">
+                <div class="rw-line rw-before">Made reports in Excel for the sales team.</div>
+                <div class="rw-line rw-after"><div class="rw-tag">{{icon:sparkles}} Tailored</div>Built weekly sales reports in Excel and Power BI, cutting reporting time by 5 hours a week.</div>
+              </div>
+              <div class="tailor-keys"><span>SQL</span><span>Power BI</span><span>Excel</span><span>Dashboards</span><span>Stakeholders</span></div>
+              <div class="tailor-undo">{{icon:undo}} Undo all changes</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="ai">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">AI writing tools</span>
+          <h2>AI help on every part of your resume</h2>
+          <p>Each tool does one job well. You review every suggestion before it goes on your resume.</p>
+        </div>
+        <div class="feature-list">
+          <div class="card hover reveal"><span class="icon-bubble">{{icon:sparkles}}</span><h3>Create with AI</h3><p>Enter your target role, core skills and experience level (fresher, mid-level or senior). Get a full ATS-optimised first draft.</p></div>
+          <div class="card hover reveal" style="--d:.06s"><span class="icon-bubble">{{icon:upload}}</span><h3>Import your resume</h3><p>Upload a PDF, Word (.docx) or text resume and AI fills in the form for you.</p></div>
+          <div class="card hover reveal" style="--d:.12s"><span class="icon-bubble">{{icon:pen}}</span><h3>Write &amp; Rewrite with AI</h3><p>A professional summary for your target role, plus one-tap rewrites for experience, skills, projects, certificates and achievements.</p></div>
+          <div class="card hover reveal" style="--d:.18s"><span class="icon-bubble">{{icon:zap}}</span><h3>Boost Metrics</h3><p>Turns plain duties into measurable impact, with the numbers recruiters look for.</p></div>
+          <div class="card hover reveal"><span class="icon-bubble">{{icon:message}}</span><h3>Lyzavo Assistant</h3><p>An AI helper for resumes, ATS, careers and interviews that answers in English, Hindi or Marathi.</p></div>
+          <div class="card hover reveal" style="--d:.06s"><span class="icon-bubble">{{icon:clock}}</span><h3>Daily AI credits</h3><p>Free AI credits for every tool, every day. Watch a short video for one more, or invite friends to raise your daily limit.</p></div>
+          <div class="card hover reveal" style="--d:.12s" data-feature="linkedinImport"><span class="icon-bubble">{{icon:linkedin}}</span><h3>Import from LinkedIn</h3><p>Save your LinkedIn profile as a PDF (the app shows the steps) or pick an old resume PDF. AI fills every section.</p></div>
+          <div class="card hover reveal" style="--d:.18s" data-feature="languageSwitcher"><span class="icon-bubble">{{icon:languages}}</span><h3>हिंदी and मराठी</h3><p>Use the app in English, Hindi or Marathi. Switch in Settings. Your resume itself stays in English.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="container">
+        <div class="split flip" id="ats" data-feature="atsChecker">
+          <div class="reveal">
+            <span class="kicker">ATS checker &amp; job matcher</span>
+            <h2>See your resume the way the software does</h2>
+            <p class="lead">Check the resume you built in Lyzavo, upload any PDF, or match it against a real job description.</p>
+            <ul class="check-list">
+              <li><span><strong>3 modes:</strong> My Resume, Upload PDF and Job Matcher.</span></li>
+              <li><span><strong>ATS verdict and score breakdown</strong>, plus clear steps to improve your score.</span></li>
+              <li><span><strong>Top job role matches:</strong> see which roles your resume fits best.</span></li>
+              <li><span><strong>Job Description Matcher:</strong> target fit, a recruiter gap analysis and 1-tap “add missing keywords to skills”.</span></li>
+              <li><span><strong>Recommended opportunities:</strong> a live feed of remote jobs and hackathons.</span></li>
+            </ul>
+            <div class="actions"><a class="btn btn-primary" href="/ats-checker">How the checker works {{icon:arrow}}</a></div>
+          </div>
+          <div class="showcase reveal" style="--d:.1s" aria-hidden="true">
+            <div class="card" style="padding:26px;width:min(360px,100%)">
+              <div class="ats-meter">
+                <span class="ring" data-ring="87"><svg viewBox="0 0 40 40"><circle class="track" cx="20" cy="20" r="18"/><circle class="bar" cx="20" cy="20" r="18"/></svg><b>87</b></span>
+                <div class="ats-bars"><div class="ats-bar green">Keywords<i style="--w:82%"></i></div><div class="ats-bar green">Formatting<i style="--w:98%"></i></div><div class="ats-bar">Impact<i style="--w:70%"></i></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="split" id="interview" data-feature="aiInterview">
+          <div class="reveal">
+            <span class="kicker">AI Interview</span>
+            <h2>A mock interview built from your own resume</h2>
+            <p class="lead">Pick one of your resumes, type the role you’re interviewing for, and the AI hiring manager asks 5 questions about your real projects, tools and background.</p>
+            <ul class="check-list">
+              <li><span><strong>5 question types:</strong> background &amp; role fit, project deep-dive, skill or technical scenario, behavioural (STAR) and impact &amp; vision.</span></li>
+              <li><span><strong>Recruiter Tip</strong> on every question, and a live word count as you type.</span></li>
+              <li data-feature="voiceInterview"><span><strong>Answer by voice:</strong> tap the mic and speak. Your words appear as text you can edit. Works with Indian English.</span></li>
+              <li data-feature="voiceInterview"><span><strong>Questions read aloud,</strong> so it feels like a real interview.</span></li>
+              <li><span><strong>Hiring score out of 100</strong> with technical depth, clarity &amp; style, STAR examples and role alignment.</span></li>
+              <li><span><strong>Question-by-question review:</strong> a score out of 10, recruiter feedback and a model answer for each.</span></li>
+              <li><span><strong>Performance &amp; history:</strong> best and average scores and every past session, saved to your account.</span></li>
+            </ul>
+            <div class="actions"><a class="btn btn-primary btn-lg" href="/ai-interview">See how it works {{icon:arrow}}</a><a class="btn btn-ghost btn-lg" href="{{SIGNUP}}">Try it free</a></div>
+            <p class="iv-note">{{icon:checkCircle}} 1 free interview every day</p>
+          </div>
+          <div class="showcase reveal" style="--d:.1s" aria-hidden="true">
+            <div class="iv-demo">
+              <div class="iv-card iv-q">
+                <div class="iv-top"><span class="iv-pill">Question 4 of 5</span><span class="iv-cat">Behavioral (STAR)</span></div>
+                <div class="iv-progress"><i style="width:80%"></i></div>
+                <p class="iv-question">Tell me about a time you disagreed with a teammate. How did you handle it?</p>
+                <div class="iv-tip"><b>Recruiter Tip:</b> Show what you did, and what changed because of it.</div>
+                <div class="iv-answer">I listened first, then suggested we test both ideas with five users. Version B won, and we shipped it a week early…</div>
+                <div class="iv-voice" data-feature="voiceInterview"><span class="iv-mic">{{icon:mic}}</span><span class="iv-voice-text"><strong>Answer by voice</strong><small>Listening… your words appear as text</small></span><span class="iv-wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="split flip" id="daily" data-feature="dailyQuestion">
+          <div class="reveal">
+            <span class="kicker">Daily interview question</span>
+            <h2>Five minutes of practice a day</h2>
+            <p class="lead">A new interview question waits on Home every day. Answer it in a few lines, typed or spoken, and get feedback straight away.</p>
+            <ul class="check-list">
+              <li><span><strong>An instant AI score</strong> out of 10, one strength, one thing to improve and a better way to open your answer.</span></li>
+              <li><span><strong>A daily streak:</strong> your current streak and your best one. Miss a day and it starts again.</span></li>
+              <li><span><strong>An optional daily reminder</strong> at the time you choose.</span></li>
+              <li><span><strong>Separate from your AI credits:</strong> the daily question does not use up your other AI tools.</span></li>
+            </ul>
+          </div>
+          <div class="showcase reveal" style="--d:.1s" aria-hidden="true">
+            <div class="iv-demo">
+              <div class="iv-card daily-demo">
+                <div class="iv-top"><span class="iv-pill">Question of the day</span><span class="daily-streak">{{icon:flame}} 6 days</span></div>
+                <p class="iv-question">What is one mistake you made at work or college, and what did you learn from it?</p>
+                <div class="daily-score"><b>8<small>/10</small></b><span><strong>Good, clear answer</strong><small>Tip: end with what you do differently now.</small></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="letters">
+      <div class="container">
+        <div class="split" data-feature="aiCoverLetter">
+          <div class="reveal">
+            <span class="kicker">Cover letter generator</span>
+            <h2>Tailored cover letters in seconds</h2>
+            <p class="lead">Add the job title, company, hiring manager and job description. Lyzavo matches it to your resume and writes the letter.</p>
+            <ul class="check-list">
+              <li><span><strong>5 tones:</strong> Professional, Confident &amp; Bold, Enthusiastic, Executive Leadership, and Creative &amp; Narrative.</span></li>
+              <li><span><strong>Edit, save and preview</strong> every letter, then save or share it as a PDF.</span></li>
+              <li><span><strong>4 cover letter templates</strong> that match your resume.</span></li>
+            </ul>
+            <div class="actions"><a class="btn btn-primary" href="/cover-letter">See cover letters {{icon:arrow}}</a></div>
+          </div>
+          <div class="showcase reveal" style="--d:.1s" aria-hidden="true">
+            <div class="letter-demo"><div class="lh"><strong>Rahul Verma</strong><small>Data Analyst · Delhi</small></div><div class="typed">Dear Hiring Team,
+
+I’m applying for the Data Analyst role at Brightpath. In my internship I built Power BI dashboards that cut weekly reporting time from six hours to forty minutes…</div></div>
+          </div>
+        </div>
+
+        <div class="split flip" data-feature="aiResignationLetter">
+          <div class="reveal">
+            <span class="kicker">Resignation letter generator</span>
+            <h2>Leave on good terms</h2>
+            <p class="lead">A clear, kind resignation letter with the details your manager needs.</p>
+            <ul class="check-list">
+              <li><span><strong>4 tones:</strong> Polite &amp; Grateful, Formal &amp; Standard, Executive Leadership, and Short &amp; Crisp.</span></li>
+              <li><span><strong>Reason presets</strong> or your own words, plus your notice period.</span></li>
+              <li><span><strong>Smooth handover:</strong> optionally commit to knowledge transfer in the letter.</span></li>
+              <li><span><strong>3 templates</strong>, saved to your account and ready as a PDF.</span></li>
+            </ul>
+            <div class="actions"><a class="btn btn-primary" href="/resignation-letter">See resignation letters {{icon:arrow}}</a></div>
+          </div>
+          <div class="showcase reveal" style="--d:.1s" aria-hidden="true">
+            <div class="letter-demo"><div class="lh"><strong>Priya Nair</strong><small>Senior Analyst · Pune</small></div><div class="typed">Dear Mr. Sharma,
+
+Please accept this letter as formal notice of my resignation. My last working day will be 30 days from today. I will make sure every open project is handed over smoothly…</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="career">
+      <div class="container">
+        <div class="section-head reveal"><span class="kicker">Career tools</span><h2>Beyond the resume</h2><p>Track your search, polish your profile and earn while you share.</p></div>
+        <div class="feature-list cols-3">
+          <div class="card hover reveal" data-feature="jobTracker"><span class="icon-bubble">{{icon:briefcase}}</span><h3>Job Tracker</h3><p>Every application from Applied to Screening, Interviewing, Offer or Rejected, with salary, dates, links and notes. Synced.</p></div>
+          <div class="card hover reveal" style="--d:.06s" data-feature="jobTracker jobReminders"><span class="icon-bubble">{{icon:bell}}</span><h3>Follow-up and interview reminders</h3><p>Pick the interview or offer date on a calendar and clock. The Android app reminds you 3 days, 1 day and 1 hour before, at the time, and checks in 2 days after.</p></div>
+          <div class="card hover reveal" style="--d:.12s"><span class="icon-bubble">{{icon:linkedin}}</span><h3>LinkedIn Optimization</h3><p>An All-Star profile checklist, headline and About formulas, recruiter SEO and outreach message templates.</p></div>
+          <div class="card hover reveal" data-feature="referAndEarn"><span class="icon-bubble">{{icon:gift}}</span><h3>Refer &amp; Earn</h3><p>Invite friends with your code, climb the leaderboard for cash prizes and get a higher daily AI limit.</p></div>
+          <div class="card hover reveal" style="--d:.06s" data-feature="templateOfWeek"><span class="icon-bubble">{{icon:calendar}}</span><h3>Template of the week</h3><p>A featured resume design on Home every week, with a weekly reminder. Try it on your resume in one tap.</p></div>
+          <div class="card hover reveal" style="--d:.12s"><span class="icon-bubble">{{icon:layout}}</span><h3>Suggest a template</h3><p>Want a design we don’t have yet? Suggest it in the app and the team will look at it.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="export">
+      <div class="container">
+        <div class="split" id="feedback" data-feature="resumeFeedback">
+          <div class="reveal">
+            <span class="kicker">Share for feedback</span>
+            <h2>Ask a friend or mentor to check your resume</h2>
+            <p class="lead">Create a private link to your resume. They open it in any browser, read it and leave comments. No app and no sign-up for them.</p>
+            <ul class="check-list">
+              <li><span><strong>Comments by section:</strong> overall, summary, experience, education, skills, projects or design.</span></li>
+              <li><span><strong>One inbox:</strong> every comment in one place in the app.</span></li>
+              <li><span><strong>You stay in control:</strong> close the link any time to stop new comments.</span></li>
+            </ul>
+          </div>
+          <div class="showcase reveal" style="--d:.1s" aria-hidden="true">
+            <div class="iv-demo">
+              <div class="iv-card fb-demo">
+                <div class="fb-link">{{icon:link}}<span>lyzavo.xyz/web/review/…</span><b>Open</b></div>
+                <div class="fb-comment"><span class="avatar">R</span><span><strong>Rohan · Experience</strong><small>Add the team size and the result to your internship bullet.</small></span></div>
+                <div class="fb-comment"><span class="avatar">M</span><span><strong>Meera · Skills</strong><small>Move SQL to the top. The jobs you want ask for it first.</small></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-head reveal export-head"><span class="kicker">Export &amp; share</span><h2>Send it the way they want it</h2></div>
+        <div class="feature-list">
+          <div class="card hover reveal"><span class="icon-bubble">{{icon:download}}</span><h3>Print-ready PDF</h3><p>Vector A4 at print quality. Download with a small footer mark, or watch a short video for a 100% clean PDF.</p></div>
+          <div class="card hover reveal" style="--d:.06s"><span class="icon-bubble">{{icon:file}}</span><h3>Word &amp; web resume</h3><p>An editable Microsoft Word (.docx) file, or your resume as a web page (.html).</p></div>
+          <div class="card hover reveal" style="--d:.12s"><span class="icon-bubble">{{icon:share}}</span><h3>Share in one tap</h3><p>Send your resume straight to WhatsApp, email or LinkedIn.</p></div>
+          <div class="card hover reveal" style="--d:.18s" data-feature="resumeQR"><span class="icon-bubble">{{icon:qr}}</span><h3>Recruiter QR</h3><p>A QR code a recruiter can scan to open your PDF, handy at career fairs and interviews.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="account">
+      <div class="container">
+        <div class="section-head reveal"><span class="kicker">Account &amp; platform</span><h2>Yours, on every device</h2></div>
+        <div class="feature-list">
+          <div class="card hover reveal"><span class="icon-bubble">{{icon:cloud}}</span><h3>Cloud sync</h3><p>Resumes, drafts, letters, job applications, ATS history and interviews follow you between phone and laptop.</p></div>
+          <div class="card hover reveal" style="--d:.06s"><span class="icon-bubble">{{icon:globe}}</span><h3>Android, web &amp; iPhone</h3><p>The Android app, the web app at lyzavo.xyz/web, and an installable web app for iPhone.</p></div>
+          <div class="card hover reveal" style="--d:.12s"><span class="icon-bubble">{{icon:google}}</span><h3>Easy sign-in</h3><p>Email and password or Continue with Google, with password reset by email.</p></div>
+          <div class="card hover reveal" style="--d:.18s"><span class="icon-bubble">{{icon:moon}}</span><h3>Light, dark or system</h3><p>Pick a theme or follow your device, day or night.</p></div>
+          <div class="card hover reveal"><span class="icon-bubble">{{icon:wifiOff}}</span><h3>Offline-friendly</h3><p>Your work is cached on the device, and the app tells you clearly when you’re offline.</p></div>
+          <div class="card hover reveal" style="--d:.06s"><span class="icon-bubble">{{icon:shield}}</span><h3>You control your data</h3><p>Choose what to delete (ATS history, chats or resume data), or delete your whole account from your profile.</p></div>
+          <div class="card hover reveal" style="--d:.12s"><span class="icon-bubble">{{icon:message}}</span><h3>Feedback &amp; support</h3><p>Rate the app and send ideas from Settings, or reach the team at lyzavo.xyz@gmail.com.</p></div>
+          <div class="card hover reveal" style="--d:.18s"><span class="icon-bubble">{{icon:lock}}</span><h3>Private by default</h3><p>Your documents are locked to your account and never sold.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="container">
+        <div class="cta-final reveal">
+          <h2>Try every feature free.</h2>
+          <p>Every feature is free today. AI tools have a daily allowance, and a short video unlocks a little more.</p>
+          <div class="actions"><a class="btn btn-primary btn-lg" href="{{SIGNUP}}">Create my resume {{icon:arrow}}</a><a class="btn btn-outline btn-lg" href="/download">Download the app</a></div>
+        </div>
+      </div>
+    </section>

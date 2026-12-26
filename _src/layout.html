@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="theme-color" content="#faf7f2">
+  <meta name="robots" content="{{robots}}">
+  <link rel="canonical" href="{{canonical}}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lyzavo">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:image" content="https://www.lyzavo.xyz/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{title}}">
+  <meta name="twitter:description" content="{{description}}">
+  <meta name="twitter:image" content="https://www.lyzavo.xyz/assets/img/og.png">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/transparent-icon.png">
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://firestore.googleapis.com" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v={{version}}">
+  <script src="/assets/js/theme-init.js?v={{version}}"></script>
+  <script src="/assets/js/site.js?v={{version}}" defer></script>
+  <script type="application/ld+json">{{jsonld}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <div class="announce" id="announce" role="region" aria-label="Announcement" hidden>
+    <span data-announce-text></span><a data-announce-link href="#" hidden></a>
+    <button type="button" aria-label="Dismiss announcement">{{icon:close}}</button>
+  </div>
+
+  <header class="site-header" data-sec="global__header" data-sec-name="Header (every page)" data-sec-lock>
+    <div class="container nav">
+      <a class="brand" href="/" aria-label="Lyzavo home" data-no-cms>
+        <img src="/assets/img/logo-112.webp" alt="" width="34" height="34" decoding="async">
+        <span class="brand-name">Lyza<span>vo</span></span>
+      </a>
+      <ul class="nav-links" data-sec="global__header_links" data-sec-name="Header: page links">
+        <li><a href="/features"{{nav:features}}>Features</a></li>
+        <li><a href="/resume-builder"{{nav:resume}}>Resume Builder</a></li>
+        <li><a href="/cover-letter"{{nav:cover}}>Cover Letter</a></li>
+        <li><a href="/ats-checker"{{nav:ats}}>ATS Checker</a></li>
+        <li><a href="/ai-interview"{{nav:interview}}>AI Interview</a></li>
+        <li class="nav-wide nav-tpl"><a href="/resume-builder#templates">Templates</a></li>
+        <li class="nav-wide"><a href="/about"{{nav:about}}>About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="theme-switch" role="group" aria-label="Colour theme" data-sec="global__theme_switch" data-sec-name="Header: theme switch">
+          <span class="ts-thumb" aria-hidden="true"></span>
+          <button type="button" data-theme-choice="device" aria-pressed="true" aria-label="Use device theme" title="Device">{{icon:monitor}}</button>
+          <button type="button" data-theme-choice="light" aria-pressed="false" aria-label="Use light theme" title="Light">{{icon:sun}}</button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Use dark theme" title="Dark">{{icon:moon}}</button>
+        </div>
+        <a class="btn btn-outline btn-sm nav-download" href="/download"{{nav:download}} aria-label="Download the app">{{icon:download}}<span>Download</span></a>
+        <a class="btn btn-ghost btn-sm nav-signin" href="{{SIGNIN}}" data-auth="signin">Sign in</a>
+        <a class="btn btn-primary btn-sm nav-start" href="{{SIGNUP}}">Get started</a>
+        <div class="nav-user" data-no-cms>
+          <a class="btn btn-primary btn-sm nav-open" href="https://www.lyzavo.xyz/web/" data-auth="open">Open app {{icon:arrow}}</a>
+          <button class="nav-avatar" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="user-menu" aria-label="Your account"><span class="av" data-user-initial aria-hidden="true">L</span></button>
+          <div class="user-menu" id="user-menu" hidden>
+            <div class="um-head"><span class="av" data-user-initial aria-hidden="true">L</span><span class="um-who"><b data-user-name>Your account</b><small data-user-email></small></span></div>
+            <a class="um-item" href="https://www.lyzavo.xyz/web/" data-auth="open">{{icon:layout}}<span>Open my dashboard</span></a>
+            <button class="um-item" type="button" data-auth-signout>{{icon:door}}<span>Sign out</span></button>
+          </div>
+        </div>
+        <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-sheet">{{icon:menu}}</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="sheet-backdrop" data-close-sheet></div>
+  <div class="sheet" id="mobile-sheet" data-sec="global__menu" data-sec-name="Mobile menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+    <div class="sheet-head" data-no-cms>
+      <a class="brand" href="/" aria-label="Lyzavo home"><img src="/assets/img/logo-112.webp" alt="" width="30" height="30" loading="lazy" decoding="async"><span class="brand-name">Lyza<span>vo</span></span></a>
+      <button class="sheet-close" type="button" data-close-sheet aria-label="Close menu">{{icon:close}}</button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="/features">Features {{icon:chevron}}</a>
+      <a href="/resume-builder">Resume Builder {{icon:chevron}}</a>
+      <a href="/cover-letter">Cover Letter {{icon:chevron}}</a>
+      <a href="/ats-checker">ATS Checker {{icon:chevron}}</a>
+      <a href="/ai-interview">AI Interview {{icon:chevron}}</a>
+      <a href="/resume-builder#templates">Templates {{icon:chevron}}</a>
+      <a href="/download">Download the app {{icon:chevron}}</a>
+      <a href="/about">About {{icon:chevron}}</a>
+      <a href="/contact">Contact {{icon:chevron}}</a>
+    </nav>
+    <div class="sheet-theme">
+      <span>Theme</span>
+      <div class="theme-switch" role="group" aria-label="Colour theme">
+        <span class="ts-thumb" aria-hidden="true"></span>
+        <button type="button" data-theme-choice="device" aria-pressed="true" aria-label="Use device theme">{{icon:monitor}}</button>
+        <button type="button" data-theme-choice="light" aria-pressed="false" aria-label="Use light theme">{{icon:sun}}</button>
+        <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Use dark theme">{{icon:moon}}</button>
+      </div>
+    </div>
+    <div class="sheet-actions sheet-guest">
+      <a class="btn btn-primary btn-lg" href="{{SIGNUP}}">Create my resume, free</a>
+      <a class="btn btn-outline btn-lg" href="{{SIGNIN}}" data-auth="signin">Sign in</a>
+    </div>
+    <div class="sheet-actions sheet-member" data-no-cms>
+      <p class="sheet-who"><span class="av" data-user-initial aria-hidden="true">L</span><span><b data-user-name>Your account</b><small data-user-email></small></span></p>
+      <a class="btn btn-primary btn-lg" href="https://www.lyzavo.xyz/web/" data-auth="open">Open my dashboard {{icon:arrow}}</a>
+      <button class="btn btn-outline btn-lg" type="button" data-auth-signout>Sign out</button>
+    </div>
+  </div>
+
+  <main id="main">
+{{content}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="container">
+      <div class="footer-cta reveal" data-sec="global__footer_cta" data-sec-name="Footer: “Ready to land the job?” banner">
+        <div>
+          <h2>Ready to land the job?</h2>
+          <p>Build your resume free, on your phone or on the web. It takes about ten minutes.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-light btn-lg" href="{{SIGNUP}}">Create my resume {{icon:arrow}}</a>
+          <a class="btn btn-glass btn-lg" href="/download">{{icon:download}} Get the app</a>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-brand reveal" data-sec="global__footer_brand" data-sec-name="Footer: logo, tagline & app button">
+          <a class="brand" href="/" aria-label="Lyzavo home" data-no-cms>
+            <img src="/assets/img/logo-112.webp" alt="" width="34" height="34" loading="lazy" decoding="async">
+            <span class="brand-name">Lyza<span>vo</span></span>
+          </a>
+          <p>The AI resume builder and career suite that helps you write a resume recruiters read, and land the job you want.</p>
+          <a class="store-btn" data-link="play" href="{{PLAY}}" rel="noopener" target="_blank">
+            {{icon:play}}<span><small>Get it on</small><strong>Google Play</strong></span>
+          </a>
+          <div class="socials" aria-label="Lyzavo on social media">
+            <a data-social="instagram" href="https://www.instagram.com/lyzavo.xyz/" target="_blank" rel="noopener" aria-label="Instagram">{{icon:instagram}}</a>
+            <a data-social="linkedin" href="https://www.linkedin.com/company/lyzavo.xyz" target="_blank" rel="noopener" aria-label="LinkedIn">{{icon:linkedinLogo}}</a>
+            <a data-social="x" href="#" target="_blank" rel="noopener" aria-label="X (Twitter)" hidden>{{icon:xLogo}}</a>
+            <a data-social="youtube" href="#" target="_blank" rel="noopener" aria-label="YouTube" hidden>{{icon:youtube}}</a>
+            <a data-social="facebook" href="#" target="_blank" rel="noopener" aria-label="Facebook" hidden>{{icon:facebook}}</a>
+            <a data-social="whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp" hidden>{{icon:whatsapp}}</a>
+            <a data-social="telegram" href="#" target="_blank" rel="noopener" aria-label="Telegram" hidden>{{icon:telegram}}</a>
+            <a data-link="email" href="mailto:lyzavo.xyz@gmail.com" aria-label="Email us">{{icon:mail}}</a>
+          </div>
+        </div>
+        <div class="footer-col reveal" style="--d:.06s" data-sec="global__footer_product" data-sec-name="Footer: Product links">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="/resume-builder">AI Resume Builder</a></li>
+            <li><a href="/cover-letter">Cover Letter Generator</a></li>
+            <li><a href="/ats-checker">ATS Resume Checker</a></li>
+            <li><a href="/ai-interview">AI Mock Interview</a></li>
+            <li><a href="/resignation-letter">Resignation Letter</a></li>
+            <li><a href="/features">All features</a></li>
+            <li><a href="/download">Download the app</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col reveal" style="--d:.12s" data-sec="global__footer_company" data-sec-name="Footer: Company links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="/about">About us</a></li>
+            <li><a href="/contact">Contact us</a></li>
+            <li><a href="{{SIGNIN}}" data-auth="signin">Sign in</a></li>
+            <li><a href="{{SIGNUP}}">Create account</a></li>
+            <li><a data-link="play" href="{{PLAY}}" target="_blank" rel="noopener">Android app</a></li>
+          </ul>
+        </div>
+        <div class="footer-col reveal" style="--d:.18s" data-sec="global__footer_legal" data-sec-name="Footer: Legal links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/terms">Terms &amp; Conditions</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/data-privacy">Data &amp; Privacy</a></li>
+            <li><a href="/refund-policy">Refund Policy</a></li>
+            <li><a href="/ai-disclaimer">AI Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <nav class="footer-templates" aria-label="Templates" data-sec="global__footer_templates" data-sec-name="Footer: template cards">
+{{footer_templates}}
+      </nav>
+
+      <div class="made-with" data-sec="global__footer_bottom" data-sec-name="Footer: copyright & “Made with ♥”">
+        <span data-cms="footer.copyright">© {{year}} Lyzavo. All rights reserved.</span>
+        <span data-cms="footer.madeWith">Made with <span class="heart" aria-label="love">♥</span> by <b>Lyzavo</b> in India</span>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true" data-sec="global__footer_wordmark" data-sec-name="Footer: big Lyzavo wordmark"><span data-cms="footer.wordmark">Lyza<b class="wm-vo">vo</b></span></div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" data-sec="global__to_top" data-sec-name="Back-to-top button" aria-label="Back to top" tabindex="-1">
+    <svg class="to-top-ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><circle class="bar" cx="24" cy="24" r="21"/></svg>
+    {{icon:arrowUp}}
+  </button>
+
+  <div class="auth" id="auth" hidden data-sec="global__auth" data-sec-name="Sign-in popup" data-sec-lock>
+    <div class="auth-backdrop" data-auth-close></div>
+    <div class="auth-dialog" role="dialog" aria-modal="true" aria-labelledby="auth-title" aria-describedby="auth-desc">
+      <aside class="auth-side">
+        <div class="auth-orbs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <button class="auth-back" type="button" data-auth-close aria-label="Close sign in">{{icon:close}}</button>
+        <div class="auth-side-in" data-auth-side="signin">
+          <span class="auth-chip" data-no-cms><img src="/assets/img/logo-112.webp" alt="" width="22" height="22" loading="lazy" decoding="async"><b>Lyza<span>vo</span></b></span>
+          <h3>New here?</h3>
+          <p>Join us today and discover a world of possibilities. Create your account in seconds!</p>
+          <a class="auth-signup" href="{{SIGNUP}}" data-auth-go="signup">Sign up</a>
+        </div>
+        <div class="auth-side-in" data-auth-side="signup" hidden>
+          <span class="auth-chip" data-no-cms><img src="/assets/img/logo-112.webp" alt="" width="22" height="22" loading="lazy" decoding="async"><b>Lyza<span>vo</span></b></span>
+          <h3>One of us?</h3>
+          <p>Welcome back! Sign in to continue your journey and manage your professional resumes.</p>
+          <a class="auth-signup" href="{{SIGNIN}}" data-auth-go="signin">Sign in</a>
+        </div>
+        <div class="auth-side-in" data-auth-side="busy" hidden>
+          <span class="auth-chip" data-no-cms><img src="/assets/img/logo-112.webp" alt="" width="22" height="22" loading="lazy" decoding="async"><b>Lyza<span>vo</span></b></span>
+          <h3>One account</h3>
+          <p>Your resumes, letters and ATS scores follow you on the website, the web app and the Android app.</p>
+        </div>
+      </aside>
+
+      <div class="auth-main">
+        <button class="auth-x" type="button" data-auth-close aria-label="Close sign in">{{icon:close}}</button>
+        <div class="auth-body">
+          <div class="auth-view" data-auth-view="signin">
+            <h2 id="auth-title">Sign in</h2>
+            <p class="auth-sub" id="auth-desc">Welcome back! Enter your details to continue.</p>
+            <form class="auth-form" id="auth-form" novalidate autocomplete="on">
+              <label class="pill-input">
+                <span class="sr-only">Email address</span>{{icon:mail}}
+                <input type="email" name="email" inputmode="email" autocomplete="username" placeholder="Email Address" maxlength="254" required spellcheck="false" autocapitalize="off">
+              </label>
+              <label class="pill-input">
+                <span class="sr-only">Password</span>{{icon:lock}}
+                <input type="password" name="password" autocomplete="current-password" placeholder="Password" maxlength="128" required>
+                <button class="pw-toggle" type="button" aria-label="Show password" aria-pressed="false">{{icon:eye}}</button>
+              </label>
+              <div class="auth-row"><button class="auth-link" type="button" data-auth-go="reset">Forgot password?</button></div>
+              <p class="auth-msg" role="alert" hidden></p>
+              <button class="btn btn-primary btn-lg auth-submit" type="submit"><span class="label">Login</span><span class="spin" aria-hidden="true"></span></button>
+            </form>
+            <div class="auth-or"><span>or</span></div>
+            <button class="btn btn-lg google-btn" type="button" data-auth-google>{{icon:google}}<span class="label">Continue with Google</span><span class="spin" aria-hidden="true"></span></button>
+          </div>
+
+          <div class="auth-view" data-auth-view="signup" hidden>
+            <h2>Sign up</h2>
+            <p class="auth-sub">Join us today and build ATS-optimized resumes.</p>
+            <form class="auth-form auth-form-up" id="auth-signup" novalidate autocomplete="on">
+              <div class="auth-pair">
+                <label class="pill-input">
+                  <span class="sr-only">Full name</span>{{icon:user}}
+                  <input type="text" name="name" autocomplete="name" placeholder="Full Name" maxlength="60" required>
+                </label>
+                <label class="pill-input">
+                  <span class="sr-only">Mobile number</span>{{icon:phone}}
+                  <input type="tel" name="mobile" inputmode="numeric" autocomplete="tel-national" placeholder="Mobile Number" maxlength="10" required>
+                </label>
+              </div>
+              <label class="pill-input">
+                <span class="sr-only">Email address</span>{{icon:mail}}
+                <input type="email" name="email" inputmode="email" autocomplete="email" placeholder="Email Address" maxlength="254" required spellcheck="false" autocapitalize="off">
+              </label>
+              <div class="auth-pair">
+                <label class="pill-input">
+                  <span class="sr-only">Password</span>{{icon:lock}}
+                  <input type="password" name="password" autocomplete="new-password" placeholder="Password" minlength="8" maxlength="128" required>
+                  <button class="pw-toggle" type="button" aria-label="Show password" aria-pressed="false">{{icon:eye}}</button>
+                </label>
+                <label class="pill-input">
+                  <span class="sr-only">Confirm password</span>{{icon:shield}}
+                  <input type="password" name="confirm" autocomplete="new-password" placeholder="Confirm Password" maxlength="128" required>
+                </label>
+              </div>
+              <label class="pill-input ref-input">
+                <span class="sr-only">Referral code (optional)</span>{{icon:gift}}
+                <input type="text" name="ref" autocomplete="off" placeholder="Referral Code (Optional)" maxlength="16" spellcheck="false" autocapitalize="characters">
+                <span class="ref-state" data-ref-state aria-live="polite"></span>
+              </label>
+              <p class="auth-msg" role="alert" hidden></p>
+              <button class="btn btn-primary btn-lg auth-submit" type="submit"><span class="label">Sign up</span><span class="spin" aria-hidden="true"></span></button>
+              <p class="auth-terms">By signing up you agree to our <a href="/terms" target="_blank" rel="noopener">Terms</a> and <a href="/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
+            </form>
+            <div class="auth-or"><span>or</span></div>
+            <button class="btn btn-lg google-btn" type="button" data-auth-google>{{icon:google}}<span class="label">Continue with Google</span><span class="spin" aria-hidden="true"></span></button>
+          </div>
+
+          <div class="auth-view" data-auth-view="reset" hidden>
+            <h2>Reset password</h2>
+            <p class="auth-sub">We’ll email you a link to choose a new password.</p>
+            <form class="auth-form" id="auth-reset" novalidate>
+              <label class="pill-input">
+                <span class="sr-only">Email address</span>{{icon:mail}}
+                <input type="email" name="email" inputmode="email" autocomplete="username" placeholder="Email Address" maxlength="254" required spellcheck="false" autocapitalize="off">
+              </label>
+              <p class="auth-msg" role="alert" hidden></p>
+              <button class="btn btn-primary btn-lg auth-submit" type="submit"><span class="label">Send reset link</span><span class="spin" aria-hidden="true"></span></button>
+            </form>
+            <p class="auth-foot"><button class="auth-link" type="button" data-auth-go="signin">← Back to sign in</button></p>
+          </div>
+
+          <div class="auth-view auth-done" data-auth-view="busy" hidden>
+            <span class="auth-check" aria-hidden="true">{{icon:check}}</span>
+            <h2 data-auth-busy-title data-no-cms>You’re signed in</h2>
+            <p class="auth-sub" data-auth-busy-text role="status" data-no-cms>Opening your Lyzavo workspace…</p>
+            <span class="auth-progress" aria-hidden="true"><i></i></span>
+            <div class="auth-done-actions" data-auth-done-actions hidden>
+              <a class="btn btn-primary btn-lg" href="{{SIGNIN}}" data-auth-continue>Open the web app {{icon:arrow}}</a>
+              <button class="btn btn-ghost btn-lg" type="button" data-auth-close>Stay on the website</button>
+            </div>
+          </div>
+        </div>
+        <p class="auth-secure">{{icon:lock}} Secured by Google Firebase · one account for the website and app</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

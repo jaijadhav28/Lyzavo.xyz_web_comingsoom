@@ -1,0 +1,5 @@
+_src
+scripts/*
+!scripts/write-fb-key.mjs
+README.md
+.env*

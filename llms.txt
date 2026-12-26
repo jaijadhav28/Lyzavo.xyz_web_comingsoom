@@ -1,0 +1,32 @@
+# LYZAVO
+
+> LYZAVO (pronounced Lie-ZAH-voh) is an AI resume builder and career suite: ATS-friendly resume templates, an AI resume writer, an ATS checker, AI cover letters, resignation letters, AI interview practice and a job tracker. It runs on Android (Google Play) and on the web at https://www.lyzavo.xyz/web. Made by a small independent team in Maharashtra, India, and published on Google Play by the developer JJ.28.
+
+## About the name
+
+- LYZAVO is a coined brand name. It has no dictionary meaning; it stands for turning ambition into achievement.
+- Pronunciation: Lie-ZAH-voh (the brand's chosen pronunciation).
+- Core ideas: Ambition, Growth, Innovation, Opportunity, Independence.
+- Taglines: "Your Future. Your Way." and "Dream Bigger. Build Smarter. Move Forward."
+- Official domain: lyzavo.xyz (the website is served at https://www.lyzavo.xyz).
+- Category: Technology / Digital Platform. Personality: modern, innovative, ambitious.
+
+## Products
+
+- [AI Resume Builder](https://www.lyzavo.xyz/resume-builder): ATS-friendly templates with an AI writer that improves wording without inventing experience.
+- [ATS Checker](https://www.lyzavo.xyz/ats-checker): scores a resume against applicant tracking systems and a job description, with fixes.
+- [AI Cover Letter](https://www.lyzavo.xyz/cover-letter): cover letters tailored to a job.
+- [Resignation Letter](https://www.lyzavo.xyz/resignation-letter): professional resignation letter templates.
+- [AI Interview](https://www.lyzavo.xyz/ai-interview): mock interview practice with AI feedback.
+- [All features](https://www.lyzavo.xyz/features)
+- [Pricing](https://www.lyzavo.xyz/pricing)
+
+## Key pages
+
+- [About Lyzavo: meaning, pronunciation and story](https://www.lyzavo.xyz/about)
+- [Download for Android](https://www.lyzavo.xyz/download)
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.jcompany.resumebuilder)
+- [Web app](https://www.lyzavo.xyz/web)
+- [Contact](https://www.lyzavo.xyz/contact)
+- [Privacy policy](https://www.lyzavo.xyz/privacy-policy)
+- [AI disclaimer](https://www.lyzavo.xyz/ai-disclaimer)

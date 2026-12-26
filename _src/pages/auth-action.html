@@ -1,0 +1,83 @@
+<!--meta {"title":"Account Security | Lyzavo","description":"Verify your email address or reset your Lyzavo account password.","noindex":true,"priority":0.1}-->
+<section class="aa-wrap" id="auth-action" data-no-cms>
+  <div class="container">
+    <div class="aa-card">
+      <div class="auth-side aa-side">
+        <div class="auth-orbs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="auth-side-in">
+          <span class="auth-chip"><img src="/assets/img/logo-112.webp" alt="" width="24" height="24"><b>Lyza<span>vo</span></b></span>
+          <h1 class="aa-side-title" id="aa-side-title">Account Security</h1>
+          <p class="aa-side-copy" id="aa-side-copy">One place to verify your email, recover access, or set a new password for your Lyzavo account.</p>
+          <a class="aa-side-home" href="/">Back to lyzavo.xyz</a>
+        </div>
+      </div>
+
+      <div class="auth-main aa-main">
+        <div class="auth-body aa-body">
+          <div class="aa-brand-mini" aria-hidden="true">
+            <img src="/assets/img/logo-112.webp" alt="" width="34" height="34">
+            <span>Lyza<b>vo</b></span>
+          </div>
+
+          <div class="auth-view aa-view" data-aa-view="loading">
+            <div class="auth-done pending">
+              <span class="auth-check">{{icon:shield}}</span>
+              <h2 id="aa-loading-title">Checking your link…</h2>
+              <p class="auth-sub" id="aa-loading-text">Please wait a moment while we verify this request.</p>
+              <span class="auth-progress" aria-hidden="true"><i></i></span>
+            </div>
+          </div>
+
+          <div class="auth-view aa-view" data-aa-view="reset" hidden>
+            <h2>Create a new password</h2>
+            <p class="auth-sub">Choose a strong password for your Lyzavo account.</p>
+            <p class="aa-email-pill" id="aa-reset-email" hidden>{{icon:mail}}<span></span></p>
+            <form class="auth-form" id="aa-reset-form" novalidate>
+              <label class="pill-input">
+                <span class="sr-only">New password</span>{{icon:lock}}
+                <input type="password" name="password" autocomplete="new-password" placeholder="New password (min 8 characters)" minlength="8" maxlength="128" required>
+                <button class="pw-toggle" type="button" aria-label="Show password" aria-pressed="false">{{icon:eye}}</button>
+              </label>
+              <label class="pill-input">
+                <span class="sr-only">Confirm new password</span>{{icon:lock}}
+                <input type="password" name="confirm" autocomplete="new-password" placeholder="Confirm new password" minlength="8" maxlength="128" required>
+              </label>
+              <p class="aa-hint" id="aa-pw-hint">Use at least 8 characters. Mix letters, numbers, or symbols.</p>
+              <p class="auth-msg" id="aa-reset-msg" role="alert" hidden></p>
+              <button class="btn btn-primary btn-lg auth-submit" type="submit" id="aa-reset-btn">
+                <span class="label">Save new password</span>
+                <span class="spin" aria-hidden="true"></span>
+              </button>
+            </form>
+          </div>
+
+          <div class="auth-view aa-view" data-aa-view="done" hidden>
+            <div class="auth-done">
+              <span class="auth-check" id="aa-done-icon">{{icon:check}}</span>
+              <h2 id="aa-done-title">All set</h2>
+              <p class="auth-sub" id="aa-done-text">Your Lyzavo account has been updated.</p>
+              <div class="auth-done-actions">
+                <a class="btn btn-primary btn-lg" id="aa-continue-btn" href="https://www.lyzavo.xyz/web/login?type=login">Continue to Lyzavo</a>
+                <a class="btn btn-ghost btn-lg" id="aa-secondary-btn" href="/">Back to Home</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="auth-view aa-view" data-aa-view="error" hidden>
+            <div class="auth-done aa-error-state">
+              <span class="auth-check aa-check-err">{{icon:xCircle}}</span>
+              <h2 id="aa-err-title">This link is no longer valid</h2>
+              <p class="auth-sub" id="aa-err-text">It may have expired or already been used. Request a fresh link to continue.</p>
+              <div class="auth-done-actions">
+                <a class="btn btn-primary btn-lg" id="aa-err-cta" href="https://www.lyzavo.xyz/web/login?type=login">Go to Sign in</a>
+                <a class="btn btn-ghost btn-lg" href="/">Back to Home</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="auth-secure aa-secure">{{icon:shield}} Protected by Lyzavo Account Security</p>
+      </div>
+    </div>
+  </div>
+</section>
+<script src="/assets/js/auth-action.js?v={{version}}" defer></script>

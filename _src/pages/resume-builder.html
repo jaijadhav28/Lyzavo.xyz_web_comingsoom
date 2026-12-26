@@ -1,0 +1,95 @@
+<!--meta {"title":"AI Resume Builder & 20 ATS-Friendly Templates | Lyzavo","description":"Build a professional resume online with Lyzavo's AI resume writer. Choose from 20 ATS-friendly templates, import from LinkedIn, tailor it to any job with AI, get feedback from a mentor, and download as PDF or Word. Free to start.","nav":"resume","priority":0.9}-->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>AI resume builder</span>
+        <h1 class="reveal" style="--d:.06s">Make your resume<br><span class="hl">impossible to skip.</span></h1>
+        <p class="lead reveal" style="--d:.12s">Pick a template, write with AI, check it against the job and download. Professional, ATS-friendly and done in minutes, not evenings.</p>
+        <div class="hero-ctas reveal" style="--d:.18s">
+          <a class="btn btn-primary btn-lg" href="{{SIGNUP}}">Build my resume {{icon:arrow}}</a>
+          <a class="btn btn-outline btn-lg" href="#templates">Browse templates</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="container">
+        <div class="bento">
+          <div class="card span-4 reveal">
+            <div class="card-top"><span class="icon-bubble">{{icon:sparkles}}</span><span class="badge">Live demo</span></div>
+            <h3>Watch a weak bullet become a strong one</h3>
+            <p>This is the kind of rewrite Lyzavo’s AI suggests. You can accept it, tweak it or write your own.</p>
+            <div class="rewrite" aria-hidden="true">
+              <div class="rw-line rw-before" id="rb-before" data-lines='["Did sales in my area.","Made reports for the manager every week.","Taught new joiners how to use the software."]'>Did sales in my area.</div>
+              <div class="rw-line rw-after"><div class="rw-tag">{{icon:sparkles}} Lyzavo suggests</div><span data-pair="#rb-before" data-type='["Closed ₹42L in new business across 3 districts, beating target by 118% in FY24.","Automated a weekly sales report in Excel, saving the team 5 hours every week.","Onboarded 14 new hires on our CRM, cutting ramp-up time from 6 weeks to 3."]'>Closed ₹42L in new business across 3 districts, beating target by 118% in FY24.</span></div>
+            </div>
+          </div>
+          <div class="card span-2 reveal" style="--d:.08s">
+            <div class="card-top"><span class="icon-bubble">{{icon:checkCircle}}</span></div>
+            <h3>What makes a Lyzavo resume work</h3>
+            <ul class="check-list" style="margin-top:16px">
+              <li><span><strong>Real text</strong>, never images, so ATS can read it.</span></li>
+              <li><span><strong>Standard headings</strong> recruiters expect.</span></li>
+              <li><span><strong>Achievements</strong> with numbers, not duties.</span></li>
+              <li><span><strong>Clean layout</strong> that prints perfectly.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW RESUME TOOLS -->
+    <section class="section tight" id="new-tools" data-sec="resume_builder__new_tools" data-sec-name="New resume tools" data-feature-group="rb-new">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Smart builder tools</span>
+          <h2>Start faster, fit the job, get a second opinion</h2>
+        </div>
+        <div class="feature-list">
+          <div class="card hover reveal" data-feature="linkedinImport"><span class="icon-bubble">{{icon:linkedin}}</span><h3>Import from LinkedIn or a PDF</h3><p>Save your LinkedIn profile as a PDF (the app shows the steps) or pick an old resume. AI fills every section in one tap.</p></div>
+          <div class="card hover reveal" style="--d:.06s" data-feature="tailorResume"><span class="icon-bubble">{{icon:target}}</span><h3>Tailor to a job</h3><p>Paste a job description. AI matches your summary, skills and bullets to it, never inventing experience. See before and after, undo in one tap.</p></div>
+          <div class="card hover reveal" style="--d:.12s" data-feature="resumeFeedback"><span class="icon-bubble">{{icon:message}}</span><h3>Share for feedback</h3><p>Send a private link to a friend or mentor. They comment on each section from any browser, and you read it all in one inbox.</p></div>
+          <div class="card hover reveal" style="--d:.18s" data-feature="templateOfWeek"><span class="icon-bubble">{{icon:calendar}}</span><h3>Template of the week</h3><p>A featured design on Home every week. Switch your resume to it in one tap and keep all your content.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="templates">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">All templates</span>
+          <h2>20 resume templates, all included</h2>
+          <p>Real previews of every template in the app. Pick one now, switch any time. Your content moves with you.</p>
+        </div>
+        <div class="chips" role="group" aria-label="Filter templates" data-filter-group="#all-templates">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="ats" aria-pressed="false">ATS-friendly</button>
+          <button type="button" data-filter="executive" aria-pressed="false">Professional</button>
+          <button type="button" data-filter="creative" aria-pressed="false">Creative</button>
+          <button type="button" data-filter="compact" aria-pressed="false">One page</button>
+        </div>
+        <div class="tpl-grid" id="all-templates">
+{{tpl_grid}}
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal"><span class="kicker">The process</span><h2>How to build your resume with Lyzavo</h2></div>
+        <div class="steps">
+          <div class="card step reveal"><span class="num">1</span><h3>Add your details</h3><p>Type them in, or import an existing resume and let AI fill the sections for you.</p></div>
+          <div class="card step reveal" style="--d:.08s"><span class="num">2</span><h3>Polish with AI</h3><p>Generate a summary, rewrite bullets, and get skills suggested for your target role.</p></div>
+          <div class="card step reveal" style="--d:.16s"><span class="num">3</span><h3>Download &amp; apply</h3><p>Check your ATS score, then export a PDF or Word file and start applying.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="container">
+        <div class="cta-final reveal">
+          <h2>Ready when you are.</h2>
+          <p>Your first resume is free. Most people finish in about ten minutes.</p>
+          <div class="actions"><a class="btn btn-primary btn-lg" href="{{SIGNUP}}">Create my resume {{icon:arrow}}</a><a class="btn btn-outline btn-lg" href="{{SIGNIN}}" data-auth="signin">Sign in</a></div>
+        </div>
+      </div>
+    </section>

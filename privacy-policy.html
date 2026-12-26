@@ -1,746 +1,747 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy - Lyzavo</title>
-  <meta name="description" content="Official Privacy Policy and Data Protection Disclosures for Lyzavo Android App and Web Platform." />
-  <meta name="policy-slug" content="privacy-policy" />
-  <link rel="icon" type="image/png" href="/favicon.png" />
-  <style>
-    :root {
-      --primary: #5b00ef;
-      --primary-dark: #4300b3;
-      --primary-light: #f4f0ff;
-      --primary-gradient: linear-gradient(135deg, #5b00ef 0%, #7c3aed 100%);
-      --text-main: #0f172a;
-      --text-muted: #64748b;
-      --text-body: #334155;
-      --bg: #f8fafc;
-      --card-bg: #ffffff;
-      --border: #e2e8f0;
-      --tag-bg: #ede9fe;
-      --tag-text: #5b00ef;
-      --success-bg: #f0fdf4;
-      --success-border: #16a34a;
-      --info-bg: #eff6ff;
-      --info-border: #2563eb;
-      --warning-bg: #fffbeb;
-      --warning-border: #d97706;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
-      background-color: var(--bg);
-      color: var(--text-main);
-      line-height: 1.7;
-      padding: 0;
-    }
-
-    /* Header */
-    header {
-      background: var(--primary-gradient);
-      color: #ffffff;
-      padding: 56px 24px 44px;
-      text-align: center;
-      box-shadow: 0 4px 20px rgba(91, 0, 239, 0.15);
-    }
-
-    .header-content {
-      max-width: 860px;
-      margin: 0 auto;
-    }
-
-    .badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.22);
-      backdrop-filter: blur(8px);
-      padding: 6px 18px;
-      border-radius: 9999px;
-      font-size: 0.825rem;
-      font-weight: 700;
-      letter-spacing: 0.6px;
-      text-transform: uppercase;
-      margin-bottom: 16px;
-    }
-
-    header h1 {
-      font-size: 2.4rem;
-      font-weight: 800;
-      letter-spacing: -0.6px;
-      margin-bottom: 10px;
-    }
-
-    header p {
-      font-size: 1.05rem;
-      opacity: 0.95;
-      max-width: 650px;
-      margin: 0 auto;
-    }
-
-    /* Container */
-    .container {
-      max-width: 900px;
-      margin: -24px auto 60px auto;
-      padding: 0 20px;
-    }
-
-    .policy-card {
-      background: var(--card-bg);
-      border-radius: 20px;
-      padding: 48px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-      border: 1px solid var(--border);
-    }
-
-    /* Meta Badges */
-    .meta-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-      margin-bottom: 32px;
-      padding-bottom: 24px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .meta-chip {
-      display: inline-flex;
-      align-items: center;
-      font-size: 0.825rem;
-      color: var(--text-muted);
-      font-weight: 600;
-      padding: 6px 14px;
-      background-color: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-    }
-
-    .meta-chip strong {
-      color: var(--text-main);
-      margin-left: 4px;
-    }
-
-    /* TOC */
-    .toc-box {
-      background: var(--primary-light);
-      border: 1px solid #d8b4fe;
-      border-radius: 14px;
-      padding: 24px 28px;
-      margin-bottom: 36px;
-    }
-
-    .toc-box h3 {
-      font-size: 1.05rem;
-      color: var(--primary-dark);
-      margin-bottom: 14px;
-      font-weight: 700;
-    }
-
-    .toc-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 8px 20px;
-      list-style: none;
-      padding-left: 0;
-    }
-
-    .toc-grid li a {
-      font-size: 0.9rem;
-      color: var(--primary);
-      text-decoration: none;
-      font-weight: 500;
-      transition: color 0.15s ease;
-    }
-
-    .toc-grid li a:hover {
-      color: var(--primary-dark);
-      text-decoration: underline;
-    }
-
-    /* Headings */
-    h2 {
-      font-size: 1.55rem;
-      font-weight: 800;
-      color: var(--primary-dark);
-      margin-top: 44px;
-      margin-bottom: 16px;
-      padding-bottom: 10px;
-      border-bottom: 2px solid var(--primary-light);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    h3 {
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--text-main);
-      margin-top: 26px;
-      margin-bottom: 12px;
-    }
-
-    h4 {
-      font-size: 1.05rem;
-      font-weight: 600;
-      color: var(--text-body);
-      margin-top: 18px;
-      margin-bottom: 8px;
-    }
-
-    p {
-      margin-bottom: 16px;
-      color: var(--text-body);
-      font-size: 1.02rem;
-    }
-
-    ul, ol {
-      margin-bottom: 20px;
-      padding-left: 24px;
-    }
-
-    li {
-      margin-bottom: 8px;
-      color: var(--text-body);
-      font-size: 1rem;
-    }
-
-    a {
-      color: var(--primary);
-      text-decoration: none;
-      font-weight: 600;
-      transition: color 0.2s ease;
-    }
-
-    a:hover {
-      color: var(--primary-dark);
-      text-decoration: underline;
-    }
-
-    /* Callout Boxes */
-    .callout {
-      border-radius: 12px;
-      padding: 20px 24px;
-      margin: 24px 0;
-      border-left: 5px solid;
-    }
-
-    .callout.info {
-      background-color: var(--info-bg);
-      border-left-color: var(--info-border);
-    }
-
-    .callout.success {
-      background-color: var(--success-bg);
-      border-left-color: var(--success-border);
-    }
-
-    .callout.warning {
-      background-color: var(--warning-bg);
-      border-left-color: var(--warning-border);
-    }
-
-    .callout h4 {
-      margin-top: 0;
-      margin-bottom: 8px;
-      font-weight: 700;
-      color: var(--text-main);
-    }
-
-    .callout p:last-child {
-      margin-bottom: 0;
-    }
-
-    /* Tables */
-    .table-wrapper {
-      overflow-x: auto;
-      margin: 24px 0 32px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-      font-size: 0.925rem;
-    }
-
-    thead {
-      background-color: var(--bg);
-      border-bottom: 2px solid var(--border);
-    }
-
-    th {
-      padding: 14px 16px;
-      font-weight: 700;
-      color: var(--text-main);
-      white-space: nowrap;
-    }
-
-    td {
-      padding: 14px 16px;
-      border-bottom: 1px solid var(--border);
-      color: var(--text-body);
-      vertical-align: top;
-    }
-
-    tr:last-child td {
-      border-bottom: none;
-    }
-
-    tr:nth-child(even) {
-      background-color: #fcfcfd;
-    }
-
-    /* Contact Card */
-    .contact-card {
-      background: linear-gradient(135deg, var(--primary-light) 0%, #ffffff 100%);
-      border: 2px solid #d8b4fe;
-      border-radius: 16px;
-      padding: 32px;
-      margin-top: 40px;
-    }
-
-    .contact-card h3 {
-      color: var(--primary-dark);
-      margin-top: 0;
-      font-size: 1.35rem;
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-      margin-top: 20px;
-    }
-
-    .contact-item {
-      background: #ffffff;
-      padding: 16px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-    }
-
-    .contact-item .label {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      font-weight: 700;
-      color: var(--text-muted);
-      margin-bottom: 4px;
-    }
-
-    .contact-item .val {
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: var(--text-main);
-      word-break: break-all;
-    }
-
-    /* Footer */
-    footer {
-      text-align: center;
-      padding: 30px 20px 50px;
-      font-size: 0.9rem;
-      color: var(--text-muted);
-    }
-
-    footer a {
-      color: var(--primary);
-    }
-
-    /* Responsive */
-    @media (max-width: 768px) {
-      header {
-        padding: 40px 20px 32px;
-      }
-      header h1 {
-        font-size: 1.85rem;
-      }
-      .policy-card {
-        padding: 24px 18px;
-        border-radius: 14px;
-      }
-      h2 {
-        font-size: 1.35rem;
-      }
-      h3 {
-        font-size: 1.1rem;
-      }
-      .toc-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Privacy Policy &amp; Data Transparency | Lyzavo</title>
+  <meta name="description" content="Privacy Policy v3.0 (December 11, 2026): how Lyzavo collects, stores and protects your data, consent records, AI and ad disclosures, deletion and your legal rights.">
+  <meta name="theme-color" content="#faf7f2">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://www.lyzavo.xyz/privacy-policy">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lyzavo">
+  <meta property="og:title" content="Privacy Policy &amp; Data Transparency | Lyzavo">
+  <meta property="og:description" content="Privacy Policy v3.0 (December 11, 2026): how Lyzavo collects, stores and protects your data, consent records, AI and ad disclosures, deletion and your legal rights.">
+  <meta property="og:url" content="https://www.lyzavo.xyz/privacy-policy">
+  <meta property="og:image" content="https://www.lyzavo.xyz/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy &amp; Data Transparency | Lyzavo">
+  <meta name="twitter:description" content="Privacy Policy v3.0 (December 11, 2026): how Lyzavo collects, stores and protects your data, consent records, AI and ad disclosures, deletion and your legal rights.">
+  <meta name="twitter:image" content="https://www.lyzavo.xyz/assets/img/og.png">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/transparent-icon.png">
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://firestore.googleapis.com" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v=my4e2mfs">
+  <script src="/assets/js/theme-init.js?v=my4e2mfs"></script>
+  <script src="/assets/js/site.js?v=my4e2mfs" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.lyzavo.xyz/#org","name":"Lyzavo","alternateName":["LYZAVO","Lyzavo.xyz","Lyzavo AI Resume Builder"],"url":"https://www.lyzavo.xyz/","logo":"https://www.lyzavo.xyz/transparent-icon.png","description":"LYZAVO (pronounced Lie-ZAH-voh) is a coined brand name for a technology platform that helps students, freshers and professionals turn ambition into achievement, starting with an AI resume builder, ATS checker, cover letter writer and AI interview practice.","slogan":"Your Future. Your Way.","foundingLocation":{"@type":"Place","name":"Maharashtra, India"},"areaServed":"Worldwide","knowsAbout":["Resume writing","ATS-friendly resumes","Cover letters","Interview preparation","Job search","Career development"],"sameAs":["https://www.linkedin.com/company/lyzavo.xyz","https://www.instagram.com/lyzavo.xyz/","https://play.google.com/store/apps/details?id=com.jcompany.resumebuilder"]},{"@type":"WebSite","@id":"https://www.lyzavo.xyz/#website","url":"https://www.lyzavo.xyz/","name":"Lyzavo","alternateName":["LYZAVO","lyzavo.xyz"],"description":"LYZAVO (pronounced Lie-ZAH-voh) is a coined brand name for a technology platform that helps students, freshers and professionals turn ambition into achievement, starting with an AI resume builder, ATS checker, cover letter writer and AI interview practice.","publisher":{"@id":"https://www.lyzavo.xyz/#org"},"inLanguage":"en"}]}</script>
 </head>
-<body>
+<body data-page="privacy-policy">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
-  <header>
-    <div class="header-content">
-      <div class="badge">Official Compliance Document</div>
-      <h1>Privacy Policy &amp; Data Transparency</h1>
-      <p>Comprehensive Data Handling, Advertising Disclosures &amp; AI Privacy Guarantees for Lyzavo</p>
+  <div class="announce" id="announce" role="region" aria-label="Announcement" hidden>
+    <span data-announce-text></span><a data-announce-link href="#" hidden></a>
+    <button type="button" aria-label="Dismiss announcement"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  </div>
+
+  <header class="site-header" data-sec="global__header" data-sec-name="Header (every page)" data-sec-lock>
+    <div class="container nav">
+      <a class="brand" href="/" aria-label="Lyzavo home" data-no-cms>
+        <img src="/assets/img/logo-112.webp" alt="" width="34" height="34" decoding="async">
+        <span class="brand-name">Lyza<span>vo</span></span>
+      </a>
+      <ul class="nav-links" data-sec="global__header_links" data-sec-name="Header: page links">
+        <li><a href="/features" data-t="t1p3pde7" data-l="l1whfmvc">Features</a></li>
+        <li><a href="/resume-builder" data-t="trww7fo" data-l="l1pzm5bt">Resume Builder</a></li>
+        <li><a href="/cover-letter" data-t="t9edye1" data-l="lju2sv1">Cover Letter</a></li>
+        <li><a href="/ats-checker" data-t="ta03bex" data-l="lev05gj">ATS Checker</a></li>
+        <li><a href="/ai-interview" data-t="t1dy5615" data-l="l1fyz8gf">AI Interview</a></li>
+        <li class="nav-wide nav-tpl"><a href="/resume-builder#templates" data-t="tf7ldcj" data-l="l1tqt908">Templates</a></li>
+        <li class="nav-wide"><a href="/about" data-t="t1uu2e9p" data-l="lan02hu">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="theme-switch" role="group" aria-label="Colour theme" data-sec="global__theme_switch" data-sec-name="Header: theme switch">
+          <span class="ts-thumb" aria-hidden="true"></span>
+          <button type="button" data-theme-choice="device" aria-pressed="true" aria-label="Use device theme" title="Device"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></button>
+          <button type="button" data-theme-choice="light" aria-pressed="false" aria-label="Use light theme" title="Light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.3 11.3 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.3-11.3 1.4-1.4"/></svg></button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Use dark theme" title="Dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8a8.6 8.6 0 1 0 11.6 11.6z"/></svg></button>
+        </div>
+        <a class="btn btn-outline btn-sm nav-download" href="/download" aria-label="Download the app" data-l="l9aam2c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span data-t="t1dzvd4h">Download</span></a>
+        <a class="btn btn-ghost btn-sm nav-signin" href="https://www.lyzavo.xyz/web/login?type=login" data-auth="signin" data-t="t1acsxj2" data-l="l1ws8rj9">Sign in</a>
+        <a class="btn btn-primary btn-sm nav-start" href="https://www.lyzavo.xyz/web/login?type=signup" data-t="t1efk5rf" data-l="lk3d45t">Get started</a>
+        <div class="nav-user" data-no-cms>
+          <a class="btn btn-primary btn-sm nav-open" href="https://www.lyzavo.xyz/web/" data-auth="open">Open app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <button class="nav-avatar" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="user-menu" aria-label="Your account"><span class="av" data-user-initial aria-hidden="true">L</span></button>
+          <div class="user-menu" id="user-menu" hidden>
+            <div class="um-head"><span class="av" data-user-initial aria-hidden="true">L</span><span class="um-who"><b data-user-name>Your account</b><small data-user-email></small></span></div>
+            <a class="um-item" href="https://www.lyzavo.xyz/web/" data-auth="open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><span>Open my dashboard</span></a>
+            <button class="um-item" type="button" data-auth-signout><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5M15 12H3"/></svg><span>Sign out</span></button>
+          </div>
+        </div>
+        <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-sheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
     </div>
   </header>
 
-  <main class="container">
-    <div class="policy-card">
-      
-      <!-- Meta Information -->
-      <div class="meta-bar">
-        <div class="meta-chip">App Name:<strong>Lyzavo</strong></div>
-        <div class="meta-chip">Package:<strong>com.jcompany.resumebuilder</strong></div>
-        <div class="meta-chip">Effective:<strong>April 08, 2026</strong></div>
-        <div class="meta-chip">Developer:<strong>J Company / Jai Jadhav</strong></div>
-      </div>
-
-      <p>Welcome to <strong>Lyzavo</strong>. We respect your privacy, recognize the personal importance of your career and employment documents, and are committed to complete transparency regarding how your data is collected, processed, stored, and protected.</p>
-
-      <p>This Privacy Policy applies to the <strong>Lyzavo</strong> mobile application on Google Play, our web application (<a href="https://lyzavo.xyz/" target="_blank" rel="noopener">https://lyzavo.xyz/</a>), and all associated AI and cloud synchronization services (collectively referred to as the <strong>"Service"</strong>).</p>
-
-      <!-- Table of Contents -->
-      <div class="toc-box">
-        <h3>Table of Contents</h3>
-        <ul class="toc-grid">
-          <li><a href="#section-1">1. Summary &amp; Core Principles</a></li>
-          <li><a href="#section-2">2. Information We Collect (Data Matrix)</a></li>
-          <li><a href="#section-3">3. How the App Works: Local vs Cloud</a></li>
-          <li><a href="#section-4">4. Groq Artificial Intelligence (AI) Disclosures</a></li>
-          <li><a href="#section-5">5. Google AdMob &amp; Advertising ID (AD_ID)</a></li>
-          <li><a href="#section-6">6. Device Permissions Breakdown</a></li>
-          <li><a href="#section-7">7. PDF Generation &amp; Client-Side Export</a></li>
-          <li><a href="#section-8">8. Data Retention &amp; Account Deletion</a></li>
-          <li><a href="#section-9">9. Data Security &amp; Encryption</a></li>
-          <li><a href="#section-10">10. Children's Privacy (16+ Policy)</a></li>
-          <li><a href="#section-11">11. Your Legal Rights (GDPR / CCPA / DPDP)</a></li>
-          <li><a href="#section-12">12. Developer Contact &amp; Verification</a></li>
-        </ul>
-      </div>
-
-      <!-- Section 1 -->
-      <h2 id="section-1">1. Summary &amp; Core Privacy Principles</h2>
-      <p>Before diving into the detailed legal disclosures, here are the non-negotiable privacy principles built into Lyzavo:</p>
-      <ul>
-        <li><strong>Offline-First Design:</strong> You can draft, edit, and export resumes completely locally on your device without creating an account or connecting to the internet.</li>
-        <li><strong>No Public AI Model Training:</strong> Any resume text submitted for AI improvement or ATS analysis is processed ephemerally in RAM and is <strong>never</strong> used to train, tune, or teach artificial intelligence models.</li>
-        <li><strong>Zero Data Brokerage:</strong> We never sell, rent, broker, or monetize your resume content, job history, or contact details.</li>
-        <li><strong>User-Controlled Data:</strong> You have the complete right to export, edit, or permanently erase your account and cloud documents at any moment directly within the app or via written request.</li>
-      </ul>
-
-      <!-- Section 2 -->
-      <h2 id="section-2">2. Information We Collect (Granular Data Matrix)</h2>
-      <p>The table below provides an exhaustive breakdown of every data item used in the application, why it is needed, where it is stored, and who has access to it:</p>
-
-      <div class="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th>Data Category</th>
-              <th>Specific Data Elements</th>
-              <th>Purpose &amp; Use</th>
-              <th>Where Stored</th>
-              <th>Third-Party Sharing</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Personal &amp; Contact</strong></td>
-              <td>Full Name, Email Address, Phone Number, City, State, Country, Postal Code, Address.</td>
-              <td>Displayed on resume headers, user contact cards, and account authentication.</td>
-              <td>On-device (AsyncStorage) + Firebase Cloud Firestore (if logged in).</td>
-              <td>None (Private to your account).</td>
-            </tr>
-            <tr>
-              <td><strong>Professional Links</strong></td>
-              <td>LinkedIn URL, GitHub URL, Portfolio / Website URL, Custom links.</td>
-              <td>Rendered as clickable links in exported PDF resumes.</td>
-              <td>On-device + Firebase Firestore (if logged in).</td>
-              <td>None.</td>
-            </tr>
-            <tr>
-              <td><strong>Profile Photo</strong></td>
-              <td>User-selected photograph from camera or device photo library.</td>
-              <td>Displayed on photo-supported resume templates (e.g. Modern, Executive).</td>
-              <td>Device cache storage / Firestore document.</td>
-              <td>None. Stored in your private account scope.</td>
-            </tr>
-            <tr>
-              <td><strong>Employment &amp; Education</strong></td>
-              <td>Company names, job titles, employment dates, responsibilities, accomplishments, university, degrees, GPA.</td>
-              <td>Constructing chronological or functional work and education sections.</td>
-              <td>On-device + Firebase Firestore (if logged in).</td>
-              <td>Transmitted via HTTPS to Groq AI proxy <em>only if</em> user taps "Improve with AI" or "ATS Check". Ephemeral only.</td>
-            </tr>
-            <tr>
-              <td><strong>Skills &amp; Credentials</strong></td>
-              <td>Technical skills, soft skills, certifications, certificates, honors, projects.</td>
-              <td>Resume styling, keyword categorization, and ATS score calculations.</td>
-              <td>On-device + Firebase Firestore (if logged in).</td>
-              <td>Ephemeral AI proxy for keyword parsing (only upon user prompt).</td>
-            </tr>
-            <tr>
-              <td><strong>Authentication Credentials</strong></td>
-              <td>Email address, hashed password, Firebase UID, Google Sign-In profile token.</td>
-              <td>Securing user login, managing cloud sync, restoring resumes across devices.</td>
-              <td>Firebase Authentication (Google Cloud Identity Platform).</td>
-              <td>Google Firebase Authentication (Google LLC).</td>
-            </tr>
-            <tr>
-              <td><strong>Device &amp; Diagnostics</strong></td>
-              <td>Device manufacturer, model, Android OS version, app version, crash trace logs.</td>
-              <td>Ensuring app stability, fixing device-specific crashes, and performance monitoring.</td>
-              <td>Firebase diagnostic logs / Android system crash reports.</td>
-              <td>Google LLC (Crashlytics / Play Console diagnostics).</td>
-            </tr>
-            <tr>
-              <td><strong>Advertising Identifiers</strong></td>
-              <td>Android Advertising ID (AAID / <code>AD_ID</code>), IP address (coarse location).</td>
-              <td>Serving rewarded video ads (e.g., to remove watermarks), fraud detection, frequency capping.</td>
-              <td>Google Mobile Ads SDK memory.</td>
-              <td>Google AdMob (Google LLC).</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <!-- Section 3 -->
-      <h2 id="section-3">3. How the App Works: Local Storage vs. Cloud Sync</h2>
-      <p>Lyzavo offers a flexible dual-tier storage model designed around user privacy and convenience:</p>
-
-      <h3>A. Local-First Device Storage (AsyncStorage)</h3>
-      <p>When you use the app as a guest or create new resumes, data is saved locally on your Android device in the app's isolated sandbox storage using <code>@react-native-async-storage/async-storage</code>. This data is private to your device, never exposed to other apps, and accessible offline.</p>
-
-      <h3>B. Cloud Synchronization (Firebase Firestore)</h3>
-      <p>If you create an account or sign in with Google, your resumes, custom sections, and profile details are securely synced to Google Cloud Firebase Firestore.</p>
-      <ul>
-        <li><strong>Security Rules:</strong> Our Firestore backend is guarded by strict security rules ensuring that only your authenticated User ID (<code>request.auth.uid</code>) can read, write, update, or delete your resumes.</li>
-        <li><strong>Encryption in Transit:</strong> All data exchanged between your phone and Firebase servers travels through TLS 1.3 encrypted HTTPS channels.</li>
-        <li><strong>Cross-Device Restore:</strong> Cloud sync allows you to log into another phone or our web platform and access your exact resume drafts.</li>
-      </ul>
-
-      <!-- Section 4 -->
-      <h2 id="section-4">4. Groq Artificial Intelligence (AI) Features &amp; Privacy Guarantees</h2>
-      <div class="callout success">
-        <h4>AI Privacy Guarantee: Zero Retention &amp; Zero Training</h4>
-        <p>Lyzavo uses Groq AI models through our dedicated, serverless backend proxy. Your private resume content is <strong>never</strong> used to train artificial intelligence models, and requests are processed ephemerally in RAM.</p>
-      </div>
-
-      <p>The Application includes intelligent career assistance features, including:</p>
-      <ul>
-        <li><strong>AI Professional Summary Generator:</strong> Suggests concise executive summaries tailored to your target job title.</li>
-        <li><strong>Bullet Point Enhancer:</strong> Rephrases job duties into high-impact, action-verb-driven accomplishments.</li>
-        <li><strong>ATS Keyword &amp; Match Checker:</strong> Evaluates your resume against target job descriptions to identify missing keywords and formatting improvements.</li>
-      </ul>
-
-      <h3>How AI Data Flow Works:</h3>
-      <ol>
-        <li><strong>Explicit Trigger Only:</strong> Data is transmitted to our AI endpoint <em>only</em> when you intentionally tap an AI action button (such as "Improve with AI" or "Analyze with ATS"). No automated background scraping occurs.</li>
-        <li><strong>Minimal Payload:</strong> Only the specific text snippet or resume section you requested to optimize is included in the payload.</li>
-        <li><strong>Serverless Security Proxy:</strong> Requests route through our secure Vercel serverless proxy, which prevents client API key exposure and strips extraneous metadata before communicating with Groq's high-performance inference engine.</li>
-        <li><strong>Ephemeral Processing:</strong> Groq processes the text in real-time inference memory to produce the generated suggestions. Your text is immediately purged from RAM after the response stream completes and is <strong>not stored, logged, or indexed</strong> on persistent disk.</li>
-        <li><strong>No Public LLM Training:</strong> Under our enterprise terms, Groq does not use customer API inputs or outputs to train or fine-tune public foundation models.</li>
-      </ol>
-
-      <!-- Section 5 -->
-      <h2 id="section-5">5. Google AdMob &amp; Advertising Identifier (AD_ID) Disclosures</h2>
-      <div class="callout info">
-        <h4>Google Play Ad Policy Transparency</h4>
-        <p>Lyzavo integrates <strong>Google AdMob</strong> to display advertisements, specifically rewarded video ads that allow users to unlock premium PDF downloads and export watermark-free resumes for free without mandatory subscriptions.</p>
-      </div>
-
-      <p>Google AdMob is operated by <strong>Google LLC</strong> (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA):</p>
-      <ul>
-        <li><strong>Ad Network:</strong> Google AdMob Mobile Ads SDK</li>
-        <li><strong>Ad Formats:</strong> Rewarded video ads enabling users to unlock premium PDF downloads and export watermark-free resumes for free without mandatory subscriptions.</li>
-        <li><strong>AD_ID Permission:</strong> In compliance with Google Play requirements for Android 12 (API level 31) and higher, the app requests the standard <code>com.google.android.gms.permission.AD_ID</code> to deliver ads and prevent fraudulent traffic.</li>
-      </ul>
-
-      <h3>What AdMob Collects &amp; Why:</h3>
-      <ul>
-        <li><strong>Android Advertising Identifier (AAID):</strong> A unique, user-resettable identifier provided by Google Play Services used for ad attribution and frequency capping (preventing repetitive ads).</li>
-        <li><strong>IP Address &amp; Coarse Location:</strong> Used to deliver region-relevant advertisements and detect fraudulent click/impression activity.</li>
-        <li><strong>Ad Interaction Metrics:</strong> Timestamp, completion of rewarded videos (triggering watermark removal rewards), and diagnostics.</li>
-      </ul>
-
-      <h3>Google Partner Sites Disclosure:</h3>
-      <p>For complete details on how Google processes data when you use apps that integrate Google services, please consult Google's official policies:</p>
-      <ul>
-        <li><strong>How Google uses information from sites or apps that use our services:</strong><br />
-          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a></li>
-        <li><strong>Google Privacy Policy:</strong><br />
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
-      </ul>
-
-      <h3>How to Reset or Delete Your Advertising ID on Android:</h3>
-      <p>You have full control over personalized advertising on Android devices:</p>
-      <ol>
-        <li>Open your Android device's <strong>Settings</strong> app.</li>
-        <li>Select <strong>Google</strong> &rarr; <strong>Ads</strong> (or <strong>Privacy</strong> &rarr; <strong>Ads</strong> on newer Android versions).</li>
-        <li>Tap <strong>Delete advertising ID</strong> (or enable <strong>Opt out of Ads Personalization</strong>).</li>
-      </ol>
-      <p><em>Note: Deleting your advertising ID will not remove ads from the app, but advertisements will be contextual rather than personalized based on your browsing activity.</em></p>
-
-      <!-- Section 6 -->
-      <h2 id="section-6">6. Device Permissions Breakdown</h2>
-      <p>Lyzavo adheres to the principle of least privilege. Permissions are requested dynamically only at the moment a user invokes a feature requiring that access:</p>
-
-      <div class="table-wrapper">
-        <table>
-          <thead>
-            <tr>
-              <th>Android Permission</th>
-              <th>Optional / Required</th>
-              <th>Detailed Justification</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><code>android.permission.CAMERA</code></td>
-              <td>Optional</td>
-              <td>Requested solely if you tap "Take Photo" inside the profile picture editor to snap a new headshot for your resume. You can decline and still use the app normally.</td>
-            </tr>
-            <tr>
-              <td><code>android.permission.READ_MEDIA_IMAGES</code><br />(or <code>READ_EXTERNAL_STORAGE</code> on older Android)</td>
-              <td>Optional</td>
-              <td>Requested solely when you open your photo gallery to select an existing portrait photo for your resume template.</td>
-            </tr>
-            <tr>
-              <td><code>android.permission.POST_NOTIFICATIONS</code></td>
-              <td>Optional (Android 13+)</td>
-              <td>Used to send local notifications such as resume backup alerts, export completions, or job search reminders. Can be turned off anytime in App Settings.</td>
-            </tr>
-            <tr>
-              <td><code>android.permission.INTERNET</code> &amp;<br /><code>ACCESS_NETWORK_STATE</code></td>
-              <td>Required</td>
-              <td>Enables communication with Firebase for account login and cloud sync, secure calls to our AI proxy, downloading template fonts, and loading AdMob ads.</td>
-            </tr>
-            <tr>
-              <td><code>com.google.android.gms.permission.AD_ID</code></td>
-              <td>Required (by AdMob SDK)</td>
-              <td>Required on Android 12+ to allow Google Mobile Ads SDK to query the advertising ID for ad delivery and fraud detection.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <!-- Section 7 -->
-      <h2 id="section-7">7. Client-Side PDF Generation &amp; Export</h2>
-      <p>A critical privacy advantage of Lyzavo is that <strong>PDF rendering occurs directly on your device</strong>:</p>
-      <ul>
-        <li>We utilize native client-side rendering engines (<code>expo-print</code>) that compile HTML/CSS templates directly into high-resolution PDF documents within your phone's memory.</li>
-        <li>Your completed PDF resume is saved directly to your local file storage using the Android Storage Access Framework (SAF) or shared via the native Android Share sheet (WhatsApp, Gmail, Google Drive, etc.).</li>
-        <li><strong>We do not upload your compiled resume PDFs to any server</strong> to render them. Your career documents remain under your local control.</li>
-      </ul>
-
-      <!-- Section 8 -->
-      <h2 id="section-8">8. Data Retention, Account Deletion &amp; User Rights</h2>
-      <p>We believe you should have complete ownership over your career data and retain it only as long as you find our service useful:</p>
-
-      <h3>Data Retention Lifecycles:</h3>
-      <ul>
-        <li><strong>Local Data:</strong> Retained in your device storage until you delete individual resumes, clear app storage in Android Settings, or uninstall the app.</li>
-        <li><strong>Cloud Resumes:</strong> Retained in Firestore for the active duration of your authenticated account.</li>
-        <li><strong>AI Requests:</strong> Ephemeral only. Not retained after the response completes.</li>
-        <li><strong>Support Communications:</strong> Inquiries sent to our support email are retained for up to 12 months solely for customer service history and then deleted.</li>
-      </ul>
-
-      <h3>How to Delete Your Account and Data:</h3>
-      <div class="callout warning">
-        <h4>Immediate Deletion Options</h4>
-        <p>You can delete your account and all associated cloud resumes in two straightforward ways:</p>
-        <ol style="margin-top: 8px; margin-bottom: 0;">
-          <li><strong>Self-Service In-App:</strong> Navigate to <strong>Settings</strong> &rarr; <strong>Profile</strong> &rarr; scroll to <strong>Delete Account</strong> and confirm. This immediately revokes your authentication and triggers cloud deletion.</li>
-          <li><strong>Direct Developer Request:</strong> Email us directly at <a href="mailto:lyzavo.xyz@gmail.com?subject=Account%20and%20Data%20Deletion%20Request">lyzavo.xyz@gmail.com</a> from your registered account email with the subject line <em>"Account and Data Deletion Request"</em>. All associated Firestore documents and Firebase Auth records will be permanently erased within <strong>7 business days</strong>.</li>
-        </ol>
-      </div>
-
-      <!-- Section 9 -->
-      <h2 id="section-9">9. Data Security Safeguards</h2>
-      <p>We deploy defense-in-depth technical and organizational measures to safeguard your personal data:</p>
-      <ul>
-        <li><strong>Transport Layer Security:</strong> All API communication (Firebase, Groq AI proxy, Web platform) is enforced through modern TLS 1.3 / HTTPS encryption.</li>
-        <li><strong>Granular Authorization:</strong> Firebase Security Rules validate that write, update, and read requests match the authenticating token's UID. No user can access or view another user's resumes.</li>
-        <li><strong>No Hardcoded Private Keys:</strong> AI provider secrets and sensitive credentials are maintained in encrypted backend serverless variables, never exposed in client application binaries.</li>
-      </ul>
-
-      <!-- Section 10 -->
-      <h2 id="section-10">10. Children's Privacy (Under 16 Policy)</h2>
-      <p>Lyzavo is engineered for adult job seekers, university students, and working professionals. We do not intentionally target or collect personal data from children under the age of 16. If we discover that an individual under 16 has submitted personal information without parental consent, we will promptly purge such data from our databases. Parents or guardians who believe their child has provided personal information may contact us at <a href="mailto:lyzavo.xyz@gmail.com">lyzavo.xyz@gmail.com</a> for immediate removal.</p>
-
-      <!-- Section 11 -->
-      <h2 id="section-11">11. International Data Transfers &amp; Global Legal Rights</h2>
-      <p>Depending on where you reside, you possess specific statutory rights under data protection legislation including the <strong>General Data Protection Regulation (GDPR)</strong>, the <strong>California Consumer Privacy Act (CCPA)</strong>, and India's <strong>Digital Personal Data Protection (DPDP) Act</strong>:</p>
-      <ul>
-        <li><strong>Right of Access &amp; Portability:</strong> The right to receive a copy of your personal data in a structured, commonly used machine-readable format.</li>
-        <li><strong>Right to Rectification:</strong> The right to modify, correct, or update incomplete or inaccurate details in your resume.</li>
-        <li><strong>Right to Erasure ("Right to Be Forgotten"):</strong> The right to have all your personal and account data completely deleted.</li>
-        <li><strong>Right to Withdraw Consent:</strong> The right to withdraw consent for cloud sync, push notifications, or personalized ads at any time.</li>
-      </ul>
-      <p>To exercise any of these rights, please submit a written request to <a href="mailto:lyzavo.xyz@gmail.com">lyzavo.xyz@gmail.com</a>. We respond to all verified inquiries within statutory timeframes.</p>
-
-      <!-- Section 12 -->
-      <h2 id="section-12">12. Developer Contact &amp; Legal Verification</h2>
-      <p>If you have any questions, feedback, or concerns regarding this Privacy Policy or our privacy practices, please contact our Data Protection representative:</p>
-
-      <div class="contact-card">
-        <h3>Lyzavo - Privacy &amp; Data Protection</h3>
-        <p>You can reach out to us at any time using the direct contact points below:</p>
-
-        <div class="contact-grid">
-          <div class="contact-item">
-            <div class="label">Lead Developer</div>
-            <div class="val">Jai Jadhav</div>
-          </div>
-          <div class="contact-item">
-            <div class="label">Organization</div>
-            <div class="val">J Company</div>
-          </div>
-          <div class="contact-item">
-            <div class="label">Support Email</div>
-            <div class="val"><a href="mailto:lyzavo.xyz@gmail.com">lyzavo.xyz@gmail.com</a></div>
-          </div>
-          <div class="contact-item">
-            <div class="label">Official Website</div>
-            <div class="val"><a href="https://lyzavo.xyz/" target="_blank" rel="noopener">lyzavo.xyz</a></div>
-          </div>
-          <div class="contact-item">
-            <div class="label">Hosted Policy URL</div>
-            <div class="val"><a href="https://lyzavo.xyz/privacy-policy">/privacy-policy</a></div>
-          </div>
-          <div class="contact-item">
-            <div class="label">Jurisdiction</div>
-            <div class="val">Maharashtra, India</div>
-          </div>
-        </div>
-      <div class="legal-nav-bar" style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border);">
-        <a href="/terms" class="legal-nav-btn" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background-color: var(--bg); border: 1px solid var(--border); color: var(--primary); font-weight: 600; font-size: 0.85rem; text-decoration: none;">Terms of Service &rarr;</a>
-        <a href="/data-privacy" class="legal-nav-btn" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background-color: var(--bg); border: 1px solid var(--border); color: var(--primary); font-weight: 600; font-size: 0.85rem; text-decoration: none;">Data &amp; Privacy</a>
-        <a href="/refund-policy" class="legal-nav-btn" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background-color: var(--bg); border: 1px solid var(--border); color: var(--primary); font-weight: 600; font-size: 0.85rem; text-decoration: none;">Refund Policy</a>
-        <a href="/ai-disclaimer" class="legal-nav-btn" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background-color: var(--bg); border: 1px solid var(--border); color: var(--primary); font-weight: 600; font-size: 0.85rem; text-decoration: none;">AI Disclaimer</a>
-        <a href="/contact" class="legal-nav-btn" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background-color: var(--bg); border: 1px solid var(--border); color: var(--primary); font-weight: 600; font-size: 0.85rem; text-decoration: none;">Contact Support</a>
-      </div>
-
+  <div class="sheet-backdrop" data-close-sheet></div>
+  <div class="sheet" id="mobile-sheet" data-sec="global__menu" data-sec-name="Mobile menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+    <div class="sheet-head" data-no-cms>
+      <a class="brand" href="/" aria-label="Lyzavo home"><img src="/assets/img/logo-112.webp" alt="" width="30" height="30" loading="lazy" decoding="async"><span class="brand-name">Lyza<span>vo</span></span></a>
+      <button class="sheet-close" type="button" data-close-sheet aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
     </div>
+    <nav aria-label="Mobile">
+      <a href="/features">Features <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a href="/resume-builder">Resume Builder <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a href="/cover-letter">Cover Letter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a href="/ats-checker">ATS Checker <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a href="/ai-interview">AI Interview <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a href="/resume-builder#templates">Templates <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a href="/download">Download the app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a href="/about">About <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a href="/contact">Contact <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+    </nav>
+    <div class="sheet-theme">
+      <span>Theme</span>
+      <div class="theme-switch" role="group" aria-label="Colour theme">
+        <span class="ts-thumb" aria-hidden="true"></span>
+        <button type="button" data-theme-choice="device" aria-pressed="true" aria-label="Use device theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></button>
+        <button type="button" data-theme-choice="light" aria-pressed="false" aria-label="Use light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.3 11.3 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.3-11.3 1.4-1.4"/></svg></button>
+        <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Use dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8a8.6 8.6 0 1 0 11.6 11.6z"/></svg></button>
+      </div>
+    </div>
+    <div class="sheet-actions sheet-guest">
+      <a class="btn btn-primary btn-lg" href="https://www.lyzavo.xyz/web/login?type=signup">Create my resume, free</a>
+      <a class="btn btn-outline btn-lg" href="https://www.lyzavo.xyz/web/login?type=login" data-auth="signin">Sign in</a>
+    </div>
+    <div class="sheet-actions sheet-member" data-no-cms>
+      <p class="sheet-who"><span class="av" data-user-initial aria-hidden="true">L</span><span><b data-user-name>Your account</b><small data-user-email></small></span></p>
+      <a class="btn btn-primary btn-lg" href="https://www.lyzavo.xyz/web/" data-auth="open">Open my dashboard <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button class="btn btn-outline btn-lg" type="button" data-auth-signout>Sign out</button>
+    </div>
+  </div>
 
-    <footer>
-      &copy; 2026 Lyzavo &bull; J Company. All rights reserved.<br />
-      <p style="margin-top: 8px;">
-        <a href="/privacy-policy">Privacy Policy</a> &bull; 
-        <a href="/terms">Terms &amp; Conditions</a> &bull; 
-        <a href="/data-privacy">Data &amp; Privacy</a> &bull; 
-        <a href="/refund-policy">Refund Policy</a> &bull; 
-        <a href="/ai-disclaimer">AI Disclaimer</a> &bull; 
-        <a href="/contact">Contact</a>
-      </p>
-    </footer>
+  <main id="main">
+<section class="page-hero legal-hero" data-sec="privacy_policy__hero">
+      <div class="container">
+        <span class="eyebrow reveal" data-t="tcguoyh"><span class="dot"></span>Legal</span>
+        <h1 class="reveal" style="--d:.06s" data-t="tt9f671">Privacy Policy &amp; <span class="hl" data-t="t15cac7y">Data Transparency</span></h1>
+        <p class="lead reveal" style="--d:.12s" data-t="tjz0a88">How Lyzavo collects, processes, stores and protects your data, including our AI and advertising disclosures and your privacy rights.</p>
+        <div class="legal-meta reveal" style="--d:.18s"><span data-t="tnzi8bn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Last updated: December 23, 2026</span><span data-t="tn546ow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg> Version 3.1 &middot; Applies to the Lyzavo app and website</span></div>
+      </div>
+    </section>
+
+    <section class="section tight legal-section" data-sec="privacy_policy__section_2">
+      <div class="container legal-layout">
+        <aside class="legal-toc" aria-label="On this page">
+          <p data-t="t1k9a4kk">On this page</p>
+          <nav>
+            <a href="#summary" data-t="tammlqe" data-l="l4dub02">1. Summary &amp; Core Privacy Principles</a>
+            <a href="#information-collected" data-t="t19j17uv" data-l="lmdc8hb">2. Information We Collect (Granular Data Matrix)</a>
+            <a href="#local-vs-cloud" data-t="t272bjj" data-l="l1vaal6">3. How the App Works: Local Storage vs. Cloud Sync</a>
+            <a href="#ai" data-t="thwglzu" data-l="lt5ho4m">4. Groq Artificial Intelligence (AI) Features &amp; Privacy Guarantees</a>
+            <a href="#admob" data-t="t1h4tcjp" data-l="lnoyrqe">5. Google AdMob &amp; Advertising Identifier (AD_ID) Disclosures</a>
+            <a href="#permissions" data-t="t4enjjs" data-l="l1ufwmcs">6. Device Permissions Breakdown</a>
+            <a href="#pdf-export" data-t="t1e9sy8f" data-l="lbwwyu0">7. Client-Side PDF Generation &amp; Export</a>
+            <a href="#retention-deletion" data-t="tkai4be" data-l="lsiikv7">8. Data Retention, Account Deletion &amp; User Rights</a>
+            <a href="#security" data-t="thkrhad" data-l="lapsnvd">9. Data Security Safeguards</a>
+            <a href="#children" data-t="t1ilxlo1" data-l="l1gf2kp0">10. Children's Privacy (Under 18)</a>
+            <a href="#legal-rights" data-t="toydxsp" data-l="l18rn7ku">11. Your Rights, Consent &amp; International Transfers</a>
+            <a href="#contact" data-t="t2judoy" data-l="lnvrw4m">12. Grievance Officer &amp; Contact</a>
+          </nav>
+        </aside>
+        <article class="legal-doc">
+          <dl class="legal-facts">
+            <div><dt data-t="t9k6x9w">App name</dt><dd data-t="t1shgp63">Lyzavo</dd></div>
+            <div><dt data-t="t11iel7q">Package</dt><dd data-t="tjyvhuu">com.jcompany.resumebuilder</dd></div>
+            <div><dt data-t="tn68uru">Version</dt><dd>3.1</dd></div>
+            <div><dt data-t="tsrat1b">Effective</dt><dd data-t="tybuxs3">December 11, 2026</dd></div>
+            <div><dt data-t="tmku014">Developer</dt><dd data-t="t1g1r9a8">Jai Jadhav (Lyzavo)</dd></div>
+          </dl>
+
+          <p>Welcome to <strong data-t="txtbq76">Lyzavo</strong>. We respect your privacy, recognize the personal importance of your career and employment documents, and are committed to complete transparency regarding how your data is collected, processed, stored, and protected.</p>
+          <p>This Privacy Policy applies to the <strong data-t="txtbq76">Lyzavo</strong> mobile application on Google Play, our website (<a class="ink" href="https://www.lyzavo.xyz/" data-t="t1esekf0" data-l="l15xxs0u">https://www.lyzavo.xyz/</a>) and web application (<a class="ink" href="https://www.lyzavo.xyz/web" data-t="tbr36ka" data-l="lodrpuw">https://www.lyzavo.xyz/web</a>), and all associated AI and cloud synchronization services (collectively referred to as the <strong data-t="t1krnmmo">"Service"</strong>).</p>
+
+          <section id="summary" class="legal-block reveal">
+            <h2 data-t="t11o8x5m"><span class="n">1</span>Summary &amp; Core Privacy Principles</h2>
+            <p data-t="t1w16vgl">Before diving into the detailed legal disclosures, here are the non-negotiable privacy principles built into Lyzavo:</p>
+            <ul>
+              <li data-t="tsjcx0u"><strong data-t="t1xakrjt">Account Required, Local-First Editing:</strong> Using the app requires a free account (email or Google Sign-In). Your resumes are saved on your device first for fast editing and synced to your private cloud account.</li>
+              <li><strong data-t="tz3wsq">No AI Training on Your Data:</strong> Text you send to an AI feature is used only to produce your result. We <strong data-t="tcf8yqb">never</strong> use your content to train, tune, or teach artificial intelligence models.</li>
+              <li data-t="t19frzae"><strong data-t="t8h5ye3">Zero Data Brokerage:</strong> We never sell, rent, broker, or monetize your resume content, job history, or contact details.</li>
+              <li><strong data-t="t13ruatf">User-Controlled Data:</strong> You can edit or permanently delete your account and data at any time in the app, or without the app on our <a class="ink" href="/delete-account" data-t="tmj0j5b" data-l="lxnymh6">Delete Account</a> page.</li>
+              <li><strong data-t="t1nhxf1q">Separate, Recorded Consent:</strong> When you sign up you tick separate boxes for the Terms of Service and this Privacy Policy (both required) and for marketing emails (optional, never pre-ticked). Each choice is recorded with the policy version and time. You can change your marketing choice at any time in <strong data-t="t14z4rx2">Settings &rarr; Privacy &amp; Consent</strong>.</li>
+              <li data-t="t95bu96"><strong data-t="t1q505s6">Adults Only:</strong> Lyzavo is meant for people aged 18 and over.</li>
+            </ul>
+          </section>
+
+          <section id="information-collected" class="legal-block reveal">
+            <h2 data-t="t1nxwdts"><span class="n">2</span>Information We Collect (Granular Data Matrix)</h2>
+            <p data-t="t5zwm34">The table below provides an exhaustive breakdown of every data item used in the application, why it is needed, where it is stored, and who has access to it:</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th data-t="t932kkm">Data Category</th>
+                    <th data-t="tgw4luj">Specific Data Elements</th>
+                    <th data-t="t1ib7f6x">Purpose &amp; Use</th>
+                    <th data-t="t10n64ko">Where Stored</th>
+                    <th data-t="t1aphwf6">Third-Party Sharing</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong data-t="thb87zh">Personal &amp; Contact</strong></td>
+                    <td data-t="thehzwd">Full Name, Email Address, Phone Number, City, State, Country, Postal Code, Address.</td>
+                    <td data-t="t18zmv6x">Displayed on resume headers, user contact cards, and account authentication.</td>
+                    <td data-t="t1l8w72f">On-device (AsyncStorage) + Firebase Cloud Firestore (if logged in).</td>
+                    <td data-t="tsf3qvv">None (Private to your account).</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="t1uspiih">Professional Links</strong></td>
+                    <td data-t="tjvck4g">LinkedIn URL, GitHub URL, Portfolio / Website URL, Custom links.</td>
+                    <td data-t="tgt5hhi">Rendered as clickable links in exported PDF resumes.</td>
+                    <td data-t="trrzhdy">On-device + Firebase Firestore (if logged in).</td>
+                    <td data-t="t1aqhppi">None.</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="t8nthlo">Profile Photo</strong></td>
+                    <td data-t="t12j42ib">A photo you choose with the Android system photo picker (no camera or storage permission is used).</td>
+                    <td data-t="tuci6bt">Displayed on photo-supported resume templates (e.g. Modern, Executive).</td>
+                    <td data-t="t1a3xvhd">On your device only. The photo is not uploaded to our servers. (If you sign in with Google, the link to your Google profile photo is stored with your profile.)</td>
+                    <td data-t="txnphuj">None, unless you share your resume by link (see section 7).</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="tl52gtl">Employment &amp; Education</strong></td>
+                    <td data-t="t1iwpa13">Company names, job titles, employment dates, responsibilities, accomplishments, university, degrees, GPA.</td>
+                    <td data-t="tda0oh3">Constructing chronological or functional work and education sections.</td>
+                    <td data-t="trrzhdy">On-device + Firebase Firestore (if logged in).</td>
+                    <td>Sent over HTTPS to our AI proxy and to Groq (AI service provider) <em data-t="t167pbam">only when</em> you use an AI feature.</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="t1cktust">Skills &amp; Credentials</strong></td>
+                    <td data-t="txz2r4x">Technical skills, soft skills, certifications, certificates, honors, projects.</td>
+                    <td data-t="t1y7y8fe">Resume styling, keyword categorization, and ATS score calculations.</td>
+                    <td data-t="trrzhdy">On-device + Firebase Firestore (if logged in).</td>
+                    <td data-t="tvw46yu">Sent to our AI proxy and Groq only when you use an AI feature.</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="t1u8xc9x">Authentication Credentials</strong></td>
+                    <td data-t="tfq5znr">Email address, hashed password, Firebase UID, Google Sign-In profile token.</td>
+                    <td data-t="t3q8oqf">Securing user login, managing cloud sync, restoring resumes across devices.</td>
+                    <td data-t="t5xzs2l">Firebase Authentication (Google Cloud Identity Platform).</td>
+                    <td data-t="t1hyg1eb">Google Firebase Authentication (Google LLC).</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="t10fm4a3">Device &amp; Diagnostics</strong></td>
+                    <td data-t="t1obqvjy">Device platform and OS version (for signed-in session management), app version, and error / API diagnostic records linked to your user ID.</td>
+                    <td data-t="t10wun37">Ensuring app stability, fixing device-specific crashes, and performance monitoring.</td>
+                    <td data-t="t1apwmoz">Firebase Cloud Firestore.</td>
+                    <td data-t="tuvcsqi">Google Firebase (service provider). We do not use a third-party crash-reporting SDK. Google Play may collect its own crash reports under Google's policies.</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="tvqpr0j">Advertising Identifiers</strong></td>
+                    <td data-t="t1i40xk6">Android Advertising ID (AAID / AD_ID), IP address (coarse location), ad interaction data. On our website and web app, Google AdSense cookies.</td>
+                    <td data-t="thd46wr">Serving rewarded video ads you choose to watch, ad measurement, fraud prevention, and (where required) recording your consent choice.</td>
+                    <td data-t="t1tj4cfm">Google Mobile Ads SDK / Google AdSense.</td>
+                    <td data-t="t97yyoc">Google AdMob and Google AdSense (Google LLC).</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="tn4ig2q">AI Features &amp; History</strong></td>
+                    <td data-t="taj8jz3">Text you submit to AI features and the results you keep: generated cover letters and resignation letters, mock interview questions, answers and feedback, ATS check results, and Lyzavo Assistant chat history.</td>
+                    <td data-t="tqv0eja">Generating results and letting you return to them later.</td>
+                    <td data-t="t1e65neo">On-device + Firebase Cloud Firestore.</td>
+                    <td data-t="tu24wbk">Request text is processed by Groq (AI service provider) through our proxy.</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="towqss1">Job Applications</strong></td>
+                    <td data-t="t141dy36">Companies, roles, status, dates, salary and notes you add to the Job Tracker.</td>
+                    <td data-t="t1qmkrkp">Tracking your applications across devices.</td>
+                    <td data-t="t1e65neo">On-device + Firebase Cloud Firestore.</td>
+                    <td data-t="t1aqhppi">None.</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="tc07y26">Referral Program</strong></td>
+                    <td data-t="t1y2j9jl">Your name and referral count (shown on the in-app leaderboard to signed-in users), referral code, the names of friends who joined with your code, and, if you request a payout, your UPI ID or phone number.</td>
+                    <td data-t="thnt9i6">Running the referral program and paying rewards.</td>
+                    <td data-t="tg5gily">Firebase Cloud Firestore (payout details are private to you and the admin).</td>
+                    <td data-t="t813ln0">None. Payout details are used only to send your reward.</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="t18wylup">Purchases</strong></td>
+                    <td data-t="t1hdntwk">Plan, payment status, transaction and subscription IDs. Card or UPI details are entered on the payment provider's page, not in Lyzavo.</td>
+                    <td data-t="t1c1df3i">Providing Premium features, refunds and fraud prevention.</td>
+                    <td data-t="tw5h1zt">Firebase Cloud Firestore and Dodo Payments.</td>
+                    <td data-t="tiepnmk">Dodo Payments (merchant of record).</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="t16kbl35">Notifications</strong></td>
+                    <td data-t="t1siyiyv">Push notification token (Expo / Firebase Cloud Messaging) linked to your user ID.</td>
+                    <td data-t="t1b4sx25">Sending announcements and account notices you allow.</td>
+                    <td data-t="t1apwmoz">Firebase Cloud Firestore.</td>
+                    <td data-t="tvhbd03">Expo and Google Firebase Cloud Messaging (delivery providers).</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="tfro2w4">Support, Feedback &amp; Reports</strong></td>
+                    <td data-t="t1kmznri">Feedback messages and ratings, template suggestions, reports of AI content, and the reason you give when deleting your account.</td>
+                    <td data-t="t1ly2crl">Answering you, improving the app and reviewing reported AI output.</td>
+                    <td data-t="t1apwmoz">Firebase Cloud Firestore.</td>
+                    <td data-t="t1aqhppi">None.</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="t1rza6qv">Workshop Quizzes</strong></td>
+                    <td data-t="t1f80mvq">Only if you join a college workshop quiz with a code: your name, email, answers, score, time taken and whether you left the quiz screen during the quiz.</td>
+                    <td data-t="t1nbw1k5">Running the quiz fairly and showing the live leaderboard (your name and score are visible to others in the same quiz).</td>
+                    <td data-t="t8rsqad">Firebase Realtime Database.</td>
+                    <td data-t="t1aqhppi">None.</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="t1s920z9">Consent Records</strong></td>
+                    <td data-t="tzkktic">Which consents you gave or withdrew (Terms, Privacy Policy, marketing emails), the policy version, time, source (sign-up or Settings) and platform. No name or email.</td>
+                    <td data-t="t1off4g6">Proving consent, as India's DPDP Act requires.</td>
+                    <td data-t="t1apwmoz">Firebase Cloud Firestore.</td>
+                    <td data-t="t1aqhppi">None.</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="t9auttu">Resume Feedback Links</strong></td>
+                    <td data-t="t67dsyf">Only if you use "Share for feedback": a copy of the resume you choose (including the contact details in it), its title and the link status. People you send the link to can add comments with a name they type.</td>
+                    <td data-t="t1jjo7ge">Letting the people you choose view that resume and leave feedback for you. You can stop comments or delete the link at any time, and all your links are deleted when you delete your account.</td>
+                    <td data-t="t1jmc8qs">Firebase Cloud Firestore (shown on lyzavo.xyz).</td>
+                    <td data-t="tsl6e7p">Anyone who has the link can view the resume and its comments.</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="to06no1">Preferences, Practice &amp; Feature Usage</strong></td>
+                    <td data-t="tzqo1ad">Your app language, your Daily Question streak and recent scores (no answer text is kept), and a count of how often you use each new feature (for example Tailor Resume or voice answers), with the first and last time and your platform.</td>
+                    <td data-t="taah9vb">Keeping your settings and streak on all your devices, and understanding which features people use.</td>
+                    <td data-t="t1apwmoz">Firebase Cloud Firestore.</td>
+                    <td data-t="t1aqhppi">None.</td>
+                  </tr>
+                  <tr>
+                    <td><strong data-t="t1ahfu4w">Shared Resume Links</strong></td>
+                    <td data-t="ta1q9jv">Only if you create a QR code or share link for a resume: the resume PDF (including the contact details in it).</td>
+                    <td data-t="t1s6g6vh">Letting anyone with the link view your resume.</td>
+                    <td data-t="tmnwp8v">Public third-party file hosts (catbox.moe, tmpfiles.org or file.io in the app; gofile.io or tmpfiles.org on the web).</td>
+                    <td data-t="tht94rk">The file host; the link is also sent to api.qrserver.com to draw the QR code. Anyone with the link can open the file.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="local-vs-cloud" class="legal-block reveal">
+            <h2 data-t="tqx6pzt"><span class="n">3</span>How the App Works: Local Storage vs. Cloud Sync</h2>
+            <p data-t="t1n007g4">Lyzavo offers a flexible dual-tier storage model designed around user privacy and convenience:</p>
+            <h3 data-t="t19q9e5f">A. Local-First Device Storage (AsyncStorage)</h3>
+            <p data-t="t1ghymkt">Resumes and drafts you create are first saved locally on your device in the app's private storage (AsyncStorage), so editing is fast and works offline. This local copy is never exposed to other apps.</p>
+            <h3 data-t="t1ok3ok7">B. Cloud Synchronization (Firebase Firestore)</h3>
+            <p data-t="ta1rys7">Because Lyzavo requires an account, your resumes, letters, job applications, interview and ATS history, and profile details are synced to Google Cloud Firebase Firestore so you can use them on other devices and on the web.</p>
+            <ul>
+              <li><strong data-t="t1s5dew0">Security Rules:</strong> Our Firestore backend is guarded by strict security rules ensuring that only your authenticated User ID (<code>request.auth.uid</code>) can read, write, update, or delete your resumes.</li>
+              <li data-t="t1jd124t"><strong data-t="tk42xw8">Encryption in Transit:</strong> All data exchanged between your phone and Firebase servers travels through HTTPS (TLS) encrypted channels.</li>
+              <li data-t="t5qer14"><strong data-t="txvcjhm">Cross-Device Restore:</strong> Cloud sync allows you to log into another phone or our web platform and access your exact resume drafts.</li>
+            </ul>
+          </section>
+
+          <section id="ai" class="legal-block reveal">
+            <h2 data-t="tubbmvv"><span class="n">4</span>Groq Artificial Intelligence (AI) Features &amp; Privacy Guarantees</h2>
+            <div class="callout"><strong data-t="t85sh23">AI Processing: No Training on Your Data</strong><p>Lyzavo uses Groq AI models through our own server-side proxy. Your content is sent only when you use an AI feature and is <strong data-t="tcf8yqb">never</strong> used by us to train AI models. Results you keep (for example letters, interview feedback, ATS results and assistant chats) are stored in your account until you delete them.</p></div>
+            <p data-t="t1w0gmn1">The Application includes intelligent career assistance features, including:</p>
+            <ul>
+              <li data-t="t1xybl7y"><strong data-t="t1uti6ih">AI Professional Summary Generator:</strong> Suggests concise executive summaries tailored to your target job title.</li>
+              <li data-t="tq4rqhh"><strong data-t="t2zyqv3">Bullet Point Enhancer:</strong> Rephrases job duties into high-impact, action-verb-driven accomplishments.</li>
+              <li data-t="t1spn4uz"><strong data-t="t1pesn9m">ATS Keyword &amp; Match Checker:</strong> Evaluates your resume against target job descriptions to identify missing keywords and formatting improvements.</li>
+              <li data-t="t6vanxg"><strong data-t="tqig1vd">AI Cover Letters &amp; Resignation Letters:</strong> Drafts letters from the details you enter.</li>
+              <li data-t="t8lnc7r"><strong data-t="t1bg4n7">AI Mock Interviews:</strong> Generates interview questions and evaluates the answers you type.</li>
+              <li data-t="tdru08j"><strong data-t="ts5owuw">Lyzavo Assistant:</strong> An in-app chat assistant that answers questions about using the app and your career.</li>
+            </ul>
+            <h3 data-t="t1d8d88v">How AI Data Flow Works</h3>
+            <ol>
+              <li><strong data-t="tgoilaj">Explicit Trigger Only:</strong> Data is transmitted to our AI endpoint <em data-t="t1mn2dze">only</em> when you intentionally tap an AI action button (such as "Improve with AI" or "Analyze with ATS"). No automated background scraping occurs.</li>
+              <li data-t="t1omrmps"><strong data-t="tgzlq5u">Minimal Payload:</strong> Only the specific text snippet or resume section you requested to optimize is included in the payload.</li>
+              <li data-t="t6e2gf5"><strong data-t="tpbh6gt">Serverless Security Proxy:</strong> Requests route through our secure Vercel serverless proxy, which prevents client API key exposure and strips extraneous metadata before communicating with Groq's high-performance inference engine.</li>
+              <li><strong data-t="t1q6v6rq">Processing by our AI provider:</strong> Groq processes the request to generate the response, under its own terms and <a class="ink" href="https://groq.com/privacy-policy/" target="_blank" rel="noopener" data-t="t12dckix" data-l="lagmhl0">privacy policy</a>. Our proxy does not store the text of your requests; it keeps a daily usage count per account to enforce fair-use limits.</li>
+              <li data-t="t114g42b"><strong data-t="t4d25ne">No Training by Lyzavo:</strong> We do not use your inputs or AI outputs to train or fine-tune any model.</li>
+              <li><strong data-t="t1ljn7d2">Report AI Content:</strong> If an AI result is offensive, harmful or inappropriate, tap the <strong data-t="twa17pl">Report</strong> (flag) button next to it. The reported text is sent to our team for review.</li>
+            </ol>
+          </section>
+
+          <section id="admob" class="legal-block reveal">
+            <h2 data-t="t140xowt"><span class="n">5</span>Google AdMob &amp; Advertising Identifier (AD_ID) Disclosures</h2>
+            <div class="callout"><strong data-t="t1jbm6vn">Google Play Ad Policy Transparency</strong><p>Lyzavo integrates <strong data-t="t1mktqot">Google AdMob</strong> to display <strong data-t="ts2g0hf">rewarded video ads that you choose to watch</strong> (always after a prompt you can decline) to unlock features such as watermark-free exports or extra AI credits. Our website and web app may show Google AdSense ads.</p></div>
+            <p>Google AdMob is operated by <strong data-t="t1oe00gp">Google LLC</strong> (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA):</p>
+            <ul>
+              <li data-t="tiawjon"><strong data-t="tre7k4q">Ad Network:</strong> Google AdMob Mobile Ads SDK</li>
+              <li data-t="t1h583h5"><strong data-t="t19bgi88">Ad Formats:</strong> Rewarded video ads enabling users to unlock premium PDF downloads and export watermark-free resumes for free without mandatory subscriptions.</li>
+              <li><strong data-t="ty03llt">AD_ID Permission:</strong> In compliance with Google Play requirements for Android 12 (API level 31) and higher, the app requests the standard <code>com.google.android.gms.permission.AD_ID</code> to deliver ads and prevent fraudulent traffic.</li>
+            </ul>
+            <h3 data-t="t72mhkg">Your Consent Choices</h3>
+            <p>In the European Economic Area, the UK and Switzerland, and where required by US state privacy laws, we use Google's User Messaging Platform (a Google-certified consent management platform) to ask for your choice before ads are personalised. You can change your choice at any time in the app under <strong data-t="thc4q7n">Settings &rarr; Ad Privacy Choices</strong>. Ads in Lyzavo are limited to content suitable for teens and older.</p>
+            <h3 data-t="t4780lx">What AdMob Collects &amp; Why</h3>
+            <ul>
+              <li data-t="t1yh6ie7"><strong data-t="tujxd9j">Android Advertising Identifier (AAID):</strong> A unique, user-resettable identifier provided by Google Play Services used for ad attribution and frequency capping (preventing repetitive ads).</li>
+              <li data-t="t1x6e9b3"><strong data-t="t1rqvdky">IP Address &amp; Coarse Location:</strong> Used to deliver region-relevant advertisements and detect fraudulent click/impression activity.</li>
+              <li data-t="tf4v1c6"><strong data-t="t1ejxl13">Ad Interaction Metrics:</strong> Timestamp, completion of rewarded videos (triggering watermark removal rewards), and diagnostics.</li>
+            </ul>
+            <h3 data-t="tjox7p9">Google Partner Sites Disclosure</h3>
+            <p data-t="t1h617tu">For complete details on how Google processes data when you use apps that integrate Google services, please consult Google's official policies:</p>
+            <ul>
+              <li><strong data-t="t1a4mqwn">How Google uses information from sites or apps that use our services:</strong> <a class="ink" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" data-t="t1pi2zov" data-l="l1nn9j5y">https://policies.google.com/technologies/partner-sites</a></li>
+              <li><strong data-t="ttyp1jc">Google Privacy Policy:</strong> <a class="ink" href="https://policies.google.com/privacy" target="_blank" rel="noopener" data-t="t194zisn" data-l="l1pcteda">https://policies.google.com/privacy</a></li>
+            </ul>
+            <h3 data-t="tg9y5mj">How to Reset or Delete Your Advertising ID on Android</h3>
+            <p data-t="t1rrfmtk">You have full control over personalized advertising on Android devices:</p>
+            <ol>
+              <li>Open your Android device's <strong data-t="t1dsdciy">Settings</strong> app.</li>
+              <li>Select <strong data-t="tj7f9p4">Google</strong> &rarr; <strong data-t="t1znt83">Ads</strong> (or <strong data-t="t1661kep">Privacy</strong> &rarr; <strong data-t="t1znt83">Ads</strong> on newer Android versions).</li>
+              <li>Tap <strong data-t="tf33ynb">Delete advertising ID</strong> (or enable <strong data-t="ticyh4b">Opt out of Ads Personalization</strong>).</li>
+            </ol>
+            <p><em data-t="tjsvmhu">Note: Deleting your advertising ID will not remove ads from the app, but advertisements will be contextual rather than personalized based on your browsing activity.</em></p>
+          </section>
+
+          <section id="permissions" class="legal-block reveal">
+            <h2 data-t="tezv4qt"><span class="n">6</span>Device Permissions Breakdown</h2>
+            <p data-t="t1qf8cd0">Lyzavo adheres to the principle of least privilege. Permissions are requested dynamically only at the moment a user invokes a feature requiring that access:</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th data-t="t25v8bo">Android Permission</th>
+                    <th data-t="t1lg0nsc">Optional / Required</th>
+                    <th data-t="txzdll8">Detailed Justification</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-t="t13yldsb">No camera or storage permission</td>
+                    <td data-t="tncan73">Not requested</td>
+                    <td data-t="t1cc4khk">Profile photos are chosen with the Android system photo picker, resume files with the system document picker, and PDFs are saved through the system file dialog. None of these need a permission.</td>
+                  </tr>
+                  <tr>
+                    <td><code>android.permission.POST_NOTIFICATIONS</code></td>
+                    <td data-t="tdvk4j">Optional (Android 13+)</td>
+                    <td data-t="t1xfvlm4">Asked after you sign in. Used for announcements and account notices sent as push notifications, and for job-application reminders you set in the Job Tracker (scheduled on your phone). You can turn them off at any time in Android settings or in the app's Settings.</td>
+                  </tr>
+                  <tr>
+                    <td data-t="t1pie48l"><code>android.permission.RECORD_AUDIO</code> (microphone)</td>
+                    <td data-t="tmqualy">Optional</td>
+                    <td data-t="tb2gp11">Asked only when you tap the microphone to answer an AI Interview or Daily Question by voice. Your phone's speech-recognition service (on most Android phones, Google's) turns your speech into text. Lyzavo receives only that text and treats it like a typed answer. We never record, upload or store audio.</td>
+                  </tr>
+                  <tr>
+                    <td><code>android.permission.INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+                    <td data-t="t1uabm27">Required</td>
+                    <td data-t="tpcgu6y">Enables communication with Firebase for account login and cloud sync, secure calls to our AI proxy, downloading template fonts, and loading AdMob ads.</td>
+                  </tr>
+                  <tr>
+                    <td><code>com.google.android.gms.permission.AD_ID</code></td>
+                    <td data-t="t1psdozi">Required (by AdMob SDK)</td>
+                    <td data-t="t1bogaj1">Required on Android 12+ to allow Google Mobile Ads SDK to query the advertising ID for ad delivery and fraud detection.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="pdf-export" class="legal-block reveal">
+            <h2 data-t="t10ik8yl"><span class="n">7</span>Client-Side PDF Generation &amp; Export</h2>
+            <p>A critical privacy advantage of Lyzavo is that <strong data-t="tv6x6tw">PDF rendering occurs directly on your device</strong>:</p>
+            <ul>
+              <li data-t="t3xpgr7">We utilize native client-side rendering engines (expo-print) that compile HTML/CSS templates directly into high-resolution PDF documents within your phone's memory.</li>
+              <li data-t="t1lwb97i">Your completed PDF resume is saved directly to your local file storage using the Android Storage Access Framework (SAF) or shared via the native Android Share sheet (WhatsApp, Gmail, Google Drive, etc.).</li>
+              <li data-t="t5my85o"><strong data-t="t1qt8lod">We do not upload your resume PDFs to any server</strong> to render, download or share them through your phone. Your career documents remain under your local control.</li>
+              <li data-t="toeiui1"><strong data-t="t1iwwgak">Exception: share links and QR codes.</strong> If you choose to create a share link or QR code for a resume, the PDF is uploaded to a public third-party file host (catbox.moe, tmpfiles.org or file.io in the app; gofile.io or tmpfiles.org on the web) and the link is sent to api.qrserver.com to draw the QR code. Anyone with the link can open the file. These services keep files under their own rules (some permanently) and we cannot delete these copies, even when you delete your account.</li>
+            </ul>
+          </section>
+
+          <section id="retention-deletion" class="legal-block reveal">
+            <h2 data-t="t1orv3dh"><span class="n">8</span>Data Retention, Account Deletion &amp; User Rights</h2>
+            <p data-t="tguq4yb">We believe you should have complete ownership over your career data and retain it only as long as you find our service useful:</p>
+            <h3 data-t="t1f60uak">Data Retention Lifecycles</h3>
+            <ul>
+              <li data-t="t1fzmebc"><strong data-t="t1y9660o">Local Data:</strong> Retained in your device storage until you delete individual resumes, clear app storage in Android Settings, or uninstall the app.</li>
+              <li data-t="t1vqz6b8"><strong data-t="t1pb8noq">Cloud Data:</strong> Resumes, letters, job applications, interview, ATS and chat history are kept until you delete them or delete your account.</li>
+              <li data-t="t4r2btn"><strong data-t="tm346ed">Diagnostics:</strong> Error and API usage records linked to your user ID are deleted with your account.</li>
+              <li data-t="tgm3ffb"><strong data-t="t1funfmt">AI Requests:</strong> Our proxy does not store the text of requests. Results you keep are stored as cloud data (above).</li>
+              <li data-t="t1qxewql"><strong data-t="t1ddcycd">Account Deletion Record:</strong> When you delete your account we keep only the reason you gave (without your email) for up to 90 days, to improve the service.</li>
+              <li data-t="tssiy1i"><strong data-t="t1o1sl0d">Consent Records:</strong> Kept for 1 year after your account is deleted, to prove the consent you gave (legal obligation under the DPDP Act), then deleted automatically. They contain no name or email.</li>
+              <li data-t="t1caoz2y"><strong data-t="ti7h21b">AI Usage Counters:</strong> Our server's daily fair-use counters (per account, or a scrambled IP address when signed out) expire after 3 days.</li>
+              <li data-t="t19i1j9s"><strong data-t="tw97cfl">Payment Records:</strong> Kept by us and Dodo Payments for as long as tax, accounting and fraud-prevention laws require, even after account deletion.</li>
+              <li data-t="t1nweyiq"><strong data-t="th4zpen">Support Communications:</strong> Inquiries sent to our support email are retained for up to 12 months solely for customer service history and then deleted.</li>
+            </ul>
+            <h3 data-t="tnvyb9e">How to Delete Your Account and Data</h3>
+            <div class="callout warn"><strong data-t="t3rnjm8">Immediate deletion options</strong><p>You can delete your account and all associated data in two straightforward ways. You can also delete only some data (resumes, ATS history or chat history) in the app under <strong data-t="t1ga04lk">Profile &rarr; Delete Account Data</strong>.</p>
+              <ol>
+                <li><strong data-t="txcr1im">Self-Service In-App:</strong> Open your <strong data-t="t1m34z6w">Profile</strong> (profile icon &rarr; View Profile) &rarr; <strong data-t="t135hgf7">Delete account</strong> (or <strong data-t="t14z4rx2">Settings &rarr; Privacy &amp; Consent</strong>), then confirm with your password or Google account. Your account is deleted immediately and all linked data is erased from our servers.</li>
+                <li><strong data-t="t1201sat">Direct Developer Request:</strong> Email us directly at <a class="ink" href="mailto:lyzavo.xyz@gmail.com?subject=Account%20and%20Data%20Deletion%20Request" data-t="tr643b2" data-l="l8qr957">lyzavo.xyz@gmail.com</a> from your registered account email with the subject line <em data-t="ts3mte7">"Account and Data Deletion Request"</em>. All associated Firestore documents and Firebase Auth records will be permanently erased within <strong data-t="t10ansb1">7 business days</strong>. Full details: <a class="ink" href="/delete-account" data-t="tcckixs" data-l="lqcp64j">www.lyzavo.xyz/delete-account</a>.</li>
+              </ol>
+            </div>
+          </section>
+
+          <section id="security" class="legal-block reveal">
+            <h2 data-t="tp0d9dl"><span class="n">9</span>Data Security Safeguards</h2>
+            <p data-t="t7u4r6m">We deploy defense-in-depth technical and organizational measures to safeguard your personal data:</p>
+            <ul>
+              <li data-t="tfexzjd"><strong data-t="t1tikoqt">Transport Layer Security:</strong> All API communication (Firebase, Groq AI proxy, Web platform) is encrypted in transit with HTTPS (TLS).</li>
+              <li data-t="t9p9zya"><strong data-t="t1e456yo">Granular Authorization:</strong> Firebase Security Rules validate that write, update, and read requests match the authenticating token's UID. No user can access or view another user's resumes.</li>
+              <li data-t="t1qla66v"><strong data-t="t2cboml">No Hardcoded Private Keys:</strong> AI provider secrets and sensitive credentials are maintained in encrypted backend serverless variables, never exposed in client application binaries.</li>
+            </ul>
+          </section>
+
+          <section id="children" class="legal-block reveal">
+            <h2 data-t="t1cts2eh"><span class="n" data-t="t1g3h52v">10</span>Children's Privacy (Under 18)</h2>
+            <p>Lyzavo is meant for adults aged 18 and over (job seekers, university students and working professionals). Under India's DPDP Act, personal data of anyone under 18 may only be processed with verifiable consent from a parent or lawful guardian, which we do not collect. Please do not create an account if you are under 18. If we learn that an account belongs to someone under 18, we will delete it and its data. Parents or guardians who believe their child has given us personal data can contact us at <a class="ink" href="mailto:lyzavo.xyz@gmail.com" data-t="tr643b2" data-l="lem7uuc">lyzavo.xyz@gmail.com</a> for immediate removal. We do not track or target advertising at children.</p>
+          </section>
+
+          <section id="legal-rights" class="legal-block reveal">
+            <h2 data-t="teyg06y"><span class="n" data-t="t1fthjdw">11</span>Your Rights, Consent &amp; International Transfers</h2>
+            <p>Depending on where you reside, you possess specific statutory rights under data protection legislation including the <strong data-t="tpsqqma">General Data Protection Regulation (GDPR)</strong>, the <strong data-t="t1vld771">California Consumer Privacy Act (CCPA)</strong>, and India's <strong data-t="t6xzyj3">Digital Personal Data Protection (DPDP) Act</strong>:</p>
+            <ul>
+              <li data-t="tlghpk1"><strong data-t="t1ymjser">Right of Access &amp; Portability:</strong> The right to receive a copy of your personal data in a structured, commonly used machine-readable format.</li>
+              <li data-t="t1ki1qo6"><strong data-t="t1la5qog">Right to Rectification:</strong> The right to modify, correct, or update incomplete or inaccurate details in your resume.</li>
+              <li data-t="t104ceki"><strong data-t="t1t5u754">Right to Erasure ("Right to Be Forgotten"):</strong> The right to have all your personal and account data completely deleted.</li>
+              <li><strong data-t="tv7xsk6">Right to Withdraw Consent:</strong> You can withdraw consent at any time, as easily as you gave it: marketing emails in <strong data-t="t14z4rx2">Settings &rarr; Privacy &amp; Consent</strong>; personalised ads in <strong data-t="thc4q7n">Settings &rarr; Ad Privacy Choices</strong> (where shown) or Android Settings; notifications in your phone's settings. The Terms of Service and this Privacy Policy are needed to run your account, so withdrawing them means deleting your account; we then stop processing and erase your data except what the law requires us to keep. Withdrawal does not affect processing done before it.</li>
+              <li data-t="t8o8a76"><strong data-t="trmj0fa">Right to Grievance Redressal (DPDP Act):</strong> You can complain to our Grievance Officer (section 12). We acknowledge within 7 days and aim to resolve within 30 days.</li>
+              <li data-t="t42avk6"><strong data-t="t14u1iv4">Right to Nominate (DPDP Act):</strong> You can nominate a person to exercise your rights if you die or become unable to. Email us with their name and contact details.</li>
+              <li data-t="t11iqum5"><strong data-t="t1bys2vh">Complaint to the Data Protection Board of India:</strong> If you are not satisfied with our response, you can complain to the Data Protection Board of India after using our grievance process.</li>
+            </ul>
+            <p>To exercise any of these rights, email <a class="ink" href="mailto:lyzavo.xyz@gmail.com" data-t="tr643b2" data-l="lem7uuc">lyzavo.xyz@gmail.com</a> from your account's email address so we can confirm it is you. We respond to all verified requests within the time the law allows.</p>
+            <h3 data-t="t1cl7dyj">Where Your Data Is Processed</h3>
+            <p data-t="t1he333r">Your data is stored on Google Cloud (Firebase) servers; our Realtime Database is in Singapore and other Google services may store data in India or other countries. Our service providers Groq (AI), Vercel (hosting of our web app and AI / payment server), Expo (push notification delivery) and Google's advertising services process data mainly in the United States; Dodo Payments processes payments as merchant of record. The DPDP Act allows transfers outside India except to countries restricted by the Government of India, and we do not transfer data to any restricted country.</p>
+            <h3 data-t="t1gonim8">Security Breaches</h3>
+            <p data-t="tezihdq">If a personal data breach affects you, we will inform you and the Data Protection Board of India as the law requires.</p>
+          </section>
+
+          <section id="contact" class="legal-block reveal">
+            <h2 data-t="t15wtu8c"><span class="n" data-t="t1gngcgt">12</span>Grievance Officer &amp; Contact</h2>
+            <p data-t="tbn45lv">If you have any questions, feedback, or concerns regarding this Privacy Policy or our privacy practices, please contact our Data Protection representative. You can reach out to us at any time using the direct contact points below:</p>
+            <dl class="legal-facts">
+              <div><dt data-t="t1wzqqeg">Grievance Officer</dt><dd data-t="t1g1r9a8">Jai Jadhav (Lyzavo)</dd></div>
+              <div><dt data-t="t16v9ql9">Support Email</dt><dd><a class="ink" href="mailto:lyzavo.xyz@gmail.com" data-t="tr643b2" data-l="lem7uuc">lyzavo.xyz@gmail.com</a></dd></div>
+              <div><dt data-t="tood9d6">Official Website</dt><dd><a class="ink" href="https://lyzavo.xyz/" target="_blank" rel="noopener" data-t="ts32o6r" data-l="l17soft2">lyzavo.xyz</a></dd></div>
+              <div><dt data-t="t5loig">Hosted Policy URL</dt><dd><a class="ink" href="/privacy-policy" data-t="t7feb5p" data-l="ltndbbi">/privacy-policy</a></dd></div>
+              <div><dt data-t="tzx45o3">Jurisdiction</dt><dd data-t="t1wv16cg">Yavatmal, Maharashtra, India</dd></div>
+            </dl>
+            <p>Related documents: <a class="ink" href="/terms" data-t="t1z0q7na" data-l="lchzd7">Terms &amp; Conditions</a>, <a class="ink" href="/data-privacy" data-t="t7v0afd" data-l="lnsm3u8">Data &amp; Privacy</a>, <a class="ink" href="/refund-policy" data-t="t1ub0tvp" data-l="l1bfmt1y">Refund Policy</a>, <a class="ink" href="/ai-disclaimer" data-t="t1n8k0zc" data-l="lbgsdcm">AI Disclaimer</a>, <a class="ink" href="/contact" data-t="t97jyn9" data-l="la3mmbh">Contact</a>.</p>
+          </section>
+        </article>
+      </div>
+    </section>
+
   </main>
 
-  <script src="/assets/legal-sync.js" defer></script>
+  <footer class="site-footer">
+    <div class="footer-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="container">
+      <div class="footer-cta reveal" data-sec="global__footer_cta" data-sec-name="Footer: “Ready to land the job?” banner">
+        <div>
+          <h2 data-t="t1oi3zx2">Ready to land the job?</h2>
+          <p data-t="t1bv0pwt">Build your resume free, on your phone or on the web. It takes about ten minutes.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-light btn-lg" href="https://www.lyzavo.xyz/web/login?type=signup" data-t="thi8eza" data-l="lj5fo5a">Create my resume <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-glass btn-lg" href="/download" data-t="t1jyph9d" data-l="l1l70ymf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg> Get the app</a>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-brand reveal" data-sec="global__footer_brand" data-sec-name="Footer: logo, tagline & app button">
+          <a class="brand" href="/" aria-label="Lyzavo home" data-no-cms>
+            <img src="/assets/img/logo-112.webp" alt="" width="34" height="34" loading="lazy" decoding="async">
+            <span class="brand-name">Lyza<span>vo</span></span>
+          </a>
+          <p data-t="t1vjmphz">The AI resume builder and career suite that helps you write a resume recruiters read, and land the job you want.</p>
+          <a class="store-btn" data-link="play" href="https://play.google.com/store/apps/details?id=com.jcompany.resumebuilder" rel="noopener" target="_blank" data-l="li4j6kk">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.3 2.6c-.2.2-.3.6-.3 1v16.8c0 .4.1.8.3 1l9.3-9.4z" fill="#00d7fe"/><path d="m16.7 15.1-3.1-3.1-9.3 9.4c.3.4.9.4 1.5.1z" fill="#f63448"/><path d="M20.6 10.8 16.7 8.6 13.6 12l3.1 3.1 3.9-2.2c1.1-.6 1.1-1.5 0-2.1z" fill="#ffd500"/><path d="M5.8 2.5c-.6-.3-1.2-.3-1.5.1l9.3 9.4 3.1-3.4z" fill="#2be476"/></svg><span><small data-t="t3zx9x4">Get it on</small><strong data-t="tpsimj">Google Play</strong></span>
+          </a>
+          <div class="socials" aria-label="Lyzavo on social media">
+            <a data-social="instagram" href="https://www.instagram.com/lyzavo.xyz/" target="_blank" rel="noopener" aria-label="Instagram" data-l="l1n2ufd4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/></svg></a>
+            <a data-social="linkedin" href="https://www.linkedin.com/company/lyzavo.xyz" target="_blank" rel="noopener" aria-label="LinkedIn" data-l="lims5c3"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V21h-4z"/></svg></a>
+            <a data-social="x" href="#" target="_blank" rel="noopener" aria-label="X (Twitter)" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a>
+            <a data-social="youtube" href="#" target="_blank" rel="noopener" aria-label="YouTube" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.3 5 12 5 12 5s-6.3 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.7 19 12 19 12 19s6.3 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
+            <a data-social="facebook" href="#" target="_blank" rel="noopener" aria-label="Facebook" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg></a>
+            <a data-social="whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.2 1.4z"/></svg></a>
+            <a data-social="telegram" href="#" target="_blank" rel="noopener" aria-label="Telegram" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 18.7 19.7c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.4l-4.8-1.5c-1-.3-1-1 .2-1.5L20.5 3.2c.9-.3 1.6.2 1.4 1.4z"/></svg></a>
+            <a data-link="email" href="mailto:lyzavo.xyz@gmail.com" aria-label="Email us" data-l="laxhprw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col reveal" style="--d:.06s" data-sec="global__footer_product" data-sec-name="Footer: Product links">
+          <h4 data-t="t1c8ti6a">Product</h4>
+          <ul>
+            <li><a href="/resume-builder" data-t="t1sa34sq" data-l="l1lwb025">AI Resume Builder</a></li>
+            <li><a href="/cover-letter" data-t="tak1tac" data-l="lc81i0o">Cover Letter Generator</a></li>
+            <li><a href="/ats-checker" data-t="tlwy8bu" data-l="l1kf8lmo">ATS Resume Checker</a></li>
+            <li><a href="/ai-interview" data-t="t1cnvgp7" data-l="lzy4to1">AI Mock Interview</a></li>
+            <li><a href="/resignation-letter" data-t="tqi6c33" data-l="l1ec12l">Resignation Letter</a></li>
+            <li><a href="/features" data-t="tyf0h6" data-l="lerlzod">All features</a></li>
+            <li><a href="/download" data-t="t19kh2ys" data-l="ln8husa">Download the app</a></li>
+            <li><a href="/pricing" data-t="t1irgb16" data-l="l1dyub5a">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col reveal" style="--d:.12s" data-sec="global__footer_company" data-sec-name="Footer: Company links">
+          <h4 data-t="t6a4cq2">Company</h4>
+          <ul>
+            <li><a href="/about" data-t="tu43ebf" data-l="l14ze31u">About us</a></li>
+            <li><a href="/contact" data-t="t65g9ek" data-l="l1o2czym">Contact us</a></li>
+            <li><a href="https://www.lyzavo.xyz/web/login?type=login" data-auth="signin" data-t="tu3lppg" data-l="l1r9s13v">Sign in</a></li>
+            <li><a href="https://www.lyzavo.xyz/web/login?type=signup" data-t="t1pip1n3" data-l="l1qf2m9t">Create account</a></li>
+            <li><a data-link="play" href="https://play.google.com/store/apps/details?id=com.jcompany.resumebuilder" target="_blank" rel="noopener" data-t="tazcizc" data-l="l1k906oz">Android app</a></li>
+          </ul>
+        </div>
+        <div class="footer-col reveal" style="--d:.18s" data-sec="global__footer_legal" data-sec-name="Footer: Legal links">
+          <h4 data-t="tcxkl4q">Legal</h4>
+          <ul>
+            <li><a href="/terms" data-t="tvgtsw7" data-l="l12ypmcc">Terms &amp; Conditions</a></li>
+            <li><a href="/privacy-policy" data-t="t1wcf3nc" data-l="lz2knn9">Privacy Policy</a></li>
+            <li><a href="/data-privacy" data-t="t1kh4ei0" data-l="l10z74v1">Data &amp; Privacy</a></li>
+            <li><a href="/refund-policy" data-t="t1gzc2dm" data-l="l1rbs1or">Refund Policy</a></li>
+            <li><a href="/ai-disclaimer" data-t="t4b2vrr" data-l="l122g8h7">AI Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <nav class="footer-templates" aria-label="Templates" data-sec="global__footer_templates" data-sec-name="Footer: template cards">
+        <div class="ft-group">
+          <div class="ft-head"><h5 data-t="t1jxdgz2">Resume templates</h5><span class="ft-count" data-t="t1e0n459">20</span></div>
+          <div class="ft-links"><a href="/resume-builder#template-ats_latex_prime">LaTeX Prime</a><a href="/resume-builder#template-ats_latex_modern">LaTeX Modern</a><a href="/resume-builder#template-ats_latex_classic">LaTeX Classic</a><a href="/resume-builder#template-compact_clean">Compact Clean</a><a href="/resume-builder#template-compact_classic">Compact Classic</a><a href="/resume-builder#template-professional">Professional</a><a href="/resume-builder#template-executive">Executive</a><a href="/resume-builder#template-modern">Modern</a><a href="/resume-builder#template-minimalist">Minimalist</a><a href="/resume-builder#template-creative">Creative</a><a href="/resume-builder#template-tech">Tech Innovator</a><a href="/resume-builder#template-grey_minimal">Grey Minimal</a><a href="/resume-builder#template-beige_modern">Beige Modern</a><a href="/resume-builder#template-bw_split">BW Classic</a><a href="/resume-builder#template-corporate_dark">Corporate Dark</a><a href="/resume-builder#template-elegant">Elegant</a><a href="/resume-builder#template-elegant_nophoto">Elegant (No Photo)</a><a href="/resume-builder#template-academic">Academic</a><a href="/resume-builder#template-starter">Starter</a><a href="/resume-builder#template-corporate">Corporate</a></div>
+          <a class="ft-all" href="/resume-builder#templates" data-t="tmaqjzq" data-l="l1p01cer">View all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="ft-group">
+          <div class="ft-head"><h5 data-t="t12g1ob8">Cover letter templates</h5><span class="ft-count">4</span></div>
+          <div class="ft-links"><a href="/cover-letter#cover-executive">Executive Modern</a><a href="/cover-letter#cover-classic">Corporate Classic</a><a href="/cover-letter#cover-minimalist">Clean Minimalist</a><a href="/cover-letter#cover-emerald">Emerald Tech</a></div>
+          <a class="ft-all" href="/cover-letter" data-t="tmaqjzq" data-l="lxuyoxe">View all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="ft-group">
+          <div class="ft-head"><h5 data-t="tfg2hhm">Resignation letter templates</h5><span class="ft-count">3</span></div>
+          <div class="ft-links"><a href="/resignation-letter#resignation-executive">Formal Executive</a><a href="/resignation-letter#resignation-modern">Modern Corporate</a><a href="/resignation-letter#resignation-minimalist">Clean Minimalist</a></div>
+          <a class="ft-all" href="/resignation-letter" data-t="tmaqjzq" data-l="l1gaxuco">View all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </nav>
+
+      <div class="made-with" data-sec="global__footer_bottom" data-sec-name="Footer: copyright & “Made with ♥”">
+        <span data-cms="footer.copyright">© 2026 Lyzavo. All rights reserved.</span>
+        <span data-cms="footer.madeWith">Made with <span class="heart" aria-label="love">♥</span> by <b>Lyzavo</b> in India</span>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true" data-sec="global__footer_wordmark" data-sec-name="Footer: big Lyzavo wordmark"><span data-cms="footer.wordmark">Lyza<b class="wm-vo">vo</b></span></div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" data-sec="global__to_top" data-sec-name="Back-to-top button" aria-label="Back to top" tabindex="-1">
+    <svg class="to-top-ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><circle class="bar" cx="24" cy="24" r="21"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <div class="auth" id="auth" hidden data-sec="global__auth" data-sec-name="Sign-in popup" data-sec-lock>
+    <div class="auth-backdrop" data-auth-close></div>
+    <div class="auth-dialog" role="dialog" aria-modal="true" aria-labelledby="auth-title" aria-describedby="auth-desc">
+      <aside class="auth-side">
+        <div class="auth-orbs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <button class="auth-back" type="button" data-auth-close aria-label="Close sign in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+        <div class="auth-side-in" data-auth-side="signin">
+          <span class="auth-chip" data-no-cms><img src="/assets/img/logo-112.webp" alt="" width="22" height="22" loading="lazy" decoding="async"><b>Lyza<span>vo</span></b></span>
+          <h3 data-t="takd0f6">New here?</h3>
+          <p data-t="t15wexwb">Join us today and discover a world of possibilities. Create your account in seconds!</p>
+          <a class="auth-signup" href="https://www.lyzavo.xyz/web/login?type=signup" data-auth-go="signup" data-t="twlfa3v" data-l="l48jak3">Sign up</a>
+        </div>
+        <div class="auth-side-in" data-auth-side="signup" hidden>
+          <span class="auth-chip" data-no-cms><img src="/assets/img/logo-112.webp" alt="" width="22" height="22" loading="lazy" decoding="async"><b>Lyza<span>vo</span></b></span>
+          <h3 data-t="tk3jmfx">One of us?</h3>
+          <p data-t="t1weqxmx">Welcome back! Sign in to continue your journey and manage your professional resumes.</p>
+          <a class="auth-signup" href="https://www.lyzavo.xyz/web/login?type=login" data-auth-go="signin" data-t="trobk0p" data-l="lzprm0e">Sign in</a>
+        </div>
+        <div class="auth-side-in" data-auth-side="busy" hidden>
+          <span class="auth-chip" data-no-cms><img src="/assets/img/logo-112.webp" alt="" width="22" height="22" loading="lazy" decoding="async"><b>Lyza<span>vo</span></b></span>
+          <h3 data-t="t25i0ug">One account</h3>
+          <p data-t="t1qinfsf">Your resumes, letters and ATS scores follow you on the website, the web app and the Android app.</p>
+        </div>
+      </aside>
+
+      <div class="auth-main">
+        <button class="auth-x" type="button" data-auth-close aria-label="Close sign in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+        <div class="auth-body">
+          <div class="auth-view" data-auth-view="signin">
+            <h2 id="auth-title" data-t="t1sk2zw0">Sign in</h2>
+            <p class="auth-sub" id="auth-desc" data-t="tmvtpjp">Welcome back! Enter your details to continue.</p>
+            <form class="auth-form" id="auth-form" novalidate autocomplete="on">
+              <label class="pill-input">
+                <span class="sr-only">Email address</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <input type="email" name="email" inputmode="email" autocomplete="username" placeholder="Email Address" maxlength="254" required spellcheck="false" autocapitalize="off">
+              </label>
+              <label class="pill-input">
+                <span class="sr-only">Password</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                <input type="password" name="password" autocomplete="current-password" placeholder="Password" maxlength="128" required>
+                <button class="pw-toggle" type="button" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+              </label>
+              <div class="auth-row"><button class="auth-link" type="button" data-auth-go="reset" data-t="td7z3gn">Forgot password?</button></div>
+              <p class="auth-msg" role="alert" hidden></p>
+              <button class="btn btn-primary btn-lg auth-submit" type="submit"><span class="label" data-t="t195usvr">Login</span><span class="spin" aria-hidden="true"></span></button>
+            </form>
+            <div class="auth-or"><span data-t="t4k4v2n">or</span></div>
+            <button class="btn btn-lg google-btn" type="button" data-auth-google><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.5 12.3c0-.8-.1-1.5-.2-2.3H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.8h3.6c2.1-1.9 3.2-4.8 3.2-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.8c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.9A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7H2.1a11 11 0 0 0 0 10z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7l3.7 2.9C6.7 7.3 9.1 5.4 12 5.4z"/></svg><span class="label" data-t="t1wsdyxs">Continue with Google</span><span class="spin" aria-hidden="true"></span></button>
+          </div>
+
+          <div class="auth-view" data-auth-view="signup" hidden>
+            <h2 data-t="t1ldjl1y">Sign up</h2>
+            <p class="auth-sub" data-t="ti2gsdm">Join us today and build ATS-optimized resumes.</p>
+            <form class="auth-form auth-form-up" id="auth-signup" novalidate autocomplete="on">
+              <div class="auth-pair">
+                <label class="pill-input">
+                  <span class="sr-only">Full name</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+                  <input type="text" name="name" autocomplete="name" placeholder="Full Name" maxlength="60" required>
+                </label>
+                <label class="pill-input">
+                  <span class="sr-only">Mobile number</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+                  <input type="tel" name="mobile" inputmode="numeric" autocomplete="tel-national" placeholder="Mobile Number" maxlength="10" required>
+                </label>
+              </div>
+              <label class="pill-input">
+                <span class="sr-only">Email address</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <input type="email" name="email" inputmode="email" autocomplete="email" placeholder="Email Address" maxlength="254" required spellcheck="false" autocapitalize="off">
+              </label>
+              <div class="auth-pair">
+                <label class="pill-input">
+                  <span class="sr-only">Password</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                  <input type="password" name="password" autocomplete="new-password" placeholder="Password" minlength="8" maxlength="128" required>
+                  <button class="pw-toggle" type="button" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+                </label>
+                <label class="pill-input">
+                  <span class="sr-only">Confirm password</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+                  <input type="password" name="confirm" autocomplete="new-password" placeholder="Confirm Password" maxlength="128" required>
+                </label>
+              </div>
+              <label class="pill-input ref-input">
+                <span class="sr-only">Referral code (optional)</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7M7.5 8a2.5 2.5 0 1 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 1 1 0 5"/></svg>
+                <input type="text" name="ref" autocomplete="off" placeholder="Referral Code (Optional)" maxlength="16" spellcheck="false" autocapitalize="characters">
+                <span class="ref-state" data-ref-state aria-live="polite"></span>
+              </label>
+              <p class="auth-msg" role="alert" hidden></p>
+              <button class="btn btn-primary btn-lg auth-submit" type="submit"><span class="label" data-t="tb6v014">Sign up</span><span class="spin" aria-hidden="true"></span></button>
+              <p class="auth-terms">By signing up you agree to our <a href="/terms" target="_blank" rel="noopener" data-t="tqz0ldm" data-l="l1gktu0p">Terms</a> and <a href="/privacy-policy" target="_blank" rel="noopener" data-t="tgxq62t" data-l="litl77o">Privacy Policy</a>.</p>
+            </form>
+            <div class="auth-or"><span data-t="t4k4v2n">or</span></div>
+            <button class="btn btn-lg google-btn" type="button" data-auth-google><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.5 12.3c0-.8-.1-1.5-.2-2.3H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.8h3.6c2.1-1.9 3.2-4.8 3.2-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.8c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.9A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7H2.1a11 11 0 0 0 0 10z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7l3.7 2.9C6.7 7.3 9.1 5.4 12 5.4z"/></svg><span class="label" data-t="t1wsdyxs">Continue with Google</span><span class="spin" aria-hidden="true"></span></button>
+          </div>
+
+          <div class="auth-view" data-auth-view="reset" hidden>
+            <h2 data-t="t1ayhnww">Reset password</h2>
+            <p class="auth-sub" data-t="tcpzd75">We’ll email you a link to choose a new password.</p>
+            <form class="auth-form" id="auth-reset" novalidate>
+              <label class="pill-input">
+                <span class="sr-only">Email address</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <input type="email" name="email" inputmode="email" autocomplete="username" placeholder="Email Address" maxlength="254" required spellcheck="false" autocapitalize="off">
+              </label>
+              <p class="auth-msg" role="alert" hidden></p>
+              <button class="btn btn-primary btn-lg auth-submit" type="submit"><span class="label" data-t="t1i52pw1">Send reset link</span><span class="spin" aria-hidden="true"></span></button>
+            </form>
+            <p class="auth-foot"><button class="auth-link" type="button" data-auth-go="signin" data-t="tvo90uu">← Back to sign in</button></p>
+          </div>
+
+          <div class="auth-view auth-done" data-auth-view="busy" hidden>
+            <span class="auth-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>
+            <h2 data-auth-busy-title data-no-cms>You’re signed in</h2>
+            <p class="auth-sub" data-auth-busy-text role="status" data-no-cms>Opening your Lyzavo workspace…</p>
+            <span class="auth-progress" aria-hidden="true"><i></i></span>
+            <div class="auth-done-actions" data-auth-done-actions hidden>
+              <a class="btn btn-primary btn-lg" href="https://www.lyzavo.xyz/web/login?type=login" data-auth-continue data-t="ts7fwm9" data-l="llf7d24">Open the web app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <button class="btn btn-ghost btn-lg" type="button" data-auth-close data-t="ttpvc3y">Stay on the website</button>
+            </div>
+          </div>
+        </div>
+        <p class="auth-secure" data-t="t101fe6z"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Secured by Google Firebase · one account for the website and app</p>
+      </div>
+    </div>
+  </div>
 </body>
 </html>

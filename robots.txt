@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lyzavo.xyz/sitemap.xml
+Sitemap: https://www.lyzavo.xyz/sitemap.xml

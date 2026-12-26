@@ -1,0 +1,404 @@
+<!--meta {"title":"Privacy Policy & Data Transparency | Lyzavo","description":"Privacy Policy v3.0 (December 11, 2026): how Lyzavo collects, stores and protects your data, consent records, AI and ad disclosures, deletion and your legal rights.","nav":"legal","priority":0.4}-->
+    <section class="page-hero legal-hero">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>Legal</span>
+        <h1 class="reveal" style="--d:.06s">Privacy Policy &amp; <span class="hl">Data Transparency</span></h1>
+        <p class="lead reveal" style="--d:.12s">How Lyzavo collects, processes, stores and protects your data, including our AI and advertising disclosures and your privacy rights.</p>
+        <div class="legal-meta reveal" style="--d:.18s"><span>{{icon:clock}} Last updated: December 23, 2026</span><span>{{icon:shield}} Version 3.1 &middot; Applies to the Lyzavo app and website</span></div>
+      </div>
+    </section>
+
+    <section class="section tight legal-section">
+      <div class="container legal-layout">
+        <aside class="legal-toc" aria-label="On this page">
+          <p>On this page</p>
+          <nav>
+            <a href="#summary">1. Summary &amp; Core Privacy Principles</a>
+            <a href="#information-collected">2. Information We Collect (Granular Data Matrix)</a>
+            <a href="#local-vs-cloud">3. How the App Works: Local Storage vs. Cloud Sync</a>
+            <a href="#ai">4. Groq Artificial Intelligence (AI) Features &amp; Privacy Guarantees</a>
+            <a href="#admob">5. Google AdMob &amp; Advertising Identifier (AD_ID) Disclosures</a>
+            <a href="#permissions">6. Device Permissions Breakdown</a>
+            <a href="#pdf-export">7. Client-Side PDF Generation &amp; Export</a>
+            <a href="#retention-deletion">8. Data Retention, Account Deletion &amp; User Rights</a>
+            <a href="#security">9. Data Security Safeguards</a>
+            <a href="#children">10. Children's Privacy (Under 18)</a>
+            <a href="#legal-rights">11. Your Rights, Consent &amp; International Transfers</a>
+            <a href="#contact">12. Grievance Officer &amp; Contact</a>
+          </nav>
+        </aside>
+        <article class="legal-doc">
+          <dl class="legal-facts">
+            <div><dt>App name</dt><dd>Lyzavo</dd></div>
+            <div><dt>Package</dt><dd>com.jcompany.resumebuilder</dd></div>
+            <div><dt>Version</dt><dd>3.1</dd></div>
+            <div><dt>Effective</dt><dd>December 11, 2026</dd></div>
+            <div><dt>Developer</dt><dd>Jai Jadhav (Lyzavo)</dd></div>
+          </dl>
+
+          <p>Welcome to <strong>Lyzavo</strong>. We respect your privacy, recognize the personal importance of your career and employment documents, and are committed to complete transparency regarding how your data is collected, processed, stored, and protected.</p>
+          <p>This Privacy Policy applies to the <strong>Lyzavo</strong> mobile application on Google Play, our website (<a class="ink" href="https://www.lyzavo.xyz/">https://www.lyzavo.xyz/</a>) and web application (<a class="ink" href="https://www.lyzavo.xyz/web">https://www.lyzavo.xyz/web</a>), and all associated AI and cloud synchronization services (collectively referred to as the <strong>"Service"</strong>).</p>
+
+          <section id="summary" class="legal-block reveal">
+            <h2><span class="n">1</span>Summary &amp; Core Privacy Principles</h2>
+            <p>Before diving into the detailed legal disclosures, here are the non-negotiable privacy principles built into Lyzavo:</p>
+            <ul>
+              <li><strong>Account Required, Local-First Editing:</strong> Using the app requires a free account (email or Google Sign-In). Your resumes are saved on your device first for fast editing and synced to your private cloud account.</li>
+              <li><strong>No AI Training on Your Data:</strong> Text you send to an AI feature is used only to produce your result. We <strong>never</strong> use your content to train, tune, or teach artificial intelligence models.</li>
+              <li><strong>Zero Data Brokerage:</strong> We never sell, rent, broker, or monetize your resume content, job history, or contact details.</li>
+              <li><strong>User-Controlled Data:</strong> You can edit or permanently delete your account and data at any time in the app, or without the app on our <a class="ink" href="/delete-account">Delete Account</a> page.</li>
+              <li><strong>Separate, Recorded Consent:</strong> When you sign up you tick separate boxes for the Terms of Service and this Privacy Policy (both required) and for marketing emails (optional, never pre-ticked). Each choice is recorded with the policy version and time. You can change your marketing choice at any time in <strong>Settings &rarr; Privacy &amp; Consent</strong>.</li>
+              <li><strong>Adults Only:</strong> Lyzavo is meant for people aged 18 and over.</li>
+            </ul>
+          </section>
+
+          <section id="information-collected" class="legal-block reveal">
+            <h2><span class="n">2</span>Information We Collect (Granular Data Matrix)</h2>
+            <p>The table below provides an exhaustive breakdown of every data item used in the application, why it is needed, where it is stored, and who has access to it:</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Data Category</th>
+                    <th>Specific Data Elements</th>
+                    <th>Purpose &amp; Use</th>
+                    <th>Where Stored</th>
+                    <th>Third-Party Sharing</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Personal &amp; Contact</strong></td>
+                    <td>Full Name, Email Address, Phone Number, City, State, Country, Postal Code, Address.</td>
+                    <td>Displayed on resume headers, user contact cards, and account authentication.</td>
+                    <td>On-device (AsyncStorage) + Firebase Cloud Firestore (if logged in).</td>
+                    <td>None (Private to your account).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Professional Links</strong></td>
+                    <td>LinkedIn URL, GitHub URL, Portfolio / Website URL, Custom links.</td>
+                    <td>Rendered as clickable links in exported PDF resumes.</td>
+                    <td>On-device + Firebase Firestore (if logged in).</td>
+                    <td>None.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Profile Photo</strong></td>
+                    <td>A photo you choose with the Android system photo picker (no camera or storage permission is used).</td>
+                    <td>Displayed on photo-supported resume templates (e.g. Modern, Executive).</td>
+                    <td>On your device only. The photo is not uploaded to our servers. (If you sign in with Google, the link to your Google profile photo is stored with your profile.)</td>
+                    <td>None, unless you share your resume by link (see section 7).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Employment &amp; Education</strong></td>
+                    <td>Company names, job titles, employment dates, responsibilities, accomplishments, university, degrees, GPA.</td>
+                    <td>Constructing chronological or functional work and education sections.</td>
+                    <td>On-device + Firebase Firestore (if logged in).</td>
+                    <td>Sent over HTTPS to our AI proxy and to Groq (AI service provider) <em>only when</em> you use an AI feature.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Skills &amp; Credentials</strong></td>
+                    <td>Technical skills, soft skills, certifications, certificates, honors, projects.</td>
+                    <td>Resume styling, keyword categorization, and ATS score calculations.</td>
+                    <td>On-device + Firebase Firestore (if logged in).</td>
+                    <td>Sent to our AI proxy and Groq only when you use an AI feature.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Authentication Credentials</strong></td>
+                    <td>Email address, hashed password, Firebase UID, Google Sign-In profile token.</td>
+                    <td>Securing user login, managing cloud sync, restoring resumes across devices.</td>
+                    <td>Firebase Authentication (Google Cloud Identity Platform).</td>
+                    <td>Google Firebase Authentication (Google LLC).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Device &amp; Diagnostics</strong></td>
+                    <td>Device platform and OS version (for signed-in session management), app version, and error / API diagnostic records linked to your user ID.</td>
+                    <td>Ensuring app stability, fixing device-specific crashes, and performance monitoring.</td>
+                    <td>Firebase Cloud Firestore.</td>
+                    <td>Google Firebase (service provider). We do not use a third-party crash-reporting SDK. Google Play may collect its own crash reports under Google's policies.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Advertising Identifiers</strong></td>
+                    <td>Android Advertising ID (AAID / AD_ID), IP address (coarse location), ad interaction data. On our website and web app, Google AdSense cookies.</td>
+                    <td>Serving rewarded video ads you choose to watch, ad measurement, fraud prevention, and (where required) recording your consent choice.</td>
+                    <td>Google Mobile Ads SDK / Google AdSense.</td>
+                    <td>Google AdMob and Google AdSense (Google LLC).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>AI Features &amp; History</strong></td>
+                    <td>Text you submit to AI features and the results you keep: generated cover letters and resignation letters, mock interview questions, answers and feedback, ATS check results, and Lyzavo Assistant chat history.</td>
+                    <td>Generating results and letting you return to them later.</td>
+                    <td>On-device + Firebase Cloud Firestore.</td>
+                    <td>Request text is processed by Groq (AI service provider) through our proxy.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Job Applications</strong></td>
+                    <td>Companies, roles, status, dates, salary and notes you add to the Job Tracker.</td>
+                    <td>Tracking your applications across devices.</td>
+                    <td>On-device + Firebase Cloud Firestore.</td>
+                    <td>None.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Referral Program</strong></td>
+                    <td>Your name and referral count (shown on the in-app leaderboard to signed-in users), referral code, the names of friends who joined with your code, and, if you request a payout, your UPI ID or phone number.</td>
+                    <td>Running the referral program and paying rewards.</td>
+                    <td>Firebase Cloud Firestore (payout details are private to you and the admin).</td>
+                    <td>None. Payout details are used only to send your reward.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Purchases</strong></td>
+                    <td>Plan, payment status, transaction and subscription IDs. Card or UPI details are entered on the payment provider's page, not in Lyzavo.</td>
+                    <td>Providing Premium features, refunds and fraud prevention.</td>
+                    <td>Firebase Cloud Firestore and Dodo Payments.</td>
+                    <td>Dodo Payments (merchant of record).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Notifications</strong></td>
+                    <td>Push notification token (Expo / Firebase Cloud Messaging) linked to your user ID.</td>
+                    <td>Sending announcements and account notices you allow.</td>
+                    <td>Firebase Cloud Firestore.</td>
+                    <td>Expo and Google Firebase Cloud Messaging (delivery providers).</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Support, Feedback &amp; Reports</strong></td>
+                    <td>Feedback messages and ratings, template suggestions, reports of AI content, and the reason you give when deleting your account.</td>
+                    <td>Answering you, improving the app and reviewing reported AI output.</td>
+                    <td>Firebase Cloud Firestore.</td>
+                    <td>None.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Workshop Quizzes</strong></td>
+                    <td>Only if you join a college workshop quiz with a code: your name, email, answers, score, time taken and whether you left the quiz screen during the quiz.</td>
+                    <td>Running the quiz fairly and showing the live leaderboard (your name and score are visible to others in the same quiz).</td>
+                    <td>Firebase Realtime Database.</td>
+                    <td>None.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Consent Records</strong></td>
+                    <td>Which consents you gave or withdrew (Terms, Privacy Policy, marketing emails), the policy version, time, source (sign-up or Settings) and platform. No name or email.</td>
+                    <td>Proving consent, as India's DPDP Act requires.</td>
+                    <td>Firebase Cloud Firestore.</td>
+                    <td>None.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Resume Feedback Links</strong></td>
+                    <td>Only if you use "Share for feedback": a copy of the resume you choose (including the contact details in it), its title and the link status. People you send the link to can add comments with a name they type.</td>
+                    <td>Letting the people you choose view that resume and leave feedback for you. You can stop comments or delete the link at any time, and all your links are deleted when you delete your account.</td>
+                    <td>Firebase Cloud Firestore (shown on lyzavo.xyz).</td>
+                    <td>Anyone who has the link can view the resume and its comments.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Preferences, Practice &amp; Feature Usage</strong></td>
+                    <td>Your app language, your Daily Question streak and recent scores (no answer text is kept), and a count of how often you use each new feature (for example Tailor Resume or voice answers), with the first and last time and your platform.</td>
+                    <td>Keeping your settings and streak on all your devices, and understanding which features people use.</td>
+                    <td>Firebase Cloud Firestore.</td>
+                    <td>None.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Shared Resume Links</strong></td>
+                    <td>Only if you create a QR code or share link for a resume: the resume PDF (including the contact details in it).</td>
+                    <td>Letting anyone with the link view your resume.</td>
+                    <td>Public third-party file hosts (catbox.moe, tmpfiles.org or file.io in the app; gofile.io or tmpfiles.org on the web).</td>
+                    <td>The file host; the link is also sent to api.qrserver.com to draw the QR code. Anyone with the link can open the file.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="local-vs-cloud" class="legal-block reveal">
+            <h2><span class="n">3</span>How the App Works: Local Storage vs. Cloud Sync</h2>
+            <p>Lyzavo offers a flexible dual-tier storage model designed around user privacy and convenience:</p>
+            <h3>A. Local-First Device Storage (AsyncStorage)</h3>
+            <p>Resumes and drafts you create are first saved locally on your device in the app's private storage (AsyncStorage), so editing is fast and works offline. This local copy is never exposed to other apps.</p>
+            <h3>B. Cloud Synchronization (Firebase Firestore)</h3>
+            <p>Because Lyzavo requires an account, your resumes, letters, job applications, interview and ATS history, and profile details are synced to Google Cloud Firebase Firestore so you can use them on other devices and on the web.</p>
+            <ul>
+              <li><strong>Security Rules:</strong> Our Firestore backend is guarded by strict security rules ensuring that only your authenticated User ID (<code>request.auth.uid</code>) can read, write, update, or delete your resumes.</li>
+              <li><strong>Encryption in Transit:</strong> All data exchanged between your phone and Firebase servers travels through HTTPS (TLS) encrypted channels.</li>
+              <li><strong>Cross-Device Restore:</strong> Cloud sync allows you to log into another phone or our web platform and access your exact resume drafts.</li>
+            </ul>
+          </section>
+
+          <section id="ai" class="legal-block reveal">
+            <h2><span class="n">4</span>Groq Artificial Intelligence (AI) Features &amp; Privacy Guarantees</h2>
+            <div class="callout"><strong>AI Processing: No Training on Your Data</strong><p>Lyzavo uses Groq AI models through our own server-side proxy. Your content is sent only when you use an AI feature and is <strong>never</strong> used by us to train AI models. Results you keep (for example letters, interview feedback, ATS results and assistant chats) are stored in your account until you delete them.</p></div>
+            <p>The Application includes intelligent career assistance features, including:</p>
+            <ul>
+              <li><strong>AI Professional Summary Generator:</strong> Suggests concise executive summaries tailored to your target job title.</li>
+              <li><strong>Bullet Point Enhancer:</strong> Rephrases job duties into high-impact, action-verb-driven accomplishments.</li>
+              <li><strong>ATS Keyword &amp; Match Checker:</strong> Evaluates your resume against target job descriptions to identify missing keywords and formatting improvements.</li>
+              <li><strong>AI Cover Letters &amp; Resignation Letters:</strong> Drafts letters from the details you enter.</li>
+              <li><strong>AI Mock Interviews:</strong> Generates interview questions and evaluates the answers you type.</li>
+              <li><strong>Lyzavo Assistant:</strong> An in-app chat assistant that answers questions about using the app and your career.</li>
+            </ul>
+            <h3>How AI Data Flow Works</h3>
+            <ol>
+              <li><strong>Explicit Trigger Only:</strong> Data is transmitted to our AI endpoint <em>only</em> when you intentionally tap an AI action button (such as "Improve with AI" or "Analyze with ATS"). No automated background scraping occurs.</li>
+              <li><strong>Minimal Payload:</strong> Only the specific text snippet or resume section you requested to optimize is included in the payload.</li>
+              <li><strong>Serverless Security Proxy:</strong> Requests route through our secure Vercel serverless proxy, which prevents client API key exposure and strips extraneous metadata before communicating with Groq's high-performance inference engine.</li>
+              <li><strong>Processing by our AI provider:</strong> Groq processes the request to generate the response, under its own terms and <a class="ink" href="https://groq.com/privacy-policy/" target="_blank" rel="noopener">privacy policy</a>. Our proxy does not store the text of your requests; it keeps a daily usage count per account to enforce fair-use limits.</li>
+              <li><strong>No Training by Lyzavo:</strong> We do not use your inputs or AI outputs to train or fine-tune any model.</li>
+              <li><strong>Report AI Content:</strong> If an AI result is offensive, harmful or inappropriate, tap the <strong>Report</strong> (flag) button next to it. The reported text is sent to our team for review.</li>
+            </ol>
+          </section>
+
+          <section id="admob" class="legal-block reveal">
+            <h2><span class="n">5</span>Google AdMob &amp; Advertising Identifier (AD_ID) Disclosures</h2>
+            <div class="callout"><strong>Google Play Ad Policy Transparency</strong><p>Lyzavo integrates <strong>Google AdMob</strong> to display <strong>rewarded video ads that you choose to watch</strong> (always after a prompt you can decline) to unlock features such as watermark-free exports or extra AI credits. Our website and web app may show Google AdSense ads.</p></div>
+            <p>Google AdMob is operated by <strong>Google LLC</strong> (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA):</p>
+            <ul>
+              <li><strong>Ad Network:</strong> Google AdMob Mobile Ads SDK</li>
+              <li><strong>Ad Formats:</strong> Rewarded video ads enabling users to unlock premium PDF downloads and export watermark-free resumes for free without mandatory subscriptions.</li>
+              <li><strong>AD_ID Permission:</strong> In compliance with Google Play requirements for Android 12 (API level 31) and higher, the app requests the standard <code>com.google.android.gms.permission.AD_ID</code> to deliver ads and prevent fraudulent traffic.</li>
+            </ul>
+            <h3>Your Consent Choices</h3>
+            <p>In the European Economic Area, the UK and Switzerland, and where required by US state privacy laws, we use Google's User Messaging Platform (a Google-certified consent management platform) to ask for your choice before ads are personalised. You can change your choice at any time in the app under <strong>Settings &rarr; Ad Privacy Choices</strong>. Ads in Lyzavo are limited to content suitable for teens and older.</p>
+            <h3>What AdMob Collects &amp; Why</h3>
+            <ul>
+              <li><strong>Android Advertising Identifier (AAID):</strong> A unique, user-resettable identifier provided by Google Play Services used for ad attribution and frequency capping (preventing repetitive ads).</li>
+              <li><strong>IP Address &amp; Coarse Location:</strong> Used to deliver region-relevant advertisements and detect fraudulent click/impression activity.</li>
+              <li><strong>Ad Interaction Metrics:</strong> Timestamp, completion of rewarded videos (triggering watermark removal rewards), and diagnostics.</li>
+            </ul>
+            <h3>Google Partner Sites Disclosure</h3>
+            <p>For complete details on how Google processes data when you use apps that integrate Google services, please consult Google's official policies:</p>
+            <ul>
+              <li><strong>How Google uses information from sites or apps that use our services:</strong> <a class="ink" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a></li>
+              <li><strong>Google Privacy Policy:</strong> <a class="ink" href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+            </ul>
+            <h3>How to Reset or Delete Your Advertising ID on Android</h3>
+            <p>You have full control over personalized advertising on Android devices:</p>
+            <ol>
+              <li>Open your Android device's <strong>Settings</strong> app.</li>
+              <li>Select <strong>Google</strong> &rarr; <strong>Ads</strong> (or <strong>Privacy</strong> &rarr; <strong>Ads</strong> on newer Android versions).</li>
+              <li>Tap <strong>Delete advertising ID</strong> (or enable <strong>Opt out of Ads Personalization</strong>).</li>
+            </ol>
+            <p><em>Note: Deleting your advertising ID will not remove ads from the app, but advertisements will be contextual rather than personalized based on your browsing activity.</em></p>
+          </section>
+
+          <section id="permissions" class="legal-block reveal">
+            <h2><span class="n">6</span>Device Permissions Breakdown</h2>
+            <p>Lyzavo adheres to the principle of least privilege. Permissions are requested dynamically only at the moment a user invokes a feature requiring that access:</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Android Permission</th>
+                    <th>Optional / Required</th>
+                    <th>Detailed Justification</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>No camera or storage permission</td>
+                    <td>Not requested</td>
+                    <td>Profile photos are chosen with the Android system photo picker, resume files with the system document picker, and PDFs are saved through the system file dialog. None of these need a permission.</td>
+                  </tr>
+                  <tr>
+                    <td><code>android.permission.POST_NOTIFICATIONS</code></td>
+                    <td>Optional (Android 13+)</td>
+                    <td>Asked after you sign in. Used for announcements and account notices sent as push notifications, and for job-application reminders you set in the Job Tracker (scheduled on your phone). You can turn them off at any time in Android settings or in the app's Settings.</td>
+                  </tr>
+                  <tr>
+                    <td><code>android.permission.RECORD_AUDIO</code> (microphone)</td>
+                    <td>Optional</td>
+                    <td>Asked only when you tap the microphone to answer an AI Interview or Daily Question by voice. Your phone's speech-recognition service (on most Android phones, Google's) turns your speech into text. Lyzavo receives only that text and treats it like a typed answer. We never record, upload or store audio.</td>
+                  </tr>
+                  <tr>
+                    <td><code>android.permission.INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+                    <td>Required</td>
+                    <td>Enables communication with Firebase for account login and cloud sync, secure calls to our AI proxy, downloading template fonts, and loading AdMob ads.</td>
+                  </tr>
+                  <tr>
+                    <td><code>com.google.android.gms.permission.AD_ID</code></td>
+                    <td>Required (by AdMob SDK)</td>
+                    <td>Required on Android 12+ to allow Google Mobile Ads SDK to query the advertising ID for ad delivery and fraud detection.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="pdf-export" class="legal-block reveal">
+            <h2><span class="n">7</span>Client-Side PDF Generation &amp; Export</h2>
+            <p>A critical privacy advantage of Lyzavo is that <strong>PDF rendering occurs directly on your device</strong>:</p>
+            <ul>
+              <li>We utilize native client-side rendering engines (expo-print) that compile HTML/CSS templates directly into high-resolution PDF documents within your phone's memory.</li>
+              <li>Your completed PDF resume is saved directly to your local file storage using the Android Storage Access Framework (SAF) or shared via the native Android Share sheet (WhatsApp, Gmail, Google Drive, etc.).</li>
+              <li><strong>We do not upload your resume PDFs to any server</strong> to render, download or share them through your phone. Your career documents remain under your local control.</li>
+              <li><strong>Exception: share links and QR codes.</strong> If you choose to create a share link or QR code for a resume, the PDF is uploaded to a public third-party file host (catbox.moe, tmpfiles.org or file.io in the app; gofile.io or tmpfiles.org on the web) and the link is sent to api.qrserver.com to draw the QR code. Anyone with the link can open the file. These services keep files under their own rules (some permanently) and we cannot delete these copies, even when you delete your account.</li>
+            </ul>
+          </section>
+
+          <section id="retention-deletion" class="legal-block reveal">
+            <h2><span class="n">8</span>Data Retention, Account Deletion &amp; User Rights</h2>
+            <p>We believe you should have complete ownership over your career data and retain it only as long as you find our service useful:</p>
+            <h3>Data Retention Lifecycles</h3>
+            <ul>
+              <li><strong>Local Data:</strong> Retained in your device storage until you delete individual resumes, clear app storage in Android Settings, or uninstall the app.</li>
+              <li><strong>Cloud Data:</strong> Resumes, letters, job applications, interview, ATS and chat history are kept until you delete them or delete your account.</li>
+              <li><strong>Diagnostics:</strong> Error and API usage records linked to your user ID are deleted with your account.</li>
+              <li><strong>AI Requests:</strong> Our proxy does not store the text of requests. Results you keep are stored as cloud data (above).</li>
+              <li><strong>Account Deletion Record:</strong> When you delete your account we keep only the reason you gave (without your email) for up to 90 days, to improve the service.</li>
+              <li><strong>Consent Records:</strong> Kept for 1 year after your account is deleted, to prove the consent you gave (legal obligation under the DPDP Act), then deleted automatically. They contain no name or email.</li>
+              <li><strong>AI Usage Counters:</strong> Our server's daily fair-use counters (per account, or a scrambled IP address when signed out) expire after 3 days.</li>
+              <li><strong>Payment Records:</strong> Kept by us and Dodo Payments for as long as tax, accounting and fraud-prevention laws require, even after account deletion.</li>
+              <li><strong>Support Communications:</strong> Inquiries sent to our support email are retained for up to 12 months solely for customer service history and then deleted.</li>
+            </ul>
+            <h3>How to Delete Your Account and Data</h3>
+            <div class="callout warn"><strong>Immediate deletion options</strong><p>You can delete your account and all associated data in two straightforward ways. You can also delete only some data (resumes, ATS history or chat history) in the app under <strong>Profile &rarr; Delete Account Data</strong>.</p>
+              <ol>
+                <li><strong>Self-Service In-App:</strong> Open your <strong>Profile</strong> (profile icon &rarr; View Profile) &rarr; <strong>Delete account</strong> (or <strong>Settings &rarr; Privacy &amp; Consent</strong>), then confirm with your password or Google account. Your account is deleted immediately and all linked data is erased from our servers.</li>
+                <li><strong>Direct Developer Request:</strong> Email us directly at <a class="ink" href="mailto:lyzavo.xyz@gmail.com?subject=Account%20and%20Data%20Deletion%20Request">lyzavo.xyz@gmail.com</a> from your registered account email with the subject line <em>"Account and Data Deletion Request"</em>. All associated Firestore documents and Firebase Auth records will be permanently erased within <strong>7 business days</strong>. Full details: <a class="ink" href="/delete-account">www.lyzavo.xyz/delete-account</a>.</li>
+              </ol>
+            </div>
+          </section>
+
+          <section id="security" class="legal-block reveal">
+            <h2><span class="n">9</span>Data Security Safeguards</h2>
+            <p>We deploy defense-in-depth technical and organizational measures to safeguard your personal data:</p>
+            <ul>
+              <li><strong>Transport Layer Security:</strong> All API communication (Firebase, Groq AI proxy, Web platform) is encrypted in transit with HTTPS (TLS).</li>
+              <li><strong>Granular Authorization:</strong> Firebase Security Rules validate that write, update, and read requests match the authenticating token's UID. No user can access or view another user's resumes.</li>
+              <li><strong>No Hardcoded Private Keys:</strong> AI provider secrets and sensitive credentials are maintained in encrypted backend serverless variables, never exposed in client application binaries.</li>
+            </ul>
+          </section>
+
+          <section id="children" class="legal-block reveal">
+            <h2><span class="n">10</span>Children's Privacy (Under 18)</h2>
+            <p>Lyzavo is meant for adults aged 18 and over (job seekers, university students and working professionals). Under India's DPDP Act, personal data of anyone under 18 may only be processed with verifiable consent from a parent or lawful guardian, which we do not collect. Please do not create an account if you are under 18. If we learn that an account belongs to someone under 18, we will delete it and its data. Parents or guardians who believe their child has given us personal data can contact us at <a class="ink" href="mailto:lyzavo.xyz@gmail.com">lyzavo.xyz@gmail.com</a> for immediate removal. We do not track or target advertising at children.</p>
+          </section>
+
+          <section id="legal-rights" class="legal-block reveal">
+            <h2><span class="n">11</span>Your Rights, Consent &amp; International Transfers</h2>
+            <p>Depending on where you reside, you possess specific statutory rights under data protection legislation including the <strong>General Data Protection Regulation (GDPR)</strong>, the <strong>California Consumer Privacy Act (CCPA)</strong>, and India's <strong>Digital Personal Data Protection (DPDP) Act</strong>:</p>
+            <ul>
+              <li><strong>Right of Access &amp; Portability:</strong> The right to receive a copy of your personal data in a structured, commonly used machine-readable format.</li>
+              <li><strong>Right to Rectification:</strong> The right to modify, correct, or update incomplete or inaccurate details in your resume.</li>
+              <li><strong>Right to Erasure ("Right to Be Forgotten"):</strong> The right to have all your personal and account data completely deleted.</li>
+              <li><strong>Right to Withdraw Consent:</strong> You can withdraw consent at any time, as easily as you gave it: marketing emails in <strong>Settings &rarr; Privacy &amp; Consent</strong>; personalised ads in <strong>Settings &rarr; Ad Privacy Choices</strong> (where shown) or Android Settings; notifications in your phone's settings. The Terms of Service and this Privacy Policy are needed to run your account, so withdrawing them means deleting your account; we then stop processing and erase your data except what the law requires us to keep. Withdrawal does not affect processing done before it.</li>
+              <li><strong>Right to Grievance Redressal (DPDP Act):</strong> You can complain to our Grievance Officer (section 12). We acknowledge within 7 days and aim to resolve within 30 days.</li>
+              <li><strong>Right to Nominate (DPDP Act):</strong> You can nominate a person to exercise your rights if you die or become unable to. Email us with their name and contact details.</li>
+              <li><strong>Complaint to the Data Protection Board of India:</strong> If you are not satisfied with our response, you can complain to the Data Protection Board of India after using our grievance process.</li>
+            </ul>
+            <p>To exercise any of these rights, email <a class="ink" href="mailto:lyzavo.xyz@gmail.com">lyzavo.xyz@gmail.com</a> from your account's email address so we can confirm it is you. We respond to all verified requests within the time the law allows.</p>
+            <h3>Where Your Data Is Processed</h3>
+            <p>Your data is stored on Google Cloud (Firebase) servers; our Realtime Database is in Singapore and other Google services may store data in India or other countries. Our service providers Groq (AI), Vercel (hosting of our web app and AI / payment server), Expo (push notification delivery) and Google's advertising services process data mainly in the United States; Dodo Payments processes payments as merchant of record. The DPDP Act allows transfers outside India except to countries restricted by the Government of India, and we do not transfer data to any restricted country.</p>
+            <h3>Security Breaches</h3>
+            <p>If a personal data breach affects you, we will inform you and the Data Protection Board of India as the law requires.</p>
+          </section>
+
+          <section id="contact" class="legal-block reveal">
+            <h2><span class="n">12</span>Grievance Officer &amp; Contact</h2>
+            <p>If you have any questions, feedback, or concerns regarding this Privacy Policy or our privacy practices, please contact our Data Protection representative. You can reach out to us at any time using the direct contact points below:</p>
+            <dl class="legal-facts">
+              <div><dt>Grievance Officer</dt><dd>Jai Jadhav (Lyzavo)</dd></div>
+              <div><dt>Support Email</dt><dd><a class="ink" href="mailto:lyzavo.xyz@gmail.com">lyzavo.xyz@gmail.com</a></dd></div>
+              <div><dt>Official Website</dt><dd><a class="ink" href="https://lyzavo.xyz/" target="_blank" rel="noopener">lyzavo.xyz</a></dd></div>
+              <div><dt>Hosted Policy URL</dt><dd><a class="ink" href="/privacy-policy">/privacy-policy</a></dd></div>
+              <div><dt>Jurisdiction</dt><dd>Yavatmal, Maharashtra, India</dd></div>
+            </dl>
+            <p>Related documents: <a class="ink" href="/terms">Terms &amp; Conditions</a>, <a class="ink" href="/data-privacy">Data &amp; Privacy</a>, <a class="ink" href="/refund-policy">Refund Policy</a>, <a class="ink" href="/ai-disclaimer">AI Disclaimer</a>, <a class="ink" href="/contact">Contact</a>.</p>
+          </section>
+        </article>
+      </div>
+    </section>

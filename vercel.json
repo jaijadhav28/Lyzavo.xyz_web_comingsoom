@@ -1,6 +1,153 @@
 {
+  "buildCommand": "node scripts/write-fb-key.mjs",
+  "outputDirectory": ".",
   "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/get",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*[Aa]ndroid.*"
+        }
+      ],
+      "destination": "https://play.google.com/store/apps/details?id=com.jcompany.resumebuilder&referrer=utm_source%3Dlyzavo_qr%26utm_medium%3Doffline",
+      "permanent": false
+    },
+    {
+      "source": "/get",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/qr",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*[Aa]ndroid.*"
+        }
+      ],
+      "destination": "https://play.google.com/store/apps/details?id=com.jcompany.resumebuilder&referrer=utm_source%3Dlyzavo_qr%26utm_medium%3Doffline",
+      "permanent": false
+    },
+    {
+      "source": "/qr",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/login",
+      "destination": "/web/login?type=login",
+      "permanent": false
+    },
+    {
+      "source": "/signin",
+      "destination": "/web/login?type=login",
+      "permanent": false
+    },
+    {
+      "source": "/signup",
+      "destination": "/web/login?type=signup",
+      "permanent": false
+    },
+    {
+      "source": "/register",
+      "destination": "/web/login?type=signup",
+      "permanent": false
+    },
+    {
+      "source": "/app",
+      "destination": "/web/",
+      "permanent": false
+    },
+    {
+      "source": "/templates",
+      "destination": "/resume-builder#templates",
+      "permanent": false
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/ats",
+      "destination": "/ats-checker",
+      "permanent": true
+    },
+    {
+      "source": "/cover-letters",
+      "destination": "/cover-letter",
+      "permanent": true
+    },
+    {
+      "source": "/_src/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/scripts/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/README.md",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/plans",
+      "destination": "/pricing",
+      "permanent": false
+    },
+    {
+      "source": "/premium",
+      "destination": "/pricing",
+      "permanent": false
+    },
+    {
+      "source": "/terms/index.html",
+      "destination": "/terms",
+      "permanent": true
+    },
+    {
+      "source": "/refund.html",
+      "destination": "/refund-policy",
+      "permanent": true
+    },
+    {
+      "source": "/interview",
+      "destination": "/ai-interview",
+      "permanent": true
+    },
+    {
+      "source": "/mock-interview",
+      "destination": "/ai-interview",
+      "permanent": true
+    },
+    {
+      "source": "/ai-mock-interview",
+      "destination": "/ai-interview",
+      "permanent": true
+    },
+    {
+      "source": "/interview-practice",
+      "destination": "/ai-interview",
+      "permanent": true
+    }
+  ],
   "rewrites": [
+    {
+      "source": "/web",
+      "destination": "https://lyzavo-app.vercel.app/web"
+    },
+    {
+      "source": "/web/:path*",
+      "destination": "https://lyzavo-app.vercel.app/web/:path*"
+    },
     {
       "source": "/privacy-policy",
       "destination": "/privacy-policy.html"
@@ -80,22 +227,98 @@
     {
       "source": "/contact-us",
       "destination": "/contact.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/((?!web(?:/|$)).*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "same-site"
+        },
+        {
+          "key": "X-DNS-Prefetch-Control",
+          "value": "on"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' https://apis.google.com; style-src 'self'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://us-central1-resumebuilder-ce6ec.cloudfunctions.net; frame-src 'self' https://resumebuilder-ce6ec.firebaseapp.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests"
+        },
+        {
+          "key": "Content-Security-Policy-Report-Only",
+          "value": "default-src 'self'; script-src 'self' https://apis.google.com https://www.google.com; style-src 'self'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://us-central1-resumebuilder-ce6ec.cloudfunctions.net; frame-src 'self' https://resumebuilder-ce6ec.firebaseapp.com https://www.google.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; manifest-src 'self'"
+        }
+      ]
     },
     {
-      "source": "/pricing",
-      "destination": "/pricing.html"
+      "source": "/assets/(css|js)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
-      "source": "/pricing/",
-      "destination": "/pricing.html"
+      "source": "/assets/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
-      "source": "/plans",
-      "destination": "/pricing.html"
+      "source": "/assets/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
     },
     {
-      "source": "/premium",
-      "destination": "/pricing.html"
+      "source": "/assets/video/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/((?!web/).*)\\.(png|webp|ico|svg)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
     }
   ]
 }
