@@ -1673,6 +1673,32 @@
   // Always refresh the switches too (one small read); the cache only paints the first frame.
   var featStale = hasFeatures;
 
+  // ── Plan offers (Admin → Offer Plans, app_config/pricing.offers; a missing switch means ON) ──
+  // Offer on: offer price with the normal price crossed out. Offer off: only the normal price.
+  var planPrices = $$('.plan-price[data-plan]');
+  if (planPrices.length) {
+    var OFFER_KEY = 'lz-offers-v1';
+    var applyOffers = function (offers) {
+      var now = {};
+      planPrices.forEach(function (row) {
+        var id = row.getAttribute('data-plan'), on = offers[id] !== false;
+        now[id] = Number(row.getAttribute(on ? 'data-offer' : 'data-regular'));
+        $('.amount', row).textContent = '₹' + now[id].toLocaleString('en-IN');
+        $('.was', row).hidden = $('.off', row).hidden = !on;
+      });
+      $$('[data-annual-save]').forEach(function (n) {
+        n.textContent = 'Save ' + Math.round((1 - now.annual_founder_vip / (now.monthly_pro * 12)) * 100) + '%';
+      });
+    };
+    try { applyOffers(JSON.parse(localStorage.getItem(OFFER_KEY)) || {}); } catch (e) {}
+    fetchDoc('pricing').then(function (doc) {
+      if (!doc) return; // never changed in the admin, or the fetch failed: keep what is showing
+      var offers = doc.offers || {};
+      try { localStorage.setItem(OFFER_KEY, JSON.stringify(offers)); } catch (e) {}
+      applyOffers(offers);
+    });
+  }
+
   var needsCms = $('[data-cms], #stats, #reviews, #logos, #faq, [data-social], [data-link], #announce');
   var cmsRefresh = false;
   if (needsCms) {

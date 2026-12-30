@@ -1087,6 +1087,8 @@ body.auth-open { overflow: hidden; }
 .plan-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
 .plan-price .amount { font-size: 42px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; color: var(--text); }
 .plan-price .per { color: var(--muted); font-size: 15px; font-weight: 650; }
+.plan-price .was { color: var(--muted); font-size: 18px; font-weight: 700; }
+.plan-price .off { flex-basis: 100%; color: var(--ok); font-size: 13.5px; font-weight: 800; }
 .plan-note { margin-top: 6px; color: var(--faint); font-size: 13px; font-weight: 600; }
 .plan .check-list { margin: 22px 0 26px; padding-top: 20px; border-top: 1px solid var(--border); }
 .plan .check-list li { font-size: 14.5px; }
