@@ -33,7 +33,7 @@ export const ABOUT_FAQ = [
   ['What is the Lyzavo tagline?', 'The main tagline is "Your Future. Your Way." and the supporting line is "Dream Bigger. Build Smarter. Move Forward."'],
 ];
 
-// From Lyzavo.in_v2.0/context/RemoteConfigContext.tsx
+// From Lyzavo.xyz_v2.0.2/context/RemoteConfigContext.tsx
 export const RESUME_TEMPLATES = [
   { id: 'ats_latex_prime', name: 'LaTeX Prime', desc: 'Overleaf plain, modern classic', badge: 'ATS 99', cat: 'ats' },
   { id: 'ats_latex_modern', name: 'LaTeX Modern', desc: 'ATS-proof clean sans', badge: 'ATS 98', cat: 'ats' },

@@ -277,7 +277,7 @@ function jsonld(page) {
 
 // ── Build ────────────────────────────────────────────────────────────────────
 const layout = fs.readFileSync(path.join(SRC, 'layout.html'), 'utf8');
-// Built-in guide films (rendered from Lyzavo.in_v2.0/tools/guide-videos). The play overlay is wired in site.js;
+// Built-in guide films (rendered from Lyzavo.xyz_v2.0.2/tools/guide-videos). The play overlay is wired in site.js;
 // without JS the native controls still work.
 const GUIDE_VIDEOS = {
   app: { file: 'lyzavo-how-to-use', title: 'How to use Lyzavo', length: '1:05', iso: 'PT1M5S' },
